@@ -1,10 +1,12 @@
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Eye, Leaf, Shield, Compass, Check, X, ChevronDown, Sparkles } from "lucide-react";
+import { ArrowRight, Eye, Leaf, Shield, Compass, Check, X, Sparkles } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
-import meditationImage from "@/assets/meditation-peace.jpg";
-import protectionImage from "@/assets/protection-light.jpg";
+import healerPortrait from "@/assets/healer-portrait.jpg";
+import energyHealingHands from "@/assets/energy-healing-hands.jpg";
+import healingSession from "@/assets/healing-session.jpg";
+import consultationSession from "@/assets/consultation-session.jpg";
 import {
   Accordion,
   AccordionContent,
@@ -17,7 +19,7 @@ const ServicesPage = () => {
     {
       icon: Eye,
       title: "Lectura Energética",
-      image: null,
+      image: healerPortrait,
       forWho: "Para quienes buscan comprender su situación actual desde una perspectiva energética y espiritual.",
       includes: [
         "Análisis del campo energético personal",
@@ -31,7 +33,7 @@ const ServicesPage = () => {
     {
       icon: Leaf,
       title: "Limpieza Energética y Espiritual",
-      image: meditationImage,
+      image: healingSession,
       forWho: "Para quienes sienten cansancio inexplicable, cargas emocionales persistentes o energías que no les pertenecen.",
       includes: [
         "Liberación de energías densas",
@@ -45,7 +47,7 @@ const ServicesPage = () => {
     {
       icon: Shield,
       title: "Protección Espiritual",
-      image: protectionImage,
+      image: energyHealingHands,
       forWho: "Para quienes se sienten vulnerables energéticamente, trabajan con personas o experimentan ataques energéticos.",
       includes: [
         "Fortalecimiento del campo áurico",
@@ -59,7 +61,7 @@ const ServicesPage = () => {
     {
       icon: Compass,
       title: "Alineación y Propósito de Vida",
-      image: null,
+      image: consultationSession,
       forWho: "Para quienes buscan reconectar con su esencia, encontrar dirección o tomar decisiones importantes.",
       includes: [
         "Exploración de tu misión de vida",
@@ -138,14 +140,16 @@ const ServicesPage = () => {
       <Navigation />
 
       {/* Hero */}
-      <section className="pt-32 pb-20 bg-gradient-ethereal">
-        <div className="container mx-auto px-4 lg:px-8">
+      <section className="pt-32 pb-20 bg-gradient-ethereal relative overflow-hidden">
+        <div className="absolute top-20 right-0 w-96 h-96 rounded-full bg-celestial/10 blur-3xl" />
+        <div className="absolute bottom-0 left-0 w-64 h-64 rounded-full bg-gold/10 blur-3xl" />
+        <div className="container relative z-10 mx-auto px-4 lg:px-8">
           <div className="max-w-3xl mx-auto text-center space-y-6">
-            <span className="text-primary font-body text-sm uppercase tracking-widest">
+            <span className="text-celestial font-body text-sm uppercase tracking-widest">
               Servicios
             </span>
             <h1 className="font-heading text-5xl md:text-6xl font-light text-foreground">
-              Nuestro <span className="text-gradient-gold font-medium">Acompañamiento</span>
+              Nuestro <span className="text-gradient-dual font-medium">Acompañamiento</span>
             </h1>
             <p className="text-xl text-muted-foreground leading-relaxed">
               Un proceso de comprensión, liberación y fortalecimiento espiritual adaptado a tus necesidades.
@@ -169,15 +173,15 @@ const ServicesPage = () => {
 
             {/* Do's and Don'ts */}
             <div className="grid md:grid-cols-2 gap-8">
-              <div className="p-8 rounded-2xl bg-sage/20 border border-sage/30">
+              <div className="p-8 rounded-2xl bg-celestial-light/30 border border-celestial/30">
                 <h3 className="font-heading text-2xl text-foreground mb-6 flex items-center gap-2">
-                  <Check className="w-6 h-6 text-sage-dark" />
+                  <Check className="w-6 h-6 text-celestial-dark" />
                   Lo que SÍ hacemos
                 </h3>
                 <ul className="space-y-3">
                   {dosList.map((item) => (
                     <li key={item} className="flex items-start gap-3 text-foreground">
-                      <Check className="w-5 h-5 text-sage-dark flex-shrink-0 mt-0.5" />
+                      <Check className="w-5 h-5 text-celestial-dark flex-shrink-0 mt-0.5" />
                       <span>{item}</span>
                     </li>
                   ))}
@@ -207,11 +211,11 @@ const ServicesPage = () => {
       <section className="py-20 bg-cream-dark">
         <div className="container mx-auto px-4 lg:px-8">
           <div className="text-center space-y-4 mb-16">
-            <span className="text-primary font-body text-sm uppercase tracking-widest">
+            <span className="text-celestial font-body text-sm uppercase tracking-widest">
               En Detalle
             </span>
             <h2 className="font-heading text-4xl font-light text-foreground">
-              Servicios <span className="text-gradient-gold font-medium">Detallados</span>
+              Servicios <span className="text-gradient-dual font-medium">Detallados</span>
             </h2>
           </div>
 
@@ -225,8 +229,8 @@ const ServicesPage = () => {
               >
                 <div className={`space-y-6 ${index % 2 === 1 ? "lg:order-2" : ""}`}>
                   <div className="flex items-center gap-4">
-                    <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center">
-                      <service.icon className="w-7 h-7 text-primary" />
+                    <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-gold/20 to-celestial/20 flex items-center justify-center">
+                      <service.icon className="w-7 h-7 text-celestial-dark" />
                     </div>
                     <h3 className="font-heading text-3xl font-medium text-foreground">
                       {service.title}
@@ -248,7 +252,7 @@ const ServicesPage = () => {
                       <ul className="space-y-2">
                         {service.includes.map((item) => (
                           <li key={item} className="flex items-start gap-2 text-muted-foreground">
-                            <Check className="w-4 h-4 text-primary flex-shrink-0 mt-1" />
+                            <Check className="w-4 h-4 text-celestial flex-shrink-0 mt-1" />
                             <span>{item}</span>
                           </li>
                         ))}
@@ -262,8 +266,8 @@ const ServicesPage = () => {
                       <p className="text-muted-foreground">{service.result}</p>
                     </div>
 
-                    <div className="p-4 rounded-lg bg-sage/20 border border-sage/30">
-                      <p className="text-sm text-sage-dark italic">
+                    <div className="p-4 rounded-lg bg-celestial-light/30 border border-celestial/20">
+                      <p className="text-sm text-celestial-dark italic">
                         <strong>Nota ética:</strong> {service.ethics}
                       </p>
                     </div>
@@ -271,19 +275,13 @@ const ServicesPage = () => {
                 </div>
 
                 <div className={`${index % 2 === 1 ? "lg:order-1" : ""}`}>
-                  {service.image ? (
-                    <div className="aspect-[4/3] rounded-2xl overflow-hidden shadow-card">
-                      <img
-                        src={service.image}
-                        alt={service.title}
-                        className="w-full h-full object-cover"
-                      />
-                    </div>
-                  ) : (
-                    <div className="aspect-[4/3] rounded-2xl bg-gradient-hero flex items-center justify-center border border-gold/20">
-                      <service.icon className="w-24 h-24 text-gold/30" />
-                    </div>
-                  )}
+                  <div className="aspect-[4/3] rounded-2xl overflow-hidden shadow-card">
+                    <img
+                      src={service.image}
+                      alt={service.title}
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
                 </div>
               </div>
             ))}
@@ -292,8 +290,9 @@ const ServicesPage = () => {
       </section>
 
       {/* Process Steps */}
-      <section className="py-20 bg-background">
-        <div className="container mx-auto px-4 lg:px-8">
+      <section className="py-20 bg-background relative overflow-hidden">
+        <div className="absolute top-1/2 left-0 w-72 h-72 rounded-full bg-celestial/5 blur-3xl -translate-y-1/2" />
+        <div className="container relative z-10 mx-auto px-4 lg:px-8">
           <div className="text-center space-y-4 mb-16">
             <span className="text-primary font-body text-sm uppercase tracking-widest">
               El Proceso
@@ -304,12 +303,12 @@ const ServicesPage = () => {
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
-            {processSteps.map((step) => (
+            {processSteps.map((step, index) => (
               <div
                 key={step.number}
-                className="p-6 rounded-2xl bg-card border border-border hover:border-gold/30 transition-colors"
+                className="p-6 rounded-2xl bg-card border border-border hover:border-celestial/30 transition-colors group"
               >
-                <span className="text-5xl font-heading font-light text-gold/30">
+                <span className="text-5xl font-heading font-light text-gradient-dual">
                   {step.number}
                 </span>
                 <h3 className="font-heading text-xl font-medium text-foreground mt-4 mb-2">
@@ -325,11 +324,11 @@ const ServicesPage = () => {
       </section>
 
       {/* 7-Day Plan */}
-      <section className="py-20 bg-sage/20">
+      <section className="py-20 bg-celestial-light/20">
         <div className="container mx-auto px-4 lg:px-8">
           <div className="max-w-4xl mx-auto">
             <div className="text-center space-y-4 mb-12">
-              <span className="text-sage-dark font-body text-sm uppercase tracking-widest">
+              <span className="text-celestial-dark font-body text-sm uppercase tracking-widest">
                 Plan de Higiene Energética
               </span>
               <h2 className="font-heading text-4xl font-light text-foreground">
@@ -349,7 +348,7 @@ const ServicesPage = () => {
                 >
                   <AccordionTrigger className="hover:no-underline py-4">
                     <div className="flex items-center gap-4">
-                      <span className="w-16 h-8 rounded-full bg-sage/30 flex items-center justify-center text-sm font-medium text-sage-dark">
+                      <span className="w-16 h-8 rounded-full bg-celestial/20 flex items-center justify-center text-sm font-medium text-celestial-dark">
                         {day.day}
                       </span>
                       <span className="font-heading text-lg text-foreground">
@@ -371,7 +370,7 @@ const ServicesPage = () => {
       <section className="py-16 bg-card border-t border-b border-border">
         <div className="container mx-auto px-4 lg:px-8">
           <div className="max-w-3xl mx-auto text-center space-y-4">
-            <Sparkles className="w-8 h-8 text-primary mx-auto" />
+            <Sparkles className="w-8 h-8 text-celestial mx-auto" />
             <h3 className="font-heading text-2xl text-foreground">
               Aviso Importante
             </h3>
@@ -383,8 +382,10 @@ const ServicesPage = () => {
       </section>
 
       {/* CTA */}
-      <section className="py-20 bg-gradient-hero">
-        <div className="container mx-auto px-4 lg:px-8">
+      <section className="py-20 bg-gradient-hero relative overflow-hidden">
+        <div className="absolute top-0 right-1/4 w-64 h-64 rounded-full bg-celestial/10 blur-3xl" />
+        <div className="absolute bottom-0 left-1/4 w-48 h-48 rounded-full bg-gold/10 blur-3xl" />
+        <div className="container relative z-10 mx-auto px-4 lg:px-8">
           <div className="max-w-3xl mx-auto text-center space-y-8">
             <h2 className="font-heading text-4xl font-light text-foreground">
               ¿Listo para comenzar tu proceso?
