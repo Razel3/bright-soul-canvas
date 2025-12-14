@@ -1,0 +1,417 @@
+import { Link } from "react-router-dom";
+import { Button } from "@/components/ui/button";
+import { ArrowRight, Eye, Leaf, Shield, Compass, Check, X, ChevronDown, Sparkles } from "lucide-react";
+import Navigation from "@/components/Navigation";
+import Footer from "@/components/Footer";
+import meditationImage from "@/assets/meditation-peace.jpg";
+import protectionImage from "@/assets/protection-light.jpg";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
+
+const ServicesPage = () => {
+  const services = [
+    {
+      icon: Eye,
+      title: "Lectura Energética",
+      image: null,
+      forWho: "Para quienes buscan comprender su situación actual desde una perspectiva energética y espiritual.",
+      includes: [
+        "Análisis del campo energético personal",
+        "Identificación de bloqueos y cargas",
+        "Mensajes del alma y guía espiritual",
+        "Recomendaciones personalizadas",
+      ],
+      result: "Mayor claridad sobre tu situación, comprensión de patrones y dirección para tus próximos pasos.",
+      ethics: "La lectura es una herramienta de comprensión, no de adivinación. No predecimos el futuro ni tomamos decisiones por ti.",
+    },
+    {
+      icon: Leaf,
+      title: "Limpieza Energética y Espiritual",
+      image: meditationImage,
+      forWho: "Para quienes sienten cansancio inexplicable, cargas emocionales persistentes o energías que no les pertenecen.",
+      includes: [
+        "Liberación de energías densas",
+        "Corte de vínculos energéticos no saludables",
+        "Restauración del equilibrio energético",
+        "Técnicas de autocuidado para mantener la limpieza",
+      ],
+      result: "Sensación de ligereza, claridad mental, mayor energía vital y bienestar emocional.",
+      ethics: "Recomendamos hábitos de higiene energética continua. Una sesión no es suficiente sin cambios de consciencia.",
+    },
+    {
+      icon: Shield,
+      title: "Protección Espiritual",
+      image: protectionImage,
+      forWho: "Para quienes se sienten vulnerables energéticamente, trabajan con personas o experimentan ataques energéticos.",
+      includes: [
+        "Fortalecimiento del campo áurico",
+        "Técnicas de protección personalizadas",
+        "Herramientas para mantener límites energéticos",
+        "Seguimiento y ajustes según necesidad",
+      ],
+      result: "Mayor sensación de seguridad, límites energéticos claros y herramientas prácticas de autocuidado.",
+      ethics: "La protección espiritual es un proceso continuo que requiere tu participación activa y consciencia.",
+    },
+    {
+      icon: Compass,
+      title: "Alineación y Propósito de Vida",
+      image: null,
+      forWho: "Para quienes buscan reconectar con su esencia, encontrar dirección o tomar decisiones importantes.",
+      includes: [
+        "Exploración de tu misión de vida",
+        "Identificación de talentos y dones",
+        "Clarificación de bloqueos hacia el propósito",
+        "Plan de acción alineado con tu alma",
+      ],
+      result: "Reconexión con tu esencia, claridad sobre tu camino y motivación renovada para avanzar.",
+      ethics: "El propósito se descubre y se vive, no se impone. Facilitamos tu proceso de autoconocimiento.",
+    },
+  ];
+
+  const processSteps = [
+    {
+      number: "01",
+      title: "Intención y Contexto",
+      description: "Compartimos una conversación inicial para entender tu situación, necesidades y establecer la intención de trabajo.",
+    },
+    {
+      number: "02",
+      title: "Lectura Energética",
+      description: "Exploramos tu campo energético para identificar información relevante, bloqueos y mensajes para ti.",
+    },
+    {
+      number: "03",
+      title: "Limpieza",
+      description: "Si es necesario, procedemos a liberar energías densas, cargas y vínculos que no te sirven.",
+    },
+    {
+      number: "04",
+      title: "Protección",
+      description: "Fortalecemos tu campo energético y te entregamos herramientas de autocuidado y protección.",
+    },
+    {
+      number: "05",
+      title: "Integración",
+      description: "Cerramos con recomendaciones prácticas y un plan de seguimiento para mantener tu bienestar.",
+    },
+    {
+      number: "06",
+      title: "Seguimiento",
+      description: "Ofrecemos sesiones de seguimiento opcionales para acompañar tu proceso de manera continua.",
+    },
+  ];
+
+  const sevenDayPlan = [
+    { day: "Día 1", title: "Intención", activity: "Establece tu intención de limpieza. Escríbela y mantenla presente." },
+    { day: "Día 2", title: "Agua", activity: "Baño o ducha consciente con sal marina. Visualiza la limpieza." },
+    { day: "Día 3", title: "Espacio", activity: "Limpia y ordena tu espacio físico. Abre ventanas, deja entrar luz." },
+    { day: "Día 4", title: "Alimentación", activity: "Consume alimentos ligeros y naturales. Hidratación abundante." },
+    { day: "Día 5", title: "Mente", activity: "Meditación de 10-15 minutos. Silencio mental y conexión interior." },
+    { day: "Día 6", title: "Emociones", activity: "Escritura liberadora. Expresa lo que necesites soltar." },
+    { day: "Día 7", title: "Gratitud", activity: "Cierra el ciclo con gratitud. Celebra tu proceso de limpieza." },
+  ];
+
+  const dosList = [
+    "Acompañamiento espiritual y energético",
+    "Comprensión de tu situación desde lo espiritual",
+    "Herramientas prácticas de autocuidado",
+    "Respeto por tu libre albedrío",
+    "Confidencialidad total",
+    "Derivación responsable cuando sea necesario",
+  ];
+
+  const dontsList = [
+    "Adivinación o predicción del futuro",
+    "Dependencia o consultas repetitivas",
+    "Promesas de resultados garantizados",
+    "Intervención en decisiones médicas o psicológicas",
+    "Trabajo con menores sin consentimiento parental",
+    "Rituales o prácticas que generen miedo",
+  ];
+
+  return (
+    <div className="min-h-screen bg-background">
+      <Navigation />
+
+      {/* Hero */}
+      <section className="pt-32 pb-20 bg-gradient-ethereal">
+        <div className="container mx-auto px-4 lg:px-8">
+          <div className="max-w-3xl mx-auto text-center space-y-6">
+            <span className="text-primary font-body text-sm uppercase tracking-widest">
+              Servicios
+            </span>
+            <h1 className="font-heading text-5xl md:text-6xl font-light text-foreground">
+              Nuestro <span className="text-gradient-gold font-medium">Acompañamiento</span>
+            </h1>
+            <p className="text-xl text-muted-foreground leading-relaxed">
+              Un proceso de comprensión, liberación y fortalecimiento espiritual adaptado a tus necesidades.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* What is a Consultation */}
+      <section className="py-20 bg-background">
+        <div className="container mx-auto px-4 lg:px-8">
+          <div className="max-w-4xl mx-auto">
+            <div className="text-center space-y-4 mb-12">
+              <h2 className="font-heading text-4xl font-light text-foreground">
+                ¿Qué es una <span className="italic">consulta espiritual</span>?
+              </h2>
+              <p className="text-lg text-muted-foreground leading-relaxed">
+                Una consulta espiritual es un espacio de acompañamiento donde exploramos tu situación desde una perspectiva energética y espiritual. No es adivinación ni dependencia — es comprensión e integración para tu crecimiento personal.
+              </p>
+            </div>
+
+            {/* Do's and Don'ts */}
+            <div className="grid md:grid-cols-2 gap-8">
+              <div className="p-8 rounded-2xl bg-sage/20 border border-sage/30">
+                <h3 className="font-heading text-2xl text-foreground mb-6 flex items-center gap-2">
+                  <Check className="w-6 h-6 text-sage-dark" />
+                  Lo que SÍ hacemos
+                </h3>
+                <ul className="space-y-3">
+                  {dosList.map((item) => (
+                    <li key={item} className="flex items-start gap-3 text-foreground">
+                      <Check className="w-5 h-5 text-sage-dark flex-shrink-0 mt-0.5" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              <div className="p-8 rounded-2xl bg-card border border-border">
+                <h3 className="font-heading text-2xl text-foreground mb-6 flex items-center gap-2">
+                  <X className="w-6 h-6 text-muted-foreground" />
+                  Lo que NO hacemos
+                </h3>
+                <ul className="space-y-3">
+                  {dontsList.map((item) => (
+                    <li key={item} className="flex items-start gap-3 text-muted-foreground">
+                      <X className="w-5 h-5 flex-shrink-0 mt-0.5" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Detailed Services */}
+      <section className="py-20 bg-cream-dark">
+        <div className="container mx-auto px-4 lg:px-8">
+          <div className="text-center space-y-4 mb-16">
+            <span className="text-primary font-body text-sm uppercase tracking-widest">
+              En Detalle
+            </span>
+            <h2 className="font-heading text-4xl font-light text-foreground">
+              Servicios <span className="text-gradient-gold font-medium">Detallados</span>
+            </h2>
+          </div>
+
+          <div className="space-y-16">
+            {services.map((service, index) => (
+              <div
+                key={service.title}
+                className={`grid lg:grid-cols-2 gap-12 items-center ${
+                  index % 2 === 1 ? "lg:flex-row-reverse" : ""
+                }`}
+              >
+                <div className={`space-y-6 ${index % 2 === 1 ? "lg:order-2" : ""}`}>
+                  <div className="flex items-center gap-4">
+                    <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center">
+                      <service.icon className="w-7 h-7 text-primary" />
+                    </div>
+                    <h3 className="font-heading text-3xl font-medium text-foreground">
+                      {service.title}
+                    </h3>
+                  </div>
+
+                  <div className="space-y-4">
+                    <div>
+                      <h4 className="font-heading text-lg font-medium text-foreground mb-2">
+                        ¿Para quién?
+                      </h4>
+                      <p className="text-muted-foreground">{service.forWho}</p>
+                    </div>
+
+                    <div>
+                      <h4 className="font-heading text-lg font-medium text-foreground mb-2">
+                        ¿Qué incluye?
+                      </h4>
+                      <ul className="space-y-2">
+                        {service.includes.map((item) => (
+                          <li key={item} className="flex items-start gap-2 text-muted-foreground">
+                            <Check className="w-4 h-4 text-primary flex-shrink-0 mt-1" />
+                            <span>{item}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+
+                    <div>
+                      <h4 className="font-heading text-lg font-medium text-foreground mb-2">
+                        Resultado esperado
+                      </h4>
+                      <p className="text-muted-foreground">{service.result}</p>
+                    </div>
+
+                    <div className="p-4 rounded-lg bg-sage/20 border border-sage/30">
+                      <p className="text-sm text-sage-dark italic">
+                        <strong>Nota ética:</strong> {service.ethics}
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div className={`${index % 2 === 1 ? "lg:order-1" : ""}`}>
+                  {service.image ? (
+                    <div className="aspect-[4/3] rounded-2xl overflow-hidden shadow-card">
+                      <img
+                        src={service.image}
+                        alt={service.title}
+                        className="w-full h-full object-cover"
+                      />
+                    </div>
+                  ) : (
+                    <div className="aspect-[4/3] rounded-2xl bg-gradient-hero flex items-center justify-center border border-gold/20">
+                      <service.icon className="w-24 h-24 text-gold/30" />
+                    </div>
+                  )}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Process Steps */}
+      <section className="py-20 bg-background">
+        <div className="container mx-auto px-4 lg:px-8">
+          <div className="text-center space-y-4 mb-16">
+            <span className="text-primary font-body text-sm uppercase tracking-widest">
+              El Proceso
+            </span>
+            <h2 className="font-heading text-4xl font-light text-foreground">
+              Paso a <span className="text-gradient-gold font-medium">Paso</span>
+            </h2>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+            {processSteps.map((step) => (
+              <div
+                key={step.number}
+                className="p-6 rounded-2xl bg-card border border-border hover:border-gold/30 transition-colors"
+              >
+                <span className="text-5xl font-heading font-light text-gold/30">
+                  {step.number}
+                </span>
+                <h3 className="font-heading text-xl font-medium text-foreground mt-4 mb-2">
+                  {step.title}
+                </h3>
+                <p className="text-muted-foreground text-sm">
+                  {step.description}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 7-Day Plan */}
+      <section className="py-20 bg-sage/20">
+        <div className="container mx-auto px-4 lg:px-8">
+          <div className="max-w-4xl mx-auto">
+            <div className="text-center space-y-4 mb-12">
+              <span className="text-sage-dark font-body text-sm uppercase tracking-widest">
+                Plan de Higiene Energética
+              </span>
+              <h2 className="font-heading text-4xl font-light text-foreground">
+                7 Días de <span className="italic">Limpieza</span>
+              </h2>
+              <p className="text-lg text-muted-foreground">
+                Un plan sencillo para mantener tu energía clara después de tu sesión.
+              </p>
+            </div>
+
+            <Accordion type="single" collapsible className="space-y-3">
+              {sevenDayPlan.map((day) => (
+                <AccordionItem
+                  key={day.day}
+                  value={day.day}
+                  className="bg-background rounded-xl border border-border px-6"
+                >
+                  <AccordionTrigger className="hover:no-underline py-4">
+                    <div className="flex items-center gap-4">
+                      <span className="w-16 h-8 rounded-full bg-sage/30 flex items-center justify-center text-sm font-medium text-sage-dark">
+                        {day.day}
+                      </span>
+                      <span className="font-heading text-lg text-foreground">
+                        {day.title}
+                      </span>
+                    </div>
+                  </AccordionTrigger>
+                  <AccordionContent className="pb-4 text-muted-foreground">
+                    {day.activity}
+                  </AccordionContent>
+                </AccordionItem>
+              ))}
+            </Accordion>
+          </div>
+        </div>
+      </section>
+
+      {/* Disclaimer */}
+      <section className="py-16 bg-card border-t border-b border-border">
+        <div className="container mx-auto px-4 lg:px-8">
+          <div className="max-w-3xl mx-auto text-center space-y-4">
+            <Sparkles className="w-8 h-8 text-primary mx-auto" />
+            <h3 className="font-heading text-2xl text-foreground">
+              Aviso Importante
+            </h3>
+            <p className="text-muted-foreground leading-relaxed">
+              Nuestros servicios no sustituyen atención médica, psicológica o psiquiátrica profesional. Si experimentas crisis emocionales graves, síntomas físicos persistentes o pensamientos de autolesión, te recomendamos buscar ayuda profesional especializada de inmediato.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section className="py-20 bg-gradient-hero">
+        <div className="container mx-auto px-4 lg:px-8">
+          <div className="max-w-3xl mx-auto text-center space-y-8">
+            <h2 className="font-heading text-4xl font-light text-foreground">
+              ¿Listo para comenzar tu proceso?
+            </h2>
+            <p className="text-lg text-muted-foreground">
+              Reserva tu consulta o escríbenos para evaluar tu caso.
+            </p>
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+              <Button variant="hero" size="xl" asChild>
+                <Link to="/sobre-nosotros#contacto">
+                  Reserva tu Consulta
+                  <ArrowRight className="w-5 h-5" />
+                </Link>
+              </Button>
+              <Button variant="ethereal" size="xl" asChild>
+                <Link to="/sobre-nosotros">
+                  Conocer Más
+                </Link>
+              </Button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <Footer />
+    </div>
+  );
+};
+
+export default ServicesPage;
