@@ -60,6 +60,11 @@ export default {
           DEFAULT: "hsl(var(--cream))",
           dark: "hsl(var(--cream-dark))",
         },
+        celestial: {
+          DEFAULT: "hsl(var(--celestial))",
+          light: "hsl(var(--celestial-light))",
+          dark: "hsl(var(--celestial-dark))",
+        },
         sage: {
           DEFAULT: "hsl(var(--sage))",
           dark: "hsl(var(--sage-dark))",

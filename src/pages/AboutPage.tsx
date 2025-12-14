@@ -1,9 +1,10 @@
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Heart, Star, Lightbulb, Scale, Sparkles, Mail, Phone, MapPin, Clock, Globe, ChevronDown } from "lucide-react";
+import { ArrowRight, Heart, Star, Lightbulb, Scale, Sparkles, Mail, Phone, MapPin, Clock, Globe } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
-import energyOrb from "@/assets/energy-orb.jpg";
+import healerPortrait from "@/assets/healer-portrait.jpg";
+import consultationSession from "@/assets/consultation-session.jpg";
 import {
   Accordion,
   AccordionContent,
@@ -56,14 +57,16 @@ const AboutPage = () => {
       <Navigation />
 
       {/* Hero */}
-      <section className="pt-32 pb-20 bg-gradient-ethereal">
-        <div className="container mx-auto px-4 lg:px-8">
+      <section className="pt-32 pb-20 bg-gradient-ethereal relative overflow-hidden">
+        <div className="absolute top-20 left-0 w-96 h-96 rounded-full bg-celestial/10 blur-3xl" />
+        <div className="absolute bottom-0 right-0 w-64 h-64 rounded-full bg-gold/10 blur-3xl" />
+        <div className="container relative z-10 mx-auto px-4 lg:px-8">
           <div className="max-w-3xl mx-auto text-center space-y-6">
-            <span className="text-primary font-body text-sm uppercase tracking-widest">
+            <span className="text-celestial font-body text-sm uppercase tracking-widest">
               Sobre Nosotros
             </span>
             <h1 className="font-heading text-5xl md:text-6xl font-light text-foreground">
-              Nuestra <span className="text-gradient-gold font-medium">Visión</span>
+              Nuestra <span className="text-gradient-dual font-medium">Visión</span>
             </h1>
             <p className="text-xl text-muted-foreground leading-relaxed">
               Un espacio de luz, claridad y acompañamiento espiritual auténtico.
@@ -78,11 +81,11 @@ const AboutPage = () => {
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div className="space-y-8">
               <div className="space-y-4">
-                <span className="text-primary font-body text-sm uppercase tracking-widest">
+                <span className="text-celestial font-body text-sm uppercase tracking-widest">
                   Quiénes Somos
                 </span>
                 <h2 className="font-heading text-4xl font-light text-foreground">
-                  Inner Soul <span className="text-gradient-gold font-medium">Bright</span>
+                  Inner Soul <span className="text-gradient-dual font-medium">Bright</span>
                 </h2>
               </div>
               
@@ -102,14 +105,29 @@ const AboutPage = () => {
             <div className="relative">
               <div className="aspect-square rounded-3xl overflow-hidden shadow-card">
                 <img
-                  src={energyOrb}
-                  alt="Luz y energía espiritual"
+                  src={healerPortrait}
+                  alt="Mujer en meditación con energía espiritual"
                   className="w-full h-full object-cover"
                 />
               </div>
-              <div className="absolute -bottom-6 -right-6 w-32 h-32 rounded-2xl bg-sage/30 backdrop-blur-sm border border-sage/40 flex items-center justify-center">
-                <Heart className="w-12 h-12 text-sage-dark" />
+              <div className="absolute -bottom-6 -right-6 w-32 h-32 rounded-2xl bg-celestial/20 backdrop-blur-sm border border-celestial/30 flex items-center justify-center">
+                <Heart className="w-12 h-12 text-celestial-dark" />
               </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Consultation Image Section */}
+      <section className="py-12 bg-background">
+        <div className="container mx-auto px-4 lg:px-8">
+          <div className="max-w-5xl mx-auto">
+            <div className="aspect-[21/9] rounded-3xl overflow-hidden shadow-card">
+              <img
+                src={consultationSession}
+                alt="Sesión de consulta espiritual entre dos personas"
+                className="w-full h-full object-cover"
+              />
             </div>
           </div>
         </div>
@@ -131,13 +149,15 @@ const AboutPage = () => {
           </div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-6">
-            {values.map((value) => (
+            {values.map((value, index) => (
               <div
                 key={value.title}
-                className="p-6 rounded-2xl bg-background border border-border hover:border-gold/30 hover:shadow-card transition-all text-center"
+                className="p-6 rounded-2xl bg-background border border-border hover:border-celestial/30 hover:shadow-card transition-all text-center"
               >
-                <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mx-auto mb-4">
-                  <value.icon className="w-7 h-7 text-primary" />
+                <div className={`w-14 h-14 rounded-xl flex items-center justify-center mx-auto mb-4 ${
+                  index % 2 === 0 ? 'bg-primary/10' : 'bg-celestial/10'
+                }`}>
+                  <value.icon className={`w-7 h-7 ${index % 2 === 0 ? 'text-primary' : 'text-celestial'}`} />
                 </div>
                 <h3 className="font-heading text-lg font-medium text-foreground mb-2">
                   {value.title}
@@ -149,7 +169,7 @@ const AboutPage = () => {
             ))}
           </div>
 
-          <blockquote className="mt-16 max-w-3xl mx-auto text-center py-8 px-12 bg-background rounded-2xl shadow-soft border border-gold/10">
+          <blockquote className="mt-16 max-w-3xl mx-auto text-center py-8 px-12 bg-background rounded-2xl shadow-soft border border-celestial/10">
             <p className="font-heading text-2xl text-foreground italic">
               "Fuera de la caridad no hay salvación. La práctica del bien es el camino seguro hacia la elevación del espíritu."
             </p>
@@ -165,11 +185,11 @@ const AboutPage = () => {
         <div className="container mx-auto px-4 lg:px-8">
           <div className="max-w-3xl mx-auto">
             <div className="text-center space-y-4 mb-12">
-              <span className="text-primary font-body text-sm uppercase tracking-widest">
+              <span className="text-celestial font-body text-sm uppercase tracking-widest">
                 Preguntas Frecuentes
               </span>
               <h2 className="font-heading text-4xl font-light text-foreground">
-                Resuelve tus <span className="text-gradient-gold font-medium">dudas</span>
+                Resuelve tus <span className="text-gradient-dual font-medium">dudas</span>
               </h2>
             </div>
 
@@ -196,11 +216,11 @@ const AboutPage = () => {
       </section>
 
       {/* Ethics */}
-      <section className="py-20 bg-sage/20">
+      <section className="py-20 bg-celestial-light/20">
         <div className="container mx-auto px-4 lg:px-8">
           <div className="max-w-4xl mx-auto">
             <div className="text-center space-y-4 mb-12">
-              <span className="text-sage-dark font-body text-sm uppercase tracking-widest">
+              <span className="text-celestial-dark font-body text-sm uppercase tracking-widest">
                 Código Ético
               </span>
               <h2 className="font-heading text-4xl font-light text-foreground">
@@ -209,13 +229,15 @@ const AboutPage = () => {
             </div>
 
             <div className="grid sm:grid-cols-2 gap-4">
-              {ethicsPrinciples.map((principle) => (
+              {ethicsPrinciples.map((principle, index) => (
                 <div
                   key={principle}
                   className="flex items-start gap-3 p-5 rounded-xl bg-background border border-border"
                 >
-                  <div className="w-6 h-6 rounded-full bg-sage/30 flex items-center justify-center flex-shrink-0 mt-0.5">
-                    <Sparkles className="w-3 h-3 text-sage-dark" />
+                  <div className={`w-6 h-6 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5 ${
+                    index % 2 === 0 ? 'bg-celestial/20' : 'bg-gold/20'
+                  }`}>
+                    <Sparkles className={`w-3 h-3 ${index % 2 === 0 ? 'text-celestial-dark' : 'text-gold-dark'}`} />
                   </div>
                   <span className="text-foreground">{principle}</span>
                 </div>
@@ -234,7 +256,7 @@ const AboutPage = () => {
                 Contacto
               </span>
               <h2 className="font-heading text-4xl font-light text-foreground">
-                Reserva tu <span className="text-gradient-gold font-medium">Consulta</span>
+                Reserva tu <span className="text-gradient-dual font-medium">Consulta</span>
               </h2>
             </div>
 
@@ -246,21 +268,21 @@ const AboutPage = () => {
                   </h3>
                   <div className="space-y-4">
                     <div className="flex items-center gap-3 text-muted-foreground">
-                      <Clock className="w-5 h-5 text-primary" />
+                      <Clock className="w-5 h-5 text-celestial" />
                       <span>Duración: 60-90 minutos aprox.</span>
                     </div>
                     <div className="flex items-center gap-3 text-muted-foreground">
-                      <Globe className="w-5 h-5 text-primary" />
+                      <Globe className="w-5 h-5 text-celestial" />
                       <span>Modalidad: Online o Presencial</span>
                     </div>
                     <div className="flex items-center gap-3 text-muted-foreground">
-                      <MapPin className="w-5 h-5 text-primary" />
+                      <MapPin className="w-5 h-5 text-celestial" />
                       <span>Atención Internacional</span>
                     </div>
                   </div>
                 </div>
 
-                <div className="p-6 rounded-2xl bg-cream-dark border border-gold/10">
+                <div className="p-6 rounded-2xl bg-celestial-light/30 border border-celestial/20">
                   <h3 className="font-heading text-xl font-medium text-foreground mb-4">
                     Para Reservar
                   </h3>
@@ -270,31 +292,33 @@ const AboutPage = () => {
                   <div className="space-y-3">
                     <a
                       href="mailto:hello@innersoulbright.com"
-                      className="flex items-center gap-3 p-4 rounded-xl bg-background border border-border hover:border-gold/30 transition-colors"
+                      className="flex items-center gap-3 p-4 rounded-xl bg-background border border-border hover:border-celestial/30 transition-colors"
                     >
-                      <Mail className="w-5 h-5 text-primary" />
+                      <Mail className="w-5 h-5 text-celestial" />
                       <span className="text-foreground">hello@innersoulbright.com</span>
                     </a>
                     <a
                       href="https://wa.me/1234567890"
-                      className="flex items-center gap-3 p-4 rounded-xl bg-background border border-border hover:border-gold/30 transition-colors"
+                      className="flex items-center gap-3 p-4 rounded-xl bg-background border border-border hover:border-celestial/30 transition-colors"
                     >
-                      <Phone className="w-5 h-5 text-primary" />
+                      <Phone className="w-5 h-5 text-celestial" />
                       <span className="text-foreground">WhatsApp</span>
                     </a>
                   </div>
                 </div>
               </div>
 
-              <div className="p-8 rounded-2xl bg-gradient-hero border border-gold/20 flex flex-col items-center justify-center text-center">
-                <Sparkles className="w-16 h-16 text-primary mb-6" />
-                <h3 className="font-heading text-2xl text-foreground mb-4">
+              <div className="p-8 rounded-2xl bg-gradient-hero border border-celestial/20 flex flex-col items-center justify-center text-center relative overflow-hidden">
+                <div className="absolute top-0 right-0 w-32 h-32 rounded-full bg-celestial/10 blur-2xl" />
+                <div className="absolute bottom-0 left-0 w-24 h-24 rounded-full bg-gold/10 blur-2xl" />
+                <Sparkles className="w-16 h-16 text-celestial mb-6 relative z-10" />
+                <h3 className="font-heading text-2xl text-foreground mb-4 relative z-10">
                   ¿Tienes dudas?
                 </h3>
-                <p className="text-muted-foreground mb-6">
+                <p className="text-muted-foreground mb-6 relative z-10">
                   Si no estás seguro/a de si este servicio es para ti, escríbenos y evaluaremos tu caso sin compromiso.
                 </p>
-                <Button variant="hero" size="lg" asChild>
+                <Button variant="hero" size="lg" asChild className="relative z-10">
                   <a href="mailto:hello@innersoulbright.com">
                     Escríbenos
                     <ArrowRight className="w-4 h-4" />
@@ -314,8 +338,8 @@ const AboutPage = () => {
               "Que la luz de tu conciencia se eleve por encima de toda sombra, y que encuentres en tu camino la paz y claridad que mereces."
             </blockquote>
             <div className="flex items-center justify-center gap-2">
-              <Sparkles className="w-5 h-5 text-primary" />
-              <span className="font-heading text-xl text-gradient-gold font-medium">
+              <Sparkles className="w-5 h-5 text-celestial" />
+              <span className="font-heading text-xl text-gradient-dual font-medium">
                 Inner Soul Bright
               </span>
             </div>
