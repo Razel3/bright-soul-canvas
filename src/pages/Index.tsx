@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowRight, Sparkles, Eye, Leaf, Shield, Compass, Heart, Lock, Users } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
-import healingSession from "@/assets/healing-session.jpg";
+import forestLight from "@/assets/forest-light.jpg";
 import energyHealingHands from "@/assets/energy-healing-hands.jpg";
 
 const Index = () => {
@@ -46,11 +46,11 @@ const Index = () => {
         {/* Background Image */}
         <div className="absolute inset-0 z-0">
           <img
-            src={healingSession}
-            alt="Sesión de sanación espiritual con luz dorada y azul"
+            src={forestLight}
+            alt="Bosque sereno con luz dorada filtrándose entre los árboles"
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-background/40 via-background/30 to-background" />
+          <div className="absolute inset-0 bg-gradient-to-b from-background/60 via-background/50 to-background" />
         </div>
 
         {/* Floating Orbs */}
@@ -87,14 +87,14 @@ const Index = () => {
             {/* CTAs */}
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
               <Button variant="hero" size="xl" asChild>
-                <Link to="/sobre-nosotros#contacto">
+                <Link to="/servicios">
                   Reserva tu Consulta
                   <ArrowRight className="w-5 h-5" />
                 </Link>
               </Button>
               <Button variant="ethereal" size="xl" asChild>
                 <Link to="/servicios">
-                  Explora Cómo Trabajamos
+                  Explora Cómo Trabajo
                 </Link>
               </Button>
             </div>
@@ -177,7 +177,7 @@ const Index = () => {
             <blockquote className="relative py-8 px-12 bg-background rounded-2xl shadow-soft border border-celestial/10">
               <div className="absolute top-4 left-6 text-6xl text-celestial/20 font-heading">"</div>
               <p className="font-heading text-2xl md:text-3xl text-foreground italic relative z-10">
-                No trabajamos desde el miedo. Trabajamos desde la luz, la calma y la responsabilidad.
+                Trabajo desde la luz, la calma y la responsabilidad.
               </p>
             </blockquote>
           </div>
@@ -273,7 +273,7 @@ const Index = () => {
               Si buscas fortalecer tu camino con claridad y protección, este es un espacio seguro para hacerlo.
             </p>
             <Button variant="hero" size="xl" asChild>
-              <Link to="/sobre-nosotros#contacto">
+              <Link to="/servicios">
                 Reserva tu Consulta
                 <ArrowRight className="w-5 h-5" />
               </Link>
