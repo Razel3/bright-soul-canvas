@@ -34,7 +34,7 @@ const ServicesPage = () => {
       icon: Leaf,
       title: "Limpieza Energética y Espiritual",
       image: healingSession,
-      forWho: "Para quienes sienten cansancio inexplicable, cargas emocionales persistentes o energías que no les pertenecen.",
+      forWho: "Para quienes sienten cansancio inexplicable, cargas emocionales persistentes o energías que no les pertenecen. También acompaño desde la parte espiritual las terapias médicas (apoyo espiritual).",
       includes: [
         "Liberación de energías densas",
         "Corte de vínculos energéticos no saludables",
@@ -78,32 +78,38 @@ const ServicesPage = () => {
     {
       number: "01",
       title: "Intención y Contexto",
-      description: "Compartimos una conversación inicial para entender tu situación, necesidades y establecer la intención de trabajo.",
+      description: "Conversación inicial para entender tu situación y establecer la intención de trabajo.",
+      optional: false,
     },
     {
       number: "02",
       title: "Lectura Energética",
-      description: "Exploramos tu campo energético para identificar información relevante, bloqueos y mensajes para ti.",
+      description: "Exploramos tu campo energético para identificar información relevante y bloqueos.",
+      optional: true,
     },
     {
       number: "03",
       title: "Limpieza",
-      description: "Si es necesario, procedemos a liberar energías densas, cargas y vínculos que no te sirven.",
+      description: "Liberación de energías densas, cargas y vínculos que no te sirven.",
+      optional: true,
     },
     {
       number: "04",
       title: "Protección",
-      description: "Fortalecemos tu campo energético y te entregamos herramientas de autocuidado y protección.",
+      description: "Fortalecimiento de tu campo energético y herramientas de autocuidado.",
+      optional: true,
     },
     {
       number: "05",
       title: "Integración",
-      description: "Cerramos con recomendaciones prácticas y un plan de seguimiento para mantener tu bienestar.",
+      description: "Recomendaciones prácticas y plan para mantener tu bienestar.",
+      optional: false,
     },
     {
       number: "06",
       title: "Seguimiento",
-      description: "Ofrecemos sesiones de seguimiento opcionales para acompañar tu proceso de manera continua.",
+      description: "Sesiones de seguimiento para acompañar tu proceso de manera continua.",
+      optional: true,
     },
   ];
 
@@ -131,8 +137,6 @@ const ServicesPage = () => {
     "Dependencia o consultas repetitivas",
     "Promesas de resultados garantizados",
     "Intervención en decisiones médicas o psicológicas",
-    "Trabajo con menores sin consentimiento parental",
-    "Rituales o prácticas que generen miedo",
   ];
 
   return (
@@ -302,12 +306,20 @@ const ServicesPage = () => {
             </h2>
           </div>
 
+          <p className="text-center text-muted-foreground mb-8 max-w-2xl mx-auto">
+            Cada proceso es único. Algunos pasos son opcionales según tus necesidades específicas.
+          </p>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
-            {processSteps.map((step, index) => (
+            {processSteps.map((step) => (
               <div
                 key={step.number}
-                className="p-6 rounded-2xl bg-card border border-border hover:border-celestial/30 transition-colors group"
+                className="p-6 rounded-2xl bg-card border border-border hover:border-celestial/30 transition-colors group relative"
               >
+                {step.optional && (
+                  <span className="absolute top-3 right-3 text-xs px-2 py-1 rounded-full bg-celestial/10 text-celestial-dark">
+                    Opcional
+                  </span>
+                )}
                 <span className="text-5xl font-heading font-light text-gradient-dual">
                   {step.number}
                 </span>
