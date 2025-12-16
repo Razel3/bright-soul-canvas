@@ -1,12 +1,12 @@
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Eye, Leaf, Shield, Compass, Check, X, Sparkles } from "lucide-react";
+import { ArrowRight, Eye, Leaf, Shield, Compass, Check, X, Sparkles, Star } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
-import healerPortrait from "@/assets/healer-portrait.jpg";
-import energyHealingHands from "@/assets/energy-healing-hands.jpg";
-import healingSession from "@/assets/healing-session.jpg";
-import consultationSession from "@/assets/consultation-session.jpg";
+import serviceReading from "@/assets/service-reading.jpg";
+import serviceCleansing from "@/assets/service-cleansing.jpg";
+import serviceProtection from "@/assets/service-protection.jpg";
+import serviceAlignment from "@/assets/service-alignment.jpg";
 import {
   Accordion,
   AccordionContent,
@@ -19,7 +19,9 @@ const ServicesPage = () => {
     {
       icon: Eye,
       title: "Lectura Energética",
-      image: healerPortrait,
+      subtitle: "Comprensión Profunda",
+      image: serviceReading,
+      color: "celestial",
       forWho: "Para quienes buscan comprender su situación actual desde una perspectiva energética y espiritual.",
       includes: [
         "Análisis del campo energético personal",
@@ -32,8 +34,10 @@ const ServicesPage = () => {
     },
     {
       icon: Leaf,
-      title: "Limpieza Energética y Espiritual",
-      image: healingSession,
+      title: "Limpieza Energética",
+      subtitle: "Liberación y Renovación",
+      image: serviceCleansing,
+      color: "sage",
       forWho: "Para quienes sienten cansancio inexplicable, cargas emocionales persistentes o energías que no les pertenecen. También acompaño desde la parte espiritual las terapias médicas (apoyo espiritual).",
       includes: [
         "Liberación de energías densas",
@@ -47,7 +51,9 @@ const ServicesPage = () => {
     {
       icon: Shield,
       title: "Protección Espiritual",
-      image: energyHealingHands,
+      subtitle: "Fortaleza Interior",
+      image: serviceProtection,
+      color: "gold",
       forWho: "Para quienes se sienten vulnerables energéticamente, trabajan con personas o experimentan ataques energéticos.",
       includes: [
         "Fortalecimiento del campo áurico",
@@ -60,8 +66,10 @@ const ServicesPage = () => {
     },
     {
       icon: Compass,
-      title: "Alineación y Propósito de Vida",
-      image: consultationSession,
+      title: "Alineación y Propósito",
+      subtitle: "Tu Camino de Vida",
+      image: serviceAlignment,
+      color: "celestial",
       forWho: "Para quienes buscan reconectar con su esencia, encontrar dirección o tomar decisiones importantes.",
       includes: [
         "Exploración de tu misión de vida",
@@ -211,10 +219,10 @@ const ServicesPage = () => {
         </div>
       </section>
 
-      {/* Detailed Services */}
-      <section className="py-20 bg-cream-dark">
+      {/* Detailed Services - Creative Layout */}
+      <section className="py-20 bg-cream-dark overflow-hidden">
         <div className="container mx-auto px-4 lg:px-8">
-          <div className="text-center space-y-4 mb-16">
+          <div className="text-center space-y-4 mb-20">
             <span className="text-celestial font-body text-sm uppercase tracking-widest">
               En Detalle
             </span>
@@ -223,72 +231,180 @@ const ServicesPage = () => {
             </h2>
           </div>
 
-          <div className="space-y-16">
-            {services.map((service, index) => (
-              <div
-                key={service.title}
-                className={`grid lg:grid-cols-2 gap-12 items-center ${
-                  index % 2 === 1 ? "lg:flex-row-reverse" : ""
-                }`}
-              >
-                <div className={`space-y-6 ${index % 2 === 1 ? "lg:order-2" : ""}`}>
-                  <div className="flex items-center gap-4">
-                    <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-gold/20 to-celestial/20 flex items-center justify-center">
-                      <service.icon className="w-7 h-7 text-celestial-dark" />
-                    </div>
-                    <h3 className="font-heading text-3xl font-medium text-foreground">
-                      {service.title}
-                    </h3>
-                  </div>
-
-                  <div className="space-y-4">
-                    <div>
-                      <h4 className="font-heading text-lg font-medium text-foreground mb-2">
-                        ¿Para quién?
-                      </h4>
-                      <p className="text-muted-foreground">{service.forWho}</p>
-                    </div>
-
-                    <div>
-                      <h4 className="font-heading text-lg font-medium text-foreground mb-2">
-                        ¿Qué incluye?
-                      </h4>
-                      <ul className="space-y-2">
-                        {service.includes.map((item) => (
-                          <li key={item} className="flex items-start gap-2 text-muted-foreground">
-                            <Check className="w-4 h-4 text-celestial flex-shrink-0 mt-1" />
-                            <span>{item}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-
-                    <div>
-                      <h4 className="font-heading text-lg font-medium text-foreground mb-2">
-                        Resultado esperado
-                      </h4>
-                      <p className="text-muted-foreground">{service.result}</p>
-                    </div>
-
-                    <div className="p-4 rounded-lg bg-celestial-light/30 border border-celestial/20">
-                      <p className="text-sm text-celestial-dark italic">
-                        <strong>Nota ética:</strong> {service.ethics}
-                      </p>
-                    </div>
-                  </div>
+          {/* Service 1 - Full Width Hero Card */}
+          <div className="mb-24">
+            <div className="relative rounded-3xl overflow-hidden bg-gradient-to-br from-celestial-light/40 to-background shadow-elegant">
+              <div className="grid lg:grid-cols-2">
+                <div className="relative aspect-square lg:aspect-auto">
+                  <img
+                    src={services[0].image}
+                    alt={services[0].title}
+                    className="w-full h-full object-cover"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-r from-transparent to-celestial-light/60 lg:block hidden" />
                 </div>
-
-                <div className={`${index % 2 === 1 ? "lg:order-1" : ""}`}>
-                  <div className="aspect-[4/3] rounded-2xl overflow-hidden shadow-card">
-                    <img
-                      src={service.image}
-                      alt={service.title}
-                      className="w-full h-full object-cover"
-                    />
+                <div className="p-8 lg:p-12 flex flex-col justify-center relative">
+                  <div className="absolute top-8 right-8 w-20 h-20 rounded-full bg-celestial/10 blur-2xl" />
+                  <div className="flex items-center gap-3 mb-4">
+                    <div className="w-12 h-12 rounded-full bg-celestial/20 flex items-center justify-center">
+                      <Eye className="w-6 h-6 text-celestial-dark" />
+                    </div>
+                    <span className="text-celestial-dark text-sm uppercase tracking-widest font-medium">
+                      {services[0].subtitle}
+                    </span>
+                  </div>
+                  <h3 className="font-heading text-4xl font-medium text-foreground mb-6">
+                    {services[0].title}
+                  </h3>
+                  <p className="text-muted-foreground mb-6 leading-relaxed">{services[0].forWho}</p>
+                  <div className="grid grid-cols-2 gap-3 mb-6">
+                    {services[0].includes.map((item) => (
+                      <div key={item} className="flex items-start gap-2">
+                        <Star className="w-4 h-4 text-celestial flex-shrink-0 mt-0.5" />
+                        <span className="text-sm text-foreground">{item}</span>
+                      </div>
+                    ))}
+                  </div>
+                  <div className="p-4 rounded-xl bg-background/60 backdrop-blur border border-celestial/20">
+                    <p className="text-sm text-celestial-dark italic">{services[0].ethics}</p>
                   </div>
                 </div>
               </div>
-            ))}
+            </div>
+          </div>
+
+          {/* Service 2 - Split with Overlapping Image */}
+          <div className="mb-24">
+            <div className="grid lg:grid-cols-12 gap-8 items-center">
+              <div className="lg:col-span-5 lg:order-2 relative">
+                <div className="absolute -inset-4 bg-gradient-to-br from-sage/30 to-sage-dark/20 rounded-3xl blur-xl" />
+                <div className="relative aspect-[3/4] rounded-3xl overflow-hidden shadow-card">
+                  <img
+                    src={services[1].image}
+                    alt={services[1].title}
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+                <div className="absolute -bottom-6 -left-6 w-32 h-32 rounded-2xl bg-sage/30 backdrop-blur-sm border border-sage/40 flex items-center justify-center">
+                  <Leaf className="w-12 h-12 text-sage-dark" />
+                </div>
+              </div>
+              <div className="lg:col-span-7 lg:order-1 lg:pr-12">
+                <span className="text-sage-dark text-sm uppercase tracking-widest font-medium">
+                  {services[1].subtitle}
+                </span>
+                <h3 className="font-heading text-4xl font-medium text-foreground mt-2 mb-6">
+                  {services[1].title}
+                </h3>
+                <p className="text-lg text-muted-foreground mb-8 leading-relaxed">{services[1].forWho}</p>
+                <div className="space-y-4 mb-8">
+                  {services[1].includes.map((item, idx) => (
+                    <div key={item} className="flex items-center gap-4 p-3 rounded-xl bg-sage-light/30 border border-sage/20">
+                      <span className="w-8 h-8 rounded-full bg-sage/30 flex items-center justify-center text-sm font-medium text-sage-dark">
+                        {idx + 1}
+                      </span>
+                      <span className="text-foreground">{item}</span>
+                    </div>
+                  ))}
+                </div>
+                <div className="flex items-start gap-3 p-4 rounded-xl bg-card border border-border">
+                  <Sparkles className="w-5 h-5 text-sage flex-shrink-0 mt-0.5" />
+                  <p className="text-sm text-muted-foreground">{services[1].result}</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Service 3 - Centered with Decorative Elements */}
+          <div className="mb-24 relative">
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full bg-gradient-radial from-gold/10 to-transparent blur-3xl" />
+            <div className="relative max-w-5xl mx-auto">
+              <div className="text-center mb-12">
+                <div className="inline-flex items-center gap-3 mb-4 px-6 py-3 rounded-full bg-gold/10 border border-gold/30">
+                  <Shield className="w-5 h-5 text-gold-dark" />
+                  <span className="text-gold-dark text-sm uppercase tracking-widest font-medium">
+                    {services[2].subtitle}
+                  </span>
+                </div>
+                <h3 className="font-heading text-4xl font-medium text-foreground mb-4">
+                  {services[2].title}
+                </h3>
+                <p className="text-lg text-muted-foreground max-w-2xl mx-auto">{services[2].forWho}</p>
+              </div>
+              <div className="relative aspect-[21/9] rounded-3xl overflow-hidden shadow-elegant mb-12">
+                <img
+                  src={services[2].image}
+                  alt={services[2].title}
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-background/80 via-transparent to-transparent" />
+                <div className="absolute bottom-0 left-0 right-0 p-8">
+                  <div className="flex flex-wrap justify-center gap-4">
+                    {services[2].includes.map((item) => (
+                      <div key={item} className="px-4 py-2 rounded-full bg-background/80 backdrop-blur-sm border border-gold/30 text-sm text-foreground">
+                        {item}
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+              <div className="grid md:grid-cols-2 gap-6">
+                <div className="p-6 rounded-2xl bg-gold-light/30 border border-gold/20">
+                  <h4 className="font-heading text-lg font-medium text-foreground mb-2">Resultado Esperado</h4>
+                  <p className="text-muted-foreground">{services[2].result}</p>
+                </div>
+                <div className="p-6 rounded-2xl bg-card border border-border">
+                  <h4 className="font-heading text-lg font-medium text-foreground mb-2">Nota Ética</h4>
+                  <p className="text-muted-foreground italic">{services[2].ethics}</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Service 4 - Timeline Style */}
+          <div className="relative">
+            <div className="grid lg:grid-cols-2 gap-12 items-center">
+              <div className="relative">
+                <div className="aspect-[4/5] rounded-3xl overflow-hidden shadow-card">
+                  <img
+                    src={services[3].image}
+                    alt={services[3].title}
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+                <div className="absolute -top-4 -right-4 w-24 h-24 rounded-full bg-celestial/20 backdrop-blur-sm border border-celestial/30 flex items-center justify-center">
+                  <Compass className="w-10 h-10 text-celestial-dark" />
+                </div>
+              </div>
+              <div>
+                <span className="text-celestial-dark text-sm uppercase tracking-widest font-medium">
+                  {services[3].subtitle}
+                </span>
+                <h3 className="font-heading text-4xl font-medium text-foreground mt-2 mb-6">
+                  {services[3].title}
+                </h3>
+                <p className="text-lg text-muted-foreground mb-8 leading-relaxed">{services[3].forWho}</p>
+                <div className="relative pl-8 border-l-2 border-celestial/30 space-y-6 mb-8">
+                  {services[3].includes.map((item, idx) => (
+                    <div key={item} className="relative">
+                      <div className="absolute -left-[25px] w-4 h-4 rounded-full bg-celestial/30 border-2 border-celestial" />
+                      <p className="text-foreground">{item}</p>
+                    </div>
+                  ))}
+                </div>
+                <div className="p-5 rounded-2xl bg-gradient-to-br from-celestial-light/30 to-background border border-celestial/20">
+                  <div className="flex items-start gap-3">
+                    <div className="w-10 h-10 rounded-full bg-celestial/20 flex items-center justify-center flex-shrink-0">
+                      <Sparkles className="w-5 h-5 text-celestial-dark" />
+                    </div>
+                    <div>
+                      <h4 className="font-heading font-medium text-foreground mb-1">Tu Transformación</h4>
+                      <p className="text-sm text-muted-foreground">{services[3].result}</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
