@@ -186,23 +186,23 @@ const Index = () => {
         </div>
       </section>
 
-      {/* Services Preview - IMAGE WITH OVERLAY */}
+      {/* Services Preview - IMAGE WITH DARK OVERLAY */}
       <section className="py-24 relative overflow-hidden">
-        {/* Background Image with Gradient Overlay */}
+        {/* Background Image with Dark Gradient Overlay */}
         <div className="absolute inset-0 z-0">
           <img
             src={sectionForestDark}
             alt=""
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-background/90 via-background/80 to-background/90" />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/70 to-black/80" />
         </div>
         <div className="container relative z-10 mx-auto px-4 lg:px-8">
           <div className="text-center space-y-4 mb-16">
             <span className="text-primary font-body text-sm uppercase tracking-widest">
               Servicios
             </span>
-            <h2 className="font-heading text-4xl md:text-5xl font-light text-dark-text">
+            <h2 className="font-heading text-4xl md:text-5xl font-light text-white">
               Cómo podemos <span className="text-gradient-dual font-medium">acompañarte</span>
             </h2>
           </div>
@@ -211,7 +211,7 @@ const Index = () => {
             {services.map((service, index) => (
               <div
                 key={service.title}
-                className="group p-8 rounded-2xl bg-dark-card border border-dark-muted/20 hover:border-primary/40 hover:shadow-dark transition-all duration-300"
+                className="group p-8 rounded-2xl bg-black/40 backdrop-blur-sm border border-white/10 hover:border-primary/40 hover:bg-black/50 transition-all duration-300"
               >
                 <div className={`w-14 h-14 rounded-xl flex items-center justify-center mb-6 transition-colors ${
                   index % 2 === 0 
@@ -220,10 +220,10 @@ const Index = () => {
                 }`}>
                   <service.icon className={`w-7 h-7 ${index % 2 === 0 ? 'text-primary' : 'text-celestial'}`} />
                 </div>
-                <h3 className="font-heading text-xl font-medium text-dark-text mb-3">
+                <h3 className="font-heading text-xl font-medium text-white mb-3">
                   {service.title}
                 </h3>
-                <p className="text-dark-muted text-sm leading-relaxed mb-4">
+                <p className="text-white/70 text-sm leading-relaxed mb-4">
                   {service.description}
                 </p>
                 <Link
@@ -270,23 +270,23 @@ const Index = () => {
         </div>
       </section>
 
-      {/* CTA Section - IMAGE WITH OVERLAY */}
+      {/* CTA Section - IMAGE WITH DARK OVERLAY */}
       <section className="py-24 relative overflow-hidden">
-        {/* Background Image with Gradient Overlay */}
+        {/* Background Image with Dark Gradient Overlay */}
         <div className="absolute inset-0 z-0">
           <img
             src={sectionCelestialCta}
             alt=""
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-background/85 via-background/75 to-background/85" />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/75 via-black/65 to-black/75" />
         </div>
         <div className="container relative z-10 mx-auto px-4 lg:px-8">
           <div className="max-w-3xl mx-auto text-center space-y-8">
-            <h2 className="font-heading text-4xl md:text-5xl font-light text-foreground">
+            <h2 className="font-heading text-4xl md:text-5xl font-light text-white">
               ¿Sientes que es momento de comprender lo que estás viviendo?
             </h2>
-            <p className="text-xl text-muted-foreground">
+            <p className="text-xl text-white/80">
               Si buscas fortalecer tu camino con claridad y protección, este es un espacio seguro para hacerlo.
             </p>
             <Button variant="hero" size="xl" asChild>
