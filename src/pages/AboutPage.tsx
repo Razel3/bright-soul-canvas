@@ -4,7 +4,7 @@ import { ArrowRight, Heart, Star, Lightbulb, Scale, Sparkles, Mail, Phone, MapPi
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import healerPortrait from "@/assets/healer-portrait.jpg";
-import consultationSession from "@/assets/consultation-session.jpg";
+import consultationSpace from "@/assets/consultation-space.jpg";
 import {
   Accordion,
   AccordionContent,
@@ -124,8 +124,8 @@ const AboutPage = () => {
           <div className="max-w-5xl mx-auto">
             <div className="aspect-[21/9] rounded-3xl overflow-hidden shadow-card">
               <img
-                src={consultationSession}
-                alt="Sesión de consulta espiritual entre dos personas"
+                src={consultationSpace}
+                alt="Espacio de consulta espiritual con velas y cristales"
                 className="w-full h-full object-cover"
               />
             </div>
