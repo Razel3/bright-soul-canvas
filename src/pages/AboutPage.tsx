@@ -1,10 +1,11 @@
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Heart, Star, Lightbulb, Scale, Sparkles, Mail, Phone, MapPin, Clock, Globe } from "lucide-react";
+import { ArrowRight, Heart, Star, Lightbulb, Scale, Sparkles, Mail, Phone, MapPin, Clock, Globe, Play } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import healerPortrait from "@/assets/healer-portrait.jpg";
 import consultationSpace from "@/assets/consultation-space.jpg";
+import meditationPeace from "@/assets/meditation-peace.jpg";
 import {
   Accordion,
   AccordionContent,
@@ -56,21 +57,65 @@ const AboutPage = () => {
     <div className="min-h-screen bg-background">
       <Navigation />
 
-      {/* Hero */}
-      <section className="pt-32 pb-20 bg-gradient-ethereal relative overflow-hidden">
-        <div className="absolute top-20 left-0 w-96 h-96 rounded-full bg-celestial/10 blur-3xl" />
-        <div className="absolute bottom-0 right-0 w-64 h-64 rounded-full bg-gold/10 blur-3xl" />
-        <div className="container relative z-10 mx-auto px-4 lg:px-8">
-          <div className="max-w-3xl mx-auto text-center space-y-6">
-            <span className="text-celestial font-body text-sm uppercase tracking-widest">
-              Sobre Nosotros
+      {/* Hero Fullscreen */}
+      <section className="relative min-h-screen flex items-center">
+        {/* Background Image */}
+        <div className="absolute inset-0">
+          <img
+            src={meditationPeace}
+            alt="Meditación y paz interior"
+            className="w-full h-full object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-black/40 via-black/20 to-transparent" />
+        </div>
+
+        {/* Content */}
+        <div className="container relative z-10 mx-auto px-4 lg:px-8 pt-24">
+          <div className="max-w-2xl space-y-8">
+            <span className="inline-block px-4 py-2 rounded-full bg-white/10 backdrop-blur-sm text-white/90 font-body text-sm tracking-wider border border-white/20">
+              Sanación Espiritual
             </span>
-            <h1 className="font-heading text-5xl md:text-6xl font-light text-foreground">
-              Nuestra <span className="text-gradient-dual font-medium">Visión</span>
+            <h1 className="font-heading text-5xl md:text-6xl lg:text-7xl font-light text-white leading-tight">
+              Donde la luz<br />
+              <span className="italic">encuentra tu alma.</span>
             </h1>
-            <p className="text-xl text-muted-foreground leading-relaxed">
-              Un espacio de luz, claridad y acompañamiento espiritual auténtico.
-            </p>
+            <Button 
+              variant="outline" 
+              size="lg" 
+              asChild
+              className="bg-white text-foreground hover:bg-white/90 border-0 rounded-full px-8 py-6 text-base font-medium"
+            >
+              <Link to="/servicios">
+                Descubre más
+                <ArrowRight className="w-4 h-4 ml-2" />
+              </Link>
+            </Button>
+          </div>
+        </div>
+
+        {/* Floating Card */}
+        <div className="absolute bottom-8 right-8 lg:bottom-16 lg:right-16 z-20 hidden md:block">
+          <div className="flex items-center gap-4 p-3 pr-6 rounded-2xl bg-white/10 backdrop-blur-md border border-white/20 max-w-sm">
+            <div className="relative w-24 h-24 rounded-xl overflow-hidden flex-shrink-0">
+              <img
+                src={consultationSpace}
+                alt="Espacio de consulta"
+                className="w-full h-full object-cover"
+              />
+              <div className="absolute inset-0 flex items-center justify-center bg-black/20">
+                <div className="w-8 h-8 rounded-full bg-white flex items-center justify-center">
+                  <Play className="w-3 h-3 text-foreground ml-0.5" fill="currentColor" />
+                </div>
+              </div>
+            </div>
+            <div className="text-white">
+              <h3 className="font-heading text-lg font-medium leading-tight">
+                Experiencia de<br />sanación profunda
+              </h3>
+              <p className="text-sm text-white/70 mt-1">
+                Descubre nuestro enfoque único...
+              </p>
+            </div>
           </div>
         </div>
       </section>
