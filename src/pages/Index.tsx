@@ -5,6 +5,8 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import forestLight from "@/assets/forest-light.jpg";
 import energyHealingHands from "@/assets/energy-healing-hands.jpg";
+import sectionForestDark from "@/assets/section-forest-dark.jpg";
+import sectionCelestialCta from "@/assets/section-celestial-cta.jpg";
 
 const Index = () => {
   const services = [
@@ -184,10 +186,17 @@ const Index = () => {
         </div>
       </section>
 
-      {/* Services Preview - DARK SECTION */}
-      <section className="py-24 bg-gradient-dark relative overflow-hidden">
-        <div className="absolute bottom-0 left-0 w-72 h-72 rounded-full bg-primary/10 blur-3xl" />
-        <div className="absolute top-1/4 right-0 w-48 h-48 rounded-full bg-celestial/10 blur-3xl" />
+      {/* Services Preview - IMAGE WITH OVERLAY */}
+      <section className="py-24 relative overflow-hidden">
+        {/* Background Image with Gradient Overlay */}
+        <div className="absolute inset-0 z-0">
+          <img
+            src={sectionForestDark}
+            alt=""
+            className="w-full h-full object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-background/90 via-background/80 to-background/90" />
+        </div>
         <div className="container relative z-10 mx-auto px-4 lg:px-8">
           <div className="text-center space-y-4 mb-16">
             <span className="text-primary font-body text-sm uppercase tracking-widest">
@@ -261,17 +270,23 @@ const Index = () => {
         </div>
       </section>
 
-      {/* CTA Section - DARK */}
-      <section className="py-24 bg-gradient-dark-gold relative overflow-hidden">
-        <div className="absolute inset-0 bg-dark-bg/50" />
-        <div className="absolute top-1/4 right-1/4 w-64 h-64 rounded-full bg-primary/15 blur-3xl" />
-        <div className="absolute bottom-1/4 left-1/4 w-48 h-48 rounded-full bg-celestial/10 blur-3xl" />
+      {/* CTA Section - IMAGE WITH OVERLAY */}
+      <section className="py-24 relative overflow-hidden">
+        {/* Background Image with Gradient Overlay */}
+        <div className="absolute inset-0 z-0">
+          <img
+            src={sectionCelestialCta}
+            alt=""
+            className="w-full h-full object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-background/85 via-background/75 to-background/85" />
+        </div>
         <div className="container relative z-10 mx-auto px-4 lg:px-8">
           <div className="max-w-3xl mx-auto text-center space-y-8">
-            <h2 className="font-heading text-4xl md:text-5xl font-light text-dark-text">
+            <h2 className="font-heading text-4xl md:text-5xl font-light text-foreground">
               ¿Sientes que es momento de comprender lo que estás viviendo?
             </h2>
-            <p className="text-xl text-dark-muted">
+            <p className="text-xl text-muted-foreground">
               Si buscas fortalecer tu camino con claridad y protección, este es un espacio seguro para hacerlo.
             </p>
             <Button variant="hero" size="xl" asChild>
