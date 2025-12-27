@@ -73,6 +73,12 @@ export default {
           DEFAULT: "hsl(var(--earth))",
           light: "hsl(var(--earth-light))",
         },
+        dark: {
+          bg: "hsl(var(--dark-bg))",
+          card: "hsl(var(--dark-card))",
+          text: "hsl(var(--dark-text))",
+          muted: "hsl(var(--dark-muted))",
+        },
         sidebar: {
           DEFAULT: "hsl(var(--sidebar-background))",
           foreground: "hsl(var(--sidebar-foreground))",

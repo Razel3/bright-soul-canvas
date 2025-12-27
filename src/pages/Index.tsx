@@ -184,15 +184,16 @@ const Index = () => {
         </div>
       </section>
 
-      {/* Services Preview */}
-      <section className="py-24 bg-background relative overflow-hidden">
-        <div className="absolute bottom-0 left-0 w-72 h-72 rounded-full bg-celestial/5 blur-3xl" />
+      {/* Services Preview - DARK SECTION */}
+      <section className="py-24 bg-gradient-dark relative overflow-hidden">
+        <div className="absolute bottom-0 left-0 w-72 h-72 rounded-full bg-primary/10 blur-3xl" />
+        <div className="absolute top-1/4 right-0 w-48 h-48 rounded-full bg-celestial/10 blur-3xl" />
         <div className="container relative z-10 mx-auto px-4 lg:px-8">
           <div className="text-center space-y-4 mb-16">
-            <span className="text-celestial font-body text-sm uppercase tracking-widest">
+            <span className="text-primary font-body text-sm uppercase tracking-widest">
               Servicios
             </span>
-            <h2 className="font-heading text-4xl md:text-5xl font-light text-foreground">
+            <h2 className="font-heading text-4xl md:text-5xl font-light text-dark-text">
               Cómo podemos <span className="text-gradient-dual font-medium">acompañarte</span>
             </h2>
           </div>
@@ -201,24 +202,24 @@ const Index = () => {
             {services.map((service, index) => (
               <div
                 key={service.title}
-                className="group p-8 rounded-2xl bg-card border border-border hover:border-celestial/30 hover:shadow-card transition-all duration-300"
+                className="group p-8 rounded-2xl bg-dark-card border border-dark-muted/20 hover:border-primary/40 hover:shadow-dark transition-all duration-300"
               >
                 <div className={`w-14 h-14 rounded-xl flex items-center justify-center mb-6 transition-colors ${
                   index % 2 === 0 
-                    ? 'bg-primary/10 group-hover:bg-primary/20' 
-                    : 'bg-celestial/10 group-hover:bg-celestial/20'
+                    ? 'bg-primary/20 group-hover:bg-primary/30' 
+                    : 'bg-celestial/20 group-hover:bg-celestial/30'
                 }`}>
                   <service.icon className={`w-7 h-7 ${index % 2 === 0 ? 'text-primary' : 'text-celestial'}`} />
                 </div>
-                <h3 className="font-heading text-xl font-medium text-foreground mb-3">
+                <h3 className="font-heading text-xl font-medium text-dark-text mb-3">
                   {service.title}
                 </h3>
-                <p className="text-muted-foreground text-sm leading-relaxed mb-4">
+                <p className="text-dark-muted text-sm leading-relaxed mb-4">
                   {service.description}
                 </p>
                 <Link
                   to="/servicios"
-                  className="inline-flex items-center gap-1 text-celestial text-sm font-medium hover:gap-2 transition-all"
+                  className="inline-flex items-center gap-1 text-primary text-sm font-medium hover:gap-2 transition-all"
                 >
                   Ver más <ArrowRight className="w-4 h-4" />
                 </Link>
@@ -260,16 +261,17 @@ const Index = () => {
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="py-24 bg-gradient-hero relative overflow-hidden">
-        <div className="absolute inset-0 bg-primary/5" />
-        <div className="absolute top-1/4 right-1/4 w-64 h-64 rounded-full bg-celestial/10 blur-3xl" />
+      {/* CTA Section - DARK */}
+      <section className="py-24 bg-gradient-dark-gold relative overflow-hidden">
+        <div className="absolute inset-0 bg-dark-bg/50" />
+        <div className="absolute top-1/4 right-1/4 w-64 h-64 rounded-full bg-primary/15 blur-3xl" />
+        <div className="absolute bottom-1/4 left-1/4 w-48 h-48 rounded-full bg-celestial/10 blur-3xl" />
         <div className="container relative z-10 mx-auto px-4 lg:px-8">
           <div className="max-w-3xl mx-auto text-center space-y-8">
-            <h2 className="font-heading text-4xl md:text-5xl font-light text-foreground">
+            <h2 className="font-heading text-4xl md:text-5xl font-light text-dark-text">
               ¿Sientes que es momento de comprender lo que estás viviendo?
             </h2>
-            <p className="text-xl text-muted-foreground">
+            <p className="text-xl text-dark-muted">
               Si buscas fortalecer tu camino con claridad y protección, este es un espacio seguro para hacerlo.
             </p>
             <Button variant="hero" size="xl" asChild>

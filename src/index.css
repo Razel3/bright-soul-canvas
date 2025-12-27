@@ -59,12 +59,21 @@
     --gradient-celestial: linear-gradient(135deg, hsl(210 65% 55%) 0%, hsl(210 70% 70%) 100%);
     --gradient-ethereal: radial-gradient(ellipse at top, hsl(210 60% 96%) 0%, hsl(40 33% 98%) 70%);
     --gradient-dual: linear-gradient(135deg, hsl(38 60% 55%) 0%, hsl(210 65% 55%) 100%);
+    --gradient-dark: linear-gradient(135deg, hsl(220 25% 12%) 0%, hsl(220 20% 18%) 50%, hsl(220 25% 14%) 100%);
+    --gradient-dark-gold: linear-gradient(135deg, hsl(220 25% 12%) 0%, hsl(38 30% 18%) 100%);
+
+    /* Dark section tokens */
+    --dark-bg: 220 25% 12%;
+    --dark-card: 220 20% 16%;
+    --dark-text: 40 30% 95%;
+    --dark-muted: 220 15% 55%;
 
     /* Shadows */
     --shadow-soft: 0 4px 20px -4px hsl(38 60% 55% / 0.15);
     --shadow-glow: 0 0 40px hsl(38 60% 55% / 0.2);
     --shadow-celestial: 0 0 40px hsl(210 65% 55% / 0.2);
     --shadow-card: 0 8px 30px -8px hsl(30 20% 20% / 0.1);
+    --shadow-dark: 0 8px 30px -8px hsl(220 25% 5% / 0.4);
 
     /* Typography */
     --font-heading: 'Cormorant Garamond', serif;
@@ -166,6 +175,14 @@
     background: var(--gradient-celestial);
   }
 
+  .bg-gradient-dark {
+    background: var(--gradient-dark);
+  }
+
+  .bg-gradient-dark-gold {
+    background: var(--gradient-dark-gold);
+  }
+
   .shadow-soft {
     box-shadow: var(--shadow-soft);
   }
@@ -180,6 +197,10 @@
 
   .shadow-card {
     box-shadow: var(--shadow-card);
+  }
+
+  .shadow-dark {
+    box-shadow: var(--shadow-dark);
   }
 }
 
