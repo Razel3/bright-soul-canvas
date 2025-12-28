@@ -1,0 +1,64 @@
+// WhatsApp Configuration
+export const WHATSAPP_NUMBER = "1234567890"; // Replace with actual number (include country code, no + sign)
+
+// Email Configuration
+export const EMAIL_ADDRESS = "hello@innersoulbright.com";
+
+// Reservation Message
+export const RESERVATION_MESSAGE = "Hola, me gustaría reservar una consulta espiritual.";
+
+// Social Media and Contact Links
+// Structure is extendible: just add new entries to the object
+export type SocialLinkType = 'social' | 'contact';
+
+export interface SocialLink {
+  url: string;
+  icon?: string; // Name of lucide-react icon
+  label: string;
+  type: SocialLinkType;
+}
+
+export const SOCIAL_LINKS: Record<string, SocialLink> = {
+  whatsapp: {
+    url: `https://wa.me/${WHATSAPP_NUMBER}`,
+    icon: 'Phone',
+    label: 'WhatsApp',
+    type: 'contact',
+  },
+  email: {
+    url: `mailto:${EMAIL_ADDRESS}`,
+    icon: 'Mail',
+    label: 'Email',
+    type: 'contact',
+  },
+  // To add new social media, simply add here:
+  // instagram: {
+  //   url: 'https://instagram.com/yourhandle',
+  //   icon: 'Instagram',
+  //   label: 'Instagram',
+  //   type: 'social',
+  // },
+};
+
+// Helper function to get WhatsApp URL with optional message
+export function getWhatsAppUrl(message?: string): string {
+  const defaultMessage = message || RESERVATION_MESSAGE;
+  const encodedMessage = encodeURIComponent(defaultMessage);
+  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodedMessage}`;
+}
+
+// Helper function to get all social links (useful for rendering)
+export function getSocialLinks(): SocialLink[] {
+  return Object.values(SOCIAL_LINKS);
+}
+
+// Helper function to get contact links only
+export function getContactLinks(): SocialLink[] {
+  return Object.values(SOCIAL_LINKS).filter(link => link.type === 'contact');
+}
+
+// Helper function to get social media links only
+export function getSocialMediaLinks(): SocialLink[] {
+  return Object.values(SOCIAL_LINKS).filter(link => link.type === 'social');
+}
+

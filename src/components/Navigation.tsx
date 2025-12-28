@@ -3,6 +3,7 @@ import { Menu, X } from "lucide-react";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import logoPlaceholder from "@/assets/logo-placeholder.svg";
+import { getWhatsAppUrl } from "@/lib/consts";
 
 interface NavigationProps {
   transparent?: boolean;
@@ -14,7 +15,7 @@ const Navigation = ({ transparent = false }: NavigationProps) => {
   const navLinks = [
     { name: "Inicio", href: "/" },
     { name: "Servicios", href: "/servicios" },
-    { name: "Sobre Nosotros", href: "/sobre-nosotros" },
+    { name: "Sobre Mí", href: "/sobre-mi" },
   ];
 
   return (
@@ -57,7 +58,7 @@ const Navigation = ({ transparent = false }: NavigationProps) => {
               </Link>
             ))}
             <Button variant="hero" size="sm" asChild className="text-sm">
-              <Link to="/sobre-nosotros#contacto">Reservar Consulta</Link>
+              <a href={getWhatsAppUrl()}>Reservar Consulta</a>
             </Button>
           </div>
 
@@ -96,7 +97,7 @@ const Navigation = ({ transparent = false }: NavigationProps) => {
                 </Link>
               ))}
               <Button variant="hero" size="sm" asChild className="mt-2 text-sm">
-                <Link to="/sobre-nosotros#contacto">Reservar Consulta</Link>
+                <a href={getWhatsAppUrl()}>Reservar Consulta</a>
               </Button>
             </div>
           </div>

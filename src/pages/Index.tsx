@@ -1,6 +1,6 @@
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
-import HeroSection from "@/sections/HeroSection";
+import HeroSection2 from "@/sections/HeroSection2";
 import AboutSection from "@/sections/AboutSection";
 import ServicesSection from "@/sections/ServicesSection";
 import WhyChooseUsSection from "@/sections/WhyChooseUsSection";
@@ -11,7 +11,7 @@ const Index = () => {
   return (
     <div className="min-h-screen bg-background">
       <Navigation />
-      <HeroSection />
+      <HeroSection2 />
       <AboutSection />
       <ServicesSection />
       <WhyChooseUsSection />

@@ -18,7 +18,7 @@ const ServicesSection = () => {
   ];
 
   return (
-    <section className="py-24 bg-gradient-to-br from-blue-50/60 via-blue-50/40 to-transparent relative overflow-hidden">
+    <section className="py-16 sm:py-20 md:py-24 bg-gradient-to-br from-blue-50/60 via-blue-50/40 to-transparent relative overflow-hidden">
       <div className="container relative z-10 mx-auto px-4 lg:px-8">
         <motion.div
           className="text-center space-y-4 mb-16"
@@ -30,13 +30,13 @@ const ServicesSection = () => {
           <span className="text-celestial font-body text-sm uppercase tracking-widest">
             Servicios
           </span>
-          <h2 className="font-heading text-4xl md:text-5xl font-light text-foreground">
+          <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl font-light text-foreground">
             Cómo podemos <span className="text-primary font-medium">acompañarte</span>
           </h2>
         </motion.div>
 
         <motion.div
-          className="grid md:grid-cols-2 lg:grid-cols-4 gap-6"
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6"
           initial="initial"
           whileInView="animate"
           viewport={viewportOptions}
@@ -49,7 +49,7 @@ const ServicesSection = () => {
               variants={fadeUp}
             >
               {/* Image Container with Hover Effects */}
-              <div className="relative h-80 overflow-hidden">
+              <div className="relative h-64 sm:h-80 overflow-hidden">
                 <img
                   src={serviceImages[index]}
                   alt={service.title}
@@ -62,7 +62,7 @@ const ServicesSection = () => {
               </div>
 
               {/* Content */}
-              <div className="p-6">
+              <div className="p-4 sm:p-6">
                 <h3 className="font-heading text-xl font-medium text-foreground mb-3 group-hover:text-celestial transition-colors duration-300">
                   {service.title}
                 </h3>

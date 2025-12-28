@@ -1,12 +1,12 @@
 import { motion } from "motion/react";
 import { fadeUp, staggerContainer, fadeIn, viewportOptions } from "@/lib/animations";
 import { benefitsLeft, benefitsRight } from "./data";
-import whyChooseUs from "@/assets/why-choose-us.png";
+import whyChooseUs from "/why.png";
 
 const WhyChooseUsSection = () => {
   return (
     <motion.section
-      className="py-24 pb-8 bg-white"
+      className="py-16 sm:py-20 md:py-24 pb-8 bg-[#FDFDFD]"
       initial="initial"
       whileInView="animate"
       viewport={viewportOptions}
@@ -17,26 +17,26 @@ const WhyChooseUsSection = () => {
           variants={fadeUp}
         >
           <span className="text-celestial font-body text-sm uppercase tracking-widest">
-            Tu Bienestar es Nuestra Prioridad
+            Tu Bienestar es Mi Prioridad
           </span>
-          <h2 className="font-heading text-4xl md:text-5xl font-light text-foreground">
-            ¿Por qué <span className="text-primary font-medium">escogernos</span>?
+          <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl font-light text-foreground">
+            ¿Por qué <span className="text-primary font-medium">escogerme</span>?
           </h2>
         </motion.div>
 
         <motion.div
-          className="relative flex flex-col lg:flex-row items-center justify-center gap-8 lg:gap-0"
+          className="relative flex flex-col lg:flex-row items-center justify-center gap-4 sm:gap-6 lg:gap-0"
           variants={fadeUp}
         >
           {/* Left Benefits - Curved */}
           <motion.div
-            className="flex flex-col gap-6 lg:pr-8 lg:relative"
+            className="flex flex-col gap-4 sm:gap-6 lg:pr-8 lg:relative"
             variants={staggerContainer}
           >
             {benefitsLeft.map((benefit, index) => (
               <motion.div
                 key={benefit.title}
-                className={`flex items-center gap-4 p-5 rounded-2xl bg-cream border border-border max-w-xs transition-all hover:shadow-lg hover:border-celestial/30 ${
+                className={`flex items-center gap-4 p-4 sm:p-5 rounded-2xl bg-cream border border-border max-w-xs transition-all hover:shadow-lg hover:border-celestial/30 ${
                   index === 0 ? 'lg:translate-x-8' : index === 2 ? 'lg:translate-x-8' : 'lg:translate-x-0'
                 }`}
                 variants={fadeIn}
@@ -65,19 +65,17 @@ const WhyChooseUsSection = () => {
                 className="w-full h-full object-contain object-center"
               />
             </div>
-            {/* Decorative glow */}
-            <div className="absolute -inset-4 rounded-3xl bg-gradient-to-b from-celestial/10 via-primary/5 to-transparent -z-10 blur-2xl" />
           </motion.div>
 
           {/* Right Benefits - Curved */}
           <motion.div
-            className="flex flex-col gap-6 lg:pl-8 lg:relative"
+            className="flex flex-col gap-4 sm:gap-6 lg:pl-8 lg:relative"
             variants={staggerContainer}
           >
             {benefitsRight.map((benefit, index) => (
               <motion.div
                 key={benefit.title}
-                className={`flex items-center gap-4 p-5 rounded-2xl bg-cream border border-border max-w-xs transition-all hover:shadow-lg hover:border-celestial/30 ${
+                className={`flex items-center gap-4 p-4 sm:p-5 rounded-2xl bg-cream border border-border max-w-xs transition-all hover:shadow-lg hover:border-celestial/30 ${
                   index === 0 ? 'lg:-translate-x-8' : index === 2 ? 'lg:-translate-x-8' : 'lg:-translate-x-0'
                 }`}
                 variants={fadeIn}

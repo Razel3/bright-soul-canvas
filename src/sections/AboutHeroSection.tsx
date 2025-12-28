@@ -16,12 +16,12 @@ const AboutHeroSection = () => {
       </div>
 
       {/* Content */}
-      <div className="container relative z-10 mx-auto px-4 lg:px-8 pt-16">
-        <div className="max-w-2xl space-y-8">
+      <div className="container relative z-10 mx-auto px-4 lg:px-8 pt-20 sm:pt-24 md:pt-32">
+        <div className="max-w-2xl space-y-6 sm:space-y-8">
           <span className="inline-block px-4 py-2 rounded-full bg-white/10 backdrop-blur-sm text-white/90 font-body text-sm tracking-wider border border-white/20">
             Sanación Espiritual
           </span>
-          <h1 className="font-heading text-5xl md:text-6xl lg:text-7xl font-light text-white leading-tight">
+          <h1 className="font-heading text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-light text-white leading-tight">
             Un espacio seguro para<br />
             <span className="italic">tu crecimiento espiritual.</span>
           </h1>

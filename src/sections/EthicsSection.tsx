@@ -10,23 +10,23 @@ const EthicsSection = () => {
   ];
 
   return (
-    <section className="py-20 bg-celestial-light/20">
+    <section className="py-16 sm:py-20 bg-celestial-light/20">
       <div className="container mx-auto px-4 lg:px-8">
         <div className="max-w-4xl mx-auto">
           <div className="text-center space-y-4 mb-12">
             <span className="text-celestial-dark font-body text-sm uppercase tracking-widest">
               Código Ético
             </span>
-            <h2 className="font-heading text-4xl md:text-5xl font-light text-foreground">
+            <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl font-light text-foreground">
               Tu <span className="italic">seguridad</span> es prioridad
             </h2>
           </div>
 
-          <div className="grid sm:grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
             {ethicsPrinciples.map((principle, index) => (
               <div
                 key={principle}
-                className="flex items-start gap-3 p-5 rounded-xl bg-background border border-border"
+                className="flex items-start gap-3 p-4 sm:p-5 rounded-xl bg-background border border-border"
               >
                 <div className={`w-6 h-6 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5 ${
                   index % 2 === 0 ? 'bg-celestial/20' : 'bg-gold/20'

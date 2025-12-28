@@ -1,7 +1,6 @@
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import AboutHeroSection from "@/sections/AboutHeroSection";
-import WhoWeAreSection from "@/sections/WhoWeAreSection";
 import ValuesSection from "@/sections/ValuesSection";
 import AboutMeSection from "@/sections/AboutMeSection";
 import FAQSection from "@/sections/FAQSection";
@@ -27,12 +26,14 @@ const AboutPage = () => {
     <div className="min-h-screen bg-background">
       <Navigation transparent={!isScrolled} />
       <AboutHeroSection />
-      <WhoWeAreSection />
-      <ValuesSection />
       <AboutMeSection />
-      <FAQSection />
+
+      <ValuesSection />
       <EthicsSection />
       <ContactSection />
+
+      <FAQSection />
+
       <ClosingMessageSection />
       <Footer />
     </div>

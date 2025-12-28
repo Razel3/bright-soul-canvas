@@ -10,23 +10,23 @@ const AboutSection = () => {
 
   return (
     <motion.section
-      className="py-24 bg-white relative overflow-hidden"
+      className="py-16 sm:py-20 md:py-24 bg-white relative overflow-hidden"
       initial="initial"
       whileInView="animate"
       viewport={viewportOptions}
     >
       <div className="absolute top-0 right-0 w-96 h-96 rounded-full bg-celestial/5 blur-3xl" />
       <div className="container relative z-10 mx-auto px-4 lg:px-8">
-        <div className="grid lg:grid-cols-2 gap-16 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-12 lg:gap-16 items-center">
           <motion.div
             className="space-y-8"
             variants={slideInLeft}
           >
             <motion.div className="space-y-4" variants={fadeUp}>
               <span className="text-celestial font-body text-sm uppercase tracking-widest">
-                Quiénes Somos
+                Quién Soy
               </span>
-              <h2 className="font-heading text-4xl md:text-5xl font-light text-foreground">
+              <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl font-light text-foreground">
                 Un espacio de <span className="text-primary font-medium">luz y claridad</span>
               </h2>
             </motion.div>
@@ -39,7 +39,7 @@ const AboutSection = () => {
             </motion.p>
 
             <motion.div
-              className="grid grid-cols-2 gap-4"
+              className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4"
               variants={fadeUp}
             >
               {items.map((item, index) => (
@@ -52,8 +52,8 @@ const AboutSection = () => {
 
             <motion.div variants={fadeUp}>
               <Button variant="outline" size="lg" asChild>
-                <Link to="/sobre-nosotros">
-                  Conoce Nuestra Historia
+                <Link to="/sobre-mi">
+                  Conoce Mi Historia
                   <ArrowRight className="w-4 h-4" />
                 </Link>
               </Button>

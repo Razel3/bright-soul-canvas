@@ -5,6 +5,7 @@ import serviceReading from "/services/service1.jpg";
 import serviceCleansing from "/services/service2.jpg";
 import serviceProtection from "/services/service3.jpg";
 import serviceAlignment from "/services/service4.jpg";
+import logoPlaceholder from "@/assets/logo-placeholder.svg";
 import {
   Accordion,
   AccordionContent,
@@ -153,7 +154,7 @@ const ServicesPage = () => {
 
       {/* Hero */}
       <motion.section
-        className="pt-32 pb-20 bg-gradient-ethereal relative overflow-hidden"
+        className="pt-24 sm:pt-28 md:pt-32 pb-12 sm:pb-16 md:pb-20 bg-mesh-gradient relative overflow-hidden"
         initial="initial"
         whileInView="animate"
         viewport={viewportOptions}
@@ -166,8 +167,8 @@ const ServicesPage = () => {
             <span className="text-celestial font-body text-sm uppercase tracking-widest">
               Servicios
             </span>
-            <h1 className="font-heading text-5xl md:text-6xl font-light text-foreground">
-              Nuestro <span className="text-gradient-dual font-medium">Acompañamiento</span>
+            <h1 className="font-heading text-4xl sm:text-5xl md:text-6xl font-light text-foreground">
+              Mi <span className="text-primary font-medium">Acompañamiento</span>
             </h1>
             <p className="text-base text-muted-foreground leading-relaxed">
               Un proceso de comprensión, liberación y fortalecimiento espiritual adaptado a tus necesidades.
@@ -178,7 +179,7 @@ const ServicesPage = () => {
 
       {/* What is a Consultation */}
       <motion.section
-        className="py-20 bg-background"
+        className="py-16 sm:py-20 bg-background"
         initial="initial"
         whileInView="animate"
         viewport={viewportOptions}
@@ -190,7 +191,7 @@ const ServicesPage = () => {
               className="text-center space-y-4 mb-12"
               variants={fadeUp}
             >
-            <h2 className="font-heading text-4xl md:text-5xl font-light text-foreground">
+            <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl font-light text-foreground">
               ¿Qué es una <span className="italic">consulta espiritual</span>?
             </h2>
               <p className="text-base text-muted-foreground leading-relaxed">
@@ -200,11 +201,11 @@ const ServicesPage = () => {
 
             {/* Do's and Don'ts */}
             <motion.div
-              className="grid md:grid-cols-2 gap-8"
+              className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8"
               variants={staggerContainer}
             >
               <motion.div
-                className="p-8 rounded-2xl bg-celestial-light/30 border border-celestial/30"
+                className="p-6 sm:p-8 rounded-2xl bg-celestial-light/30 border border-celestial/30"
                 variants={slideInLeft}
               >
                 <h3 className="font-heading text-xl font-medium text-foreground mb-6 flex items-center gap-2">
@@ -222,7 +223,7 @@ const ServicesPage = () => {
               </motion.div>
 
               <motion.div
-                className="p-8 rounded-2xl bg-card border border-border"
+                className="p-6 sm:p-8 rounded-2xl bg-card border border-border"
                 variants={slideInRight}
               >
                 <h3 className="font-heading text-xl font-medium text-foreground mb-6 flex items-center gap-2">
@@ -243,24 +244,103 @@ const ServicesPage = () => {
         </div>
       </motion.section>
 
-      {/* Detailed Services - Creative Layout */}
+      {/* Infinite Scrolling Text Section */}
       <motion.section
-        className="py-20 bg-cream-dark overflow-hidden"
+        className="py-6 sm:py-6 bg-gray-100 overflow-hidden relative"
         initial="initial"
         whileInView="animate"
         viewport={viewportOptions}
         variants={fadeUp}
       >
+        <div className="relative group">
+          {/* Infinite scrolling text */}
+          <div className="flex overflow-hidden">
+            <div className="flex animate-scroll-infinite group-hover:animate-scroll-infinite-slow whitespace-nowrap">
+              {/* Scrolling items - duplicated for seamless loop */}
+              {[...Array(2)].map((_, setIndex) => (
+                <div key={setIndex} className="flex items-center gap-6 sm:gap-8 px-6 sm:px-8">
+                  <span className="text-xl sm:text-2xl md:text-3xl font-heading text-foreground/60 font-medium">
+                    ¿Para quién es?
+                  </span>
+                  <span className="text-lg sm:text-xl font-body text-muted-foreground">
+                    •
+                  </span>
+                  <span className="text-base sm:text-lg md:text-xl font-body text-foreground/70">
+                    Sientes que necesitas claridad o dirección
+                  </span>
+                  <span className="text-lg sm:text-xl font-body text-muted-foreground">
+                    •
+                  </span>
+                  <span className="text-base sm:text-lg md:text-xl font-body text-foreground/70">
+                    Estás en un proceso de cambio personal o profesional
+                  </span>
+                  <span className="text-lg sm:text-xl font-body text-muted-foreground">
+                    •
+                  </span>
+                  <span className="text-base sm:text-lg md:text-xl font-body text-foreground/70">
+                    Buscas equilibrio emocional y energético
+                  </span>
+                  <span className="text-lg sm:text-xl font-body text-muted-foreground">
+                    •
+                  </span>
+                  <span className="text-xl sm:text-2xl md:text-3xl font-heading text-foreground/60 font-medium">
+                    ¿Para quién es?
+                  </span>
+                  <span className="text-lg sm:text-xl font-body text-muted-foreground">
+                    •
+                  </span>
+                  <span className="text-base sm:text-lg md:text-xl font-body text-foreground/70">
+                    Quieres reconectar con tu intuición y propósito
+                  </span>
+                  <span className="text-lg sm:text-xl font-body text-muted-foreground">
+                    •
+                  </span>
+                  <span className="text-base sm:text-lg md:text-xl font-body text-foreground/70">
+                    Deseas un acompañamiento consciente y respetuoso
+                  </span>
+                  <span className="text-lg sm:text-xl font-body text-muted-foreground">
+                    •
+                  </span>
+                  <span className="text-base sm:text-lg md:text-xl font-body text-foreground/70">
+                    No necesitas experiencia previa, solo apertura
+                  </span>
+                  <span className="text-lg sm:text-xl font-body text-muted-foreground">
+                    •
+                  </span>
+                  <span className="text-base sm:text-lg md:text-xl font-body text-foreground/70">
+                    Espacio de sanación y liberación energética
+                  </span>
+                  <span className="text-lg sm:text-xl font-body text-muted-foreground">
+                    •
+                  </span>
+                  <span className="text-base sm:text-lg md:text-xl font-body text-foreground/70">
+                    Acompañamiento espiritual personalizado
+                  </span>
+                  <span className="text-lg sm:text-xl font-body text-muted-foreground">
+                    •
+                  </span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </motion.section>
+
+      {/* Detailed Services - Creative Layout */}
+      <section className="py-16 sm:py-20 bg-cream-dark overflow-hidden">
         <div className="container mx-auto px-4 lg:px-8">
           <motion.div
             className="text-center space-y-4 mb-20"
+            initial="initial"
+            whileInView="animate"
+            viewport={viewportOptions}
             variants={fadeUp}
           >
             <span className="text-celestial font-body text-sm uppercase tracking-widest">
               En Detalle
             </span>
-            <h2 className="font-heading text-4xl md:text-5xl font-light text-foreground">
-              Servicios <span className="text-gradient-dual font-medium">Detallados</span>
+            <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl font-light text-foreground">
+              Servicios <span className="text-primary font-medium">Detallados</span>
             </h2>
           </motion.div>
 
@@ -275,7 +355,7 @@ const ServicesPage = () => {
             <div className="relative rounded-3xl overflow-hidden bg-gradient-to-br from-celestial-light/30 via-celestial-light/10 to-background shadow-elegant">
               <div className="grid lg:grid-cols-2">
                 <motion.div
-                  className="relative h-64 lg:h-[500px]"
+                  className="relative h-56 sm:h-64 lg:h-[500px]"
                   variants={slideInLeft}
                 >
                   <img
@@ -285,7 +365,7 @@ const ServicesPage = () => {
                   />
                 </motion.div>
                 <motion.div
-                  className="p-8 lg:p-12 flex flex-col justify-center relative lg:h-[500px]"
+                  className="p-6 sm:p-8 lg:p-12 flex flex-col justify-center relative lg:h-[500px]"
                   variants={slideInRight}
                 >
                   <div className="absolute top-6 right-6 w-16 h-16 rounded-full bg-celestial/10 blur-2xl" />
@@ -331,7 +411,7 @@ const ServicesPage = () => {
             <div className="relative rounded-3xl overflow-hidden bg-gradient-to-br from-sage-light/30 via-sage-light/10 to-background shadow-elegant">
               <div className="grid lg:grid-cols-2">
                 <motion.div
-                  className="p-8 lg:p-12 flex flex-col justify-center relative lg:order-1 lg:h-[500px]"
+                  className="p-6 sm:p-8 lg:p-12 flex flex-col justify-center relative lg:order-1 lg:h-[500px]"
                   variants={slideInRight}
                 >
                   <div className="absolute top-6 left-6 w-16 h-16 rounded-full bg-sage/10 blur-2xl" />
@@ -363,7 +443,7 @@ const ServicesPage = () => {
                   </div>
                 </motion.div>
                 <motion.div
-                  className="relative h-64 lg:h-[500px] lg:order-2"
+                  className="relative h-56 sm:h-64 lg:h-[500px] lg:order-2"
                   variants={slideInLeft}
                 >
                   <img
@@ -387,7 +467,7 @@ const ServicesPage = () => {
             <div className="relative rounded-3xl overflow-hidden bg-gradient-to-br from-gold-light/30 via-gold-light/10 to-background shadow-elegant">
               <div className="grid lg:grid-cols-2">
                 <motion.div
-                  className="relative h-64 lg:h-[500px]"
+                  className="relative h-56 sm:h-64 lg:h-[500px]"
                   variants={slideInLeft}
                 >
                   <img
@@ -397,7 +477,7 @@ const ServicesPage = () => {
                   />
                 </motion.div>
                 <motion.div
-                  className="p-8 lg:p-12 flex flex-col justify-center relative lg:h-[500px]"
+                  className="p-6 sm:p-8 lg:p-12 flex flex-col justify-center relative lg:h-[500px]"
                   variants={slideInRight}
                 >
                   <div className="absolute top-6 right-6 w-16 h-16 rounded-full bg-gold/10 blur-2xl" />
@@ -443,7 +523,7 @@ const ServicesPage = () => {
             <div className="relative rounded-3xl overflow-hidden bg-gradient-to-br from-celestial-light/30 via-celestial-light/10 to-background shadow-elegant">
               <div className="grid lg:grid-cols-2">
                 <motion.div
-                  className="p-8 lg:p-12 flex flex-col justify-center relative lg:order-1 lg:h-[500px]"
+                  className="p-6 sm:p-8 lg:p-12 flex flex-col justify-center relative lg:order-1 lg:h-[500px]"
                   variants={slideInRight}
                 >
                   <div className="absolute top-6 left-6 w-16 h-16 rounded-full bg-celestial/10 blur-2xl" />
@@ -475,7 +555,7 @@ const ServicesPage = () => {
                   </div>
                 </motion.div>
                 <motion.div
-                  className="relative h-64 lg:h-[500px] lg:order-2"
+                  className="relative h-56 sm:h-64 lg:h-[500px] lg:order-2"
                   variants={slideInLeft}
                 >
                   <img
@@ -488,11 +568,11 @@ const ServicesPage = () => {
             </div>
           </motion.div>
         </div>
-      </motion.section>
+      </section>
 
       {/* Process Steps */}
       <motion.section
-        className="py-20 bg-background relative overflow-hidden"
+        className="py-16 sm:py-20 bg-background relative overflow-hidden"
         initial="initial"
         whileInView="animate"
         viewport={viewportOptions}
@@ -507,7 +587,7 @@ const ServicesPage = () => {
             <span className="text-primary font-body text-sm uppercase tracking-widest">
               El Proceso
             </span>
-            <h2 className="font-heading text-4xl md:text-5xl font-light text-foreground">
+            <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl font-light text-foreground">
               Paso a <span className="text-gradient-gold font-medium">Paso</span>
             </h2>
           </motion.div>
@@ -519,13 +599,13 @@ const ServicesPage = () => {
             Cada proceso es único. Algunos pasos son opcionales según tus necesidades específicas.
           </motion.p>
           <motion.div
-            className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto"
+            className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 max-w-5xl mx-auto"
             variants={staggerContainer}
           >
             {processSteps.map((step) => (
               <motion.div
                 key={step.number}
-                className="p-6 rounded-2xl bg-card border border-border hover:border-celestial/30 transition-colors group relative"
+                className="p-4 sm:p-6 rounded-2xl bg-card border border-border hover:border-celestial/30 transition-colors group relative"
                 variants={fadeUp}
               >
                 {step.optional && (
@@ -550,7 +630,7 @@ const ServicesPage = () => {
 
       {/* 7-Day Plan */}
       <motion.section
-        className="py-20 bg-celestial-light/20"
+        className="py-16 sm:py-20 bg-celestial-light/20"
         initial="initial"
         whileInView="animate"
         viewport={viewportOptions}
@@ -565,7 +645,7 @@ const ServicesPage = () => {
               <span className="text-celestial-dark font-body text-sm uppercase tracking-widest">
                 Plan de Higiene Energética
               </span>
-              <h2 className="font-heading text-4xl md:text-5xl font-light text-foreground">
+              <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl font-light text-foreground">
                 7 Días de <span className="italic">Limpieza</span>
               </h2>
               <p className="text-base text-muted-foreground">
@@ -602,7 +682,7 @@ const ServicesPage = () => {
 
       {/* Disclaimer */}
       <motion.section
-        className="py-16 bg-card border-t border-b border-border"
+        className="py-12 sm:py-16 bg-card border-t border-b border-border"
         initial="initial"
         whileInView="animate"
         viewport={viewportOptions}
@@ -610,12 +690,39 @@ const ServicesPage = () => {
       >
         <div className="container mx-auto px-4 lg:px-8">
           <div className="max-w-3xl mx-auto text-center space-y-4">
-            <Sparkles className="w-8 h-8 text-celestial mx-auto" />
+            {/* Circular Badge - Con fondo blanco */}
+            <div className="flex justify-center mb-4">
+              <div className="relative w-28 h-28 sm:w-32 sm:h-32 md:w-36 md:h-36">
+                {/* White background circle */}
+                <div className="absolute inset-0 rounded-full bg-white shadow-xl" />
+                {/* Rotating text */}
+                <svg className="w-full h-full animate-spin-slow relative z-10" viewBox="0 0 100 100">
+                  <defs>
+                    <path id="textCircleDisclaimer" d="M 50,50 m -35,0 a 35,35 0 1,1 70,0 a 35,35 0 1,1 -70,0"/>
+                  </defs>
+                  <text className="text-[8.5px] sm:text-[9px] md:text-[7px] fill-foreground/70 uppercase tracking-widest font-body">
+                    <textPath href="#textCircleDisclaimer">
+                      Luz • Alma • Espíritu • Energía • Sanación •
+                    </textPath>
+                  </text>
+                </svg>
+                {/* Center logo */}
+                <div className="absolute inset-0 flex items-center justify-center z-20">
+                  <div className="w-12 h-12 sm:w-14 sm:h-14 md:w-14 md:h-14 lg:w-16 lg:h-16 rounded-full bg-celestial/10 flex items-center justify-center">
+                    <img 
+                      src={logoPlaceholder} 
+                      alt="Logo Inner Soul Bright" 
+                      className="w-7 h-7 sm:w-8 sm:h-8 md:w-8 md:h-8 lg:w-10 lg:h-10"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
             <h3 className="font-heading text-2xl text-foreground">
               Aviso Importante
             </h3>
             <p className="text-muted-foreground leading-relaxed">
-              Nuestros servicios no sustituyen atención médica, psicológica o psiquiátrica profesional. Si experimentas crisis emocionales graves, síntomas físicos persistentes o pensamientos de autolesión, te recomendamos buscar ayuda profesional especializada de inmediato.
+              Mis servicios no sustituyen atención médica, psicológica o psiquiátrica profesional. Si experimentas crisis emocionales graves, síntomas físicos persistentes o pensamientos de autolesión, te recomiendo buscar ayuda profesional especializada de inmediato.
             </p>
           </div>
         </div>

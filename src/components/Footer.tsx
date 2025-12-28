@@ -1,14 +1,15 @@
 import { Link } from "react-router-dom";
 import { Sparkles, Mail, Phone, MapPin, Heart } from "lucide-react";
 import CTASection from "@/sections/CTASection";
+import { getContactLinks, EMAIL_ADDRESS } from "@/lib/consts";
 
 const Footer = () => {
   return (
     <>
       <CTASection />
       <footer className="bg-cream-dark border-t border-border">
-      <div className="container mx-auto px-4 lg:px-8 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
+      <div className="container mx-auto px-4 lg:px-8 py-12 sm:py-16">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 sm:gap-12">
           {/* Brand */}
           <div className="space-y-4">
             <Link to="/" className="flex items-center gap-2">
@@ -36,10 +37,10 @@ const Footer = () => {
               <Link to="/servicios" className="text-muted-foreground hover:text-foreground transition-colors text-sm">
                 Servicios
               </Link>
-              <Link to="/sobre-nosotros" className="text-muted-foreground hover:text-foreground transition-colors text-sm">
-                Sobre Nosotros
+              <Link to="/sobre-mi" className="text-muted-foreground hover:text-foreground transition-colors text-sm">
+                Sobre Mí
               </Link>
-              <Link to="/sobre-nosotros#faq" className="text-muted-foreground hover:text-foreground transition-colors text-sm">
+              <Link to="/sobre-mi#faq" className="text-muted-foreground hover:text-foreground transition-colors text-sm">
                 Preguntas Frecuentes
               </Link>
             </nav>
@@ -51,14 +52,21 @@ const Footer = () => {
               Contacto
             </h4>
             <div className="space-y-3">
-              <a href="mailto:hello@innersoulbright.com" className="flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors text-sm">
-                <Mail className="w-4 h-4" />
-                hello@innersoulbright.com
-              </a>
-              <a href="https://wa.me/1234567890" className="flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors text-sm">
-                <Phone className="w-4 h-4" />
-                WhatsApp
-              </a>
+              {getContactLinks().map((link) => {
+                const IconComponent = link.icon === 'Mail' ? Mail : link.icon === 'Phone' ? Phone : null;
+                if (!IconComponent) return null;
+                
+                return (
+                  <a 
+                    key={link.label}
+                    href={link.url} 
+                    className="flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors text-sm"
+                  >
+                    <IconComponent className="w-4 h-4" />
+                    {link.label === 'Email' ? EMAIL_ADDRESS : link.label}
+                  </a>
+                );
+              })}
               <div className="flex items-center gap-2 text-muted-foreground text-sm">
                 <MapPin className="w-4 h-4" />
                 Atención Internacional

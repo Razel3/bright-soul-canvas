@@ -1,8 +1,8 @@
-import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { motion } from "motion/react";
 import { fadeUp, slideInLeft, slideInRight, staggerContainer, viewportOptions } from "@/lib/animations";
 import sectionCelestialCta from "/icta1.jpg";
+import { getWhatsAppUrl } from "@/lib/consts";
 
 const CTASection = () => {
   return (
@@ -70,9 +70,9 @@ const CTASection = () => {
                 asChild
                 className="text-sm"
               >
-                <Link to="/servicios">
+                <a href={getWhatsAppUrl()}>
                   Reserva tu Consulta
-                </Link>
+                </a>
               </Button>
             </motion.div>
           </motion.div>

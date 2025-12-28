@@ -8,11 +8,12 @@ import forestNature from "/home2.png";
 import heroMeditation from "/home4.png";
 import heroHealing from "/home3.png";
 import logoPlaceholder from "@/assets/logo-placeholder.svg";
+import { getWhatsAppUrl } from "@/lib/consts";
 
 const HeroSection = () => {
   return (
     <motion.section
-      className="relative min-h-screen flex items-center pt-16 md:pt-16 bg-mesh-gradient overflow-hidden"
+      className="relative min-h-screen flex items-center pt-16 sm:pt-20 md:pt-24 lg:pt-12 bg-mesh-gradient overflow-hidden"
       initial="initial"
       animate="animate"
     >
@@ -37,7 +38,7 @@ const HeroSection = () => {
       </div>
 
       <div className="container relative z-10 mx-auto px-4 lg:px-8">
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-8 items-center">
+        <div className="grid lg:grid-cols-2 gap-8 sm:gap-12 lg:gap-8 items-center">
           {/* Left Content */}
           <motion.div
             className="space-y-8"
@@ -47,7 +48,7 @@ const HeroSection = () => {
             viewport={viewportOptions}
           >
             <motion.h1
-              className="font-heading text-4xl md:text-5xl lg:text-6xl font-medium text-foreground leading-tight"
+              className="font-heading text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-medium text-foreground leading-tight"
               variants={fadeUp}
             >
               Sanación Espiritual, Meditación y Autocuidado para una{" "}
@@ -68,16 +69,16 @@ const HeroSection = () => {
 
             {/* CTAs */}
             <motion.div
-              className="flex flex-nowrap items-center gap-3 md:gap-4"
+              className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4"
               variants={fadeUp}
             >
-              <Button variant="hero" size="sm" asChild className="rounded-full px-5 md:h-12 md:px-8 text-xs md:text-base flex-1 sm:flex-none whitespace-nowrap">
-                <Link to="/servicios">
+              <Button variant="hero" size="sm" asChild className="rounded-full px-5 sm:px-6 md:h-12 md:px-8 text-xs sm:text-sm md:text-base flex-1 sm:flex-none whitespace-nowrap">
+                <a href={getWhatsAppUrl()}>
                   Reserva tu Consulta
-                </Link>
+                </a>
               </Button>
-              <Button variant="outline" size="sm" asChild className="rounded-full px-5 md:h-12 md:px-8 border-foreground/20 hover:bg-foreground/5 text-xs md:text-base flex-1 sm:flex-none whitespace-nowrap">
-                <Link to="/sobre-nosotros">
+              <Button variant="outline" size="sm" asChild className="rounded-full px-5 sm:px-6 md:h-12 md:px-8 border-foreground/20 hover:bg-foreground/5 text-xs sm:text-sm md:text-base flex-1 sm:flex-none whitespace-nowrap">
+                <Link to="/sobre-mi">
                   Conoce Más
                 </Link>
               </Button>
