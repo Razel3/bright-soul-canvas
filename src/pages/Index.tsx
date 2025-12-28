@@ -1,12 +1,15 @@
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Sparkles, Eye, Leaf, Shield, Compass, Heart, Lock, Users } from "lucide-react";
+import { ArrowRight, Eye, Leaf, Shield, Compass, Heart, Lock, Users, Check, Sparkles } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
-import forestLight from "@/assets/forest-light.jpg";
 import energyHealingHands from "@/assets/energy-healing-hands.jpg";
 import sectionForestDark from "@/assets/section-forest-dark.jpg";
 import sectionCelestialCta from "@/assets/section-celestial-cta.jpg";
+import forestLight from "@/assets/forest-light.jpg";
+import meditationPeace from "@/assets/meditation-peace.jpg";
+import healingSession from "@/assets/healing-session.jpg";
+import logoPlaceholder from "@/assets/logo-placeholder.svg";
 
 const Index = () => {
   const services = [
@@ -36,77 +39,141 @@ const Index = () => {
     { icon: Lock, text: "Confidencialidad total" },
     { icon: Heart, text: "Consentimiento y respeto" },
     { icon: Users, text: "No sustituye medicina o psicología" },
-    { icon: Sparkles, text: "Enfoque de autonomía" },
+    { icon: Check, text: "Enfoque de autonomía" },
+  ];
+
+  const features = [
+    "Guía Espiritual",
+    "Espacio Seguro",
+    "Sesiones Personalizadas",
+    "Enfoque Holístico"
   ];
 
   return (
     <div className="min-h-screen bg-background">
       <Navigation />
 
-      {/* Hero Section */}
-      <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
-        {/* Background Image */}
-        <div className="absolute inset-0 z-0">
-          <img
-            src={forestLight}
-            alt="Bosque sereno con luz dorada filtrándose entre los árboles"
-            className="w-full h-full object-cover"
-          />
-          <div className="absolute inset-0 bg-gradient-to-b from-background/60 via-background/50 to-background" />
+      {/* Hero Section - Inspired by reference */}
+      <section className="relative min-h-screen flex items-center pt-20 bg-cream overflow-hidden">
+        {/* Decorative botanical elements */}
+        <div className="absolute bottom-0 left-0 w-64 h-64 opacity-20">
+          <svg viewBox="0 0 200 200" fill="none" className="w-full h-full text-muted-foreground/30">
+            <path d="M20 180 Q40 140, 30 100 Q20 60, 50 40" stroke="currentColor" strokeWidth="1" fill="none"/>
+            <circle cx="50" cy="35" r="4" fill="currentColor"/>
+            <circle cx="35" cy="50" r="3" fill="currentColor"/>
+            <path d="M60 180 Q80 150, 70 120 Q60 90, 85 70" stroke="currentColor" strokeWidth="1" fill="none"/>
+            <circle cx="85" cy="65" r="3" fill="currentColor"/>
+          </svg>
+        </div>
+        <div className="absolute bottom-0 right-0 w-64 h-64 opacity-20 transform scale-x-[-1]">
+          <svg viewBox="0 0 200 200" fill="none" className="w-full h-full text-muted-foreground/30">
+            <path d="M20 180 Q40 140, 30 100 Q20 60, 50 40" stroke="currentColor" strokeWidth="1" fill="none"/>
+            <circle cx="50" cy="35" r="4" fill="currentColor"/>
+            <circle cx="35" cy="50" r="3" fill="currentColor"/>
+            <path d="M60 180 Q80 150, 70 120 Q60 90, 85 70" stroke="currentColor" strokeWidth="1" fill="none"/>
+            <circle cx="85" cy="65" r="3" fill="currentColor"/>
+          </svg>
         </div>
 
-        {/* Floating Orbs */}
-        <div className="absolute top-1/4 left-1/4 w-64 h-64 rounded-full bg-primary/10 blur-3xl animate-pulse-soft" />
-        <div className="absolute bottom-1/4 right-1/4 w-48 h-48 rounded-full bg-celestial/20 blur-3xl animate-pulse-soft" style={{ animationDelay: '2s' }} />
-        <div className="absolute top-1/3 right-1/3 w-32 h-32 rounded-full bg-celestial/10 blur-2xl animate-pulse-soft" style={{ animationDelay: '1s' }} />
-
-        <div className="container relative z-10 mx-auto px-4 lg:px-8 py-20">
-          <div className="max-w-4xl mx-auto text-center space-y-8 animate-fade-up">
-            {/* Badge */}
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-cream-dark/80 backdrop-blur-sm border border-celestial/20">
-              <Sparkles className="w-4 h-4 text-celestial" />
-              <span className="text-sm text-muted-foreground font-body">
-                Spiritual Medium • Consultant • Energy Healer
+        <div className="container relative z-10 mx-auto px-4 lg:px-8">
+          <div className="grid lg:grid-cols-2 gap-12 lg:gap-8 items-center">
+            {/* Left Content */}
+            <div className="space-y-8 animate-fade-up">
+              <span className="text-primary font-body text-sm uppercase tracking-widest font-medium">
+                Bienvenido a Inner Soul Bright
               </span>
+              
+              <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl font-medium text-foreground leading-tight">
+                Sanación Espiritual, Meditación y{" "}
+                <span className="inline-flex items-center gap-2">
+                  <img src={logoPlaceholder} alt="" className="w-10 h-10 md:w-12 md:h-12 inline-block" />
+                </span>{" "}
+                Autocuidado para una Vida Equilibrada
+              </h1>
+
+              <div className="w-16 h-0.5 bg-muted-foreground/30" />
+
+              <p className="text-lg text-muted-foreground leading-relaxed max-w-md">
+                Acompañamiento espiritual y energético basado en la espiritualidad universal, con respeto por todas las creencias y caminos.
+              </p>
+
+              {/* CTAs */}
+              <div className="flex flex-wrap items-center gap-4">
+                <Button variant="hero" size="lg" asChild className="rounded-full px-8">
+                  <Link to="/servicios">
+                    Reserva tu Consulta
+                  </Link>
+                </Button>
+                <Button variant="outline" size="lg" asChild className="rounded-full px-8 border-foreground/20 hover:bg-foreground/5">
+                  <Link to="/sobre-nosotros">
+                    Conoce Más
+                  </Link>
+                </Button>
+              </div>
+
+              {/* Features */}
+              <div className="grid grid-cols-2 gap-x-8 gap-y-3 pt-4">
+                {features.map((feature) => (
+                  <div key={feature} className="flex items-center gap-2 text-muted-foreground">
+                    <Check className="w-4 h-4 text-primary" />
+                    <span className="text-sm font-body">{feature}</span>
+                  </div>
+                ))}
+              </div>
             </div>
 
-            {/* Main Title */}
-            <h1 className="font-heading text-5xl md:text-7xl lg:text-8xl font-light text-foreground leading-tight">
-              Inner Soul
-              <span className="block text-gradient-dual font-medium">Bright</span>
-            </h1>
+            {/* Right - Image Collage */}
+            <div className="relative h-[500px] lg:h-[600px] hidden md:block">
+              {/* Top Image - Rounded arch */}
+              <div className="absolute top-0 right-0 w-48 lg:w-56 h-64 lg:h-72 rounded-t-full overflow-hidden shadow-lg">
+                <img
+                  src={forestLight}
+                  alt="Meditación en la naturaleza"
+                  className="w-full h-full object-cover"
+                />
+              </div>
 
-            {/* Subtitle */}
-            <p className="font-heading text-xl md:text-2xl text-muted-foreground italic">
-              Espiritualidad universal • limpieza energética • propósito del alma
-            </p>
+              {/* Center Image - Large oval */}
+              <div className="absolute top-24 left-0 w-56 lg:w-64 h-80 lg:h-96 rounded-full overflow-hidden shadow-xl">
+                <img
+                  src={meditationPeace}
+                  alt="Sesión de meditación"
+                  className="w-full h-full object-cover"
+                />
+              </div>
 
-            {/* Description */}
-            <p className="max-w-2xl mx-auto text-lg text-foreground/80 leading-relaxed">
-              Acompañamiento espiritual, limpieza energética y guía del alma para volver a tu centro con claridad, paz y protección.
-            </p>
+              {/* Bottom Right Image - Rounded rectangle */}
+              <div className="absolute bottom-0 right-8 w-44 lg:w-52 h-56 lg:h-64 rounded-3xl overflow-hidden shadow-lg">
+                <img
+                  src={healingSession}
+                  alt="Sesión de sanación"
+                  className="w-full h-full object-cover"
+                />
+              </div>
 
-            {/* CTAs */}
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
-              <Button variant="hero" size="xl" asChild>
-                <Link to="/servicios">
-                  Reserva tu Consulta
-                  <ArrowRight className="w-5 h-5" />
-                </Link>
-              </Button>
-              <Button variant="ethereal" size="xl" asChild>
-                <Link to="/servicios">
-                  Explora Cómo Trabajo
-                </Link>
-              </Button>
+              {/* Circular Badge */}
+              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 z-10">
+                <div className="relative w-32 lg:w-40 h-32 lg:h-40">
+                  {/* Rotating text */}
+                  <svg className="w-full h-full animate-spin-slow" viewBox="0 0 100 100">
+                    <defs>
+                      <path id="textCircle" d="M 50,50 m -35,0 a 35,35 0 1,1 70,0 a 35,35 0 1,1 -70,0"/>
+                    </defs>
+                    <text className="text-[7px] fill-foreground/70 uppercase tracking-widest font-body">
+                      <textPath href="#textCircle">
+                        Luz • Alma • Espíritu • Energía • Sanación •
+                      </textPath>
+                    </text>
+                  </svg>
+                  {/* Center logo */}
+                  <div className="absolute inset-0 flex items-center justify-center">
+                    <div className="w-16 lg:w-20 h-16 lg:h-20 rounded-full bg-cream flex items-center justify-center shadow-md border border-primary/20">
+                      <img src={logoPlaceholder} alt="" className="w-12 lg:w-14 h-12 lg:h-14" />
+                    </div>
+                  </div>
+                </div>
+              </div>
             </div>
-          </div>
-        </div>
-
-        {/* Scroll Indicator */}
-        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-float">
-          <div className="w-6 h-10 rounded-full border-2 border-celestial/30 flex items-start justify-center p-2">
-            <div className="w-1 h-2 bg-celestial/50 rounded-full animate-pulse" />
           </div>
         </div>
       </section>
