@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- Outer circle -->
+  <circle cx="60" cy="60" r="56" stroke="#c5a572" stroke-width="2" fill="#fdf8f0"/>
+  
+  <!-- Inner decorative mandala pattern -->
+  <g fill="#c5a572">
+    <!-- Center flower -->
+    <circle cx="60" cy="60" r="8" fill="#c5a572"/>
+    
+    <!-- Petals layer 1 -->
+    <ellipse cx="60" cy="40" rx="4" ry="10" fill="#c5a572"/>
+    <ellipse cx="60" cy="80" rx="4" ry="10" fill="#c5a572"/>
+    <ellipse cx="40" cy="60" rx="10" ry="4" fill="#c5a572"/>
+    <ellipse cx="80" cy="60" rx="10" ry="4" fill="#c5a572"/>
+    
+    <!-- Diagonal petals -->
+    <ellipse cx="45.86" cy="45.86" rx="4" ry="10" transform="rotate(-45 45.86 45.86)" fill="#c5a572"/>
+    <ellipse cx="74.14" cy="45.86" rx="4" ry="10" transform="rotate(45 74.14 45.86)" fill="#c5a572"/>
+    <ellipse cx="45.86" cy="74.14" rx="4" ry="10" transform="rotate(45 45.86 74.14)" fill="#c5a572"/>
+    <ellipse cx="74.14" cy="74.14" rx="4" ry="10" transform="rotate(-45 74.14 74.14)" fill="#c5a572"/>
+    
+    <!-- Outer dots -->
+    <circle cx="60" cy="25" r="3" fill="#c5a572"/>
+    <circle cx="60" cy="95" r="3" fill="#c5a572"/>
+    <circle cx="25" cy="60" r="3" fill="#c5a572"/>
+    <circle cx="95" cy="60" r="3" fill="#c5a572"/>
+    <circle cx="35.25" cy="35.25" r="3" fill="#c5a572"/>
+    <circle cx="84.75" cy="35.25" r="3" fill="#c5a572"/>
+    <circle cx="35.25" cy="84.75" r="3" fill="#c5a572"/>
+    <circle cx="84.75" cy="84.75" r="3" fill="#c5a572"/>
+  </g>
+  
+  <!-- Inner ring -->
+  <circle cx="60" cy="60" r="28" stroke="#c5a572" stroke-width="1.5" fill="none"/>
+</svg>
