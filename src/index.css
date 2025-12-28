@@ -43,6 +43,7 @@
     --cream: 40 33% 98%;
     --cream-dark: 40 25% 93%;
     --sage: 145 20% 75%;
+    --sage-light: 145 20% 85%;
     --sage-dark: 145 25% 50%;
     --earth: 30 20% 20%;
     --earth-light: 30 15% 45%;
@@ -50,7 +51,8 @@
     /* Celestial Blue tones */
     --celestial: 210 65% 55%;
     --celestial-light: 210 70% 85%;
-    --celestial-dark: 210 55% 40%;
+    --celestial-dark: 212 48% 33%;
+
 
     /* Gradients */
     --gradient-hero: linear-gradient(135deg, hsl(40 33% 98%) 0%, hsl(210 70% 95%) 50%, hsl(40 30% 96%) 100%);
@@ -181,6 +183,19 @@
 
   .bg-gradient-dark-gold {
     background: var(--gradient-dark-gold);
+  }
+
+  .bg-mesh-gradient {
+    background-color: hsl(40 33% 98%);
+    background-image: 
+      radial-gradient(at 0% 0%, hsla(210, 70%, 95%, 0.6) 0px, transparent 50%),
+      radial-gradient(at 50% 0%, hsla(38, 60%, 96%, 0.6) 0px, transparent 50%),
+      radial-gradient(at 100% 0%, hsla(210, 75%, 92%, 0.9) 0px, transparent 60%),
+      radial-gradient(at 0% 50%, hsla(38, 50%, 95%, 0.6) 0px, transparent 50%),
+      radial-gradient(at 100% 50%, hsla(210, 80%, 90%, 0.85) 0px, transparent 60%),
+      radial-gradient(at 0% 100%, hsla(145, 20%, 94%, 0.6) 0px, transparent 50%),
+      radial-gradient(at 50% 100%, hsla(38, 60%, 97%, 0.6) 0px, transparent 50%),
+      radial-gradient(at 100% 100%, hsla(38, 70%, 92%, 0.9) 0px, transparent 60%);
   }
 
   .shadow-soft {

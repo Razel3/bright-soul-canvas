@@ -67,6 +67,7 @@ export default {
         },
         sage: {
           DEFAULT: "hsl(var(--sage))",
+          light: "hsl(var(--sage-light))",
           dark: "hsl(var(--sage-dark))",
         },
         earth: {

@@ -1,9 +1,12 @@
 import { Link } from "react-router-dom";
 import { Sparkles, Mail, Phone, MapPin, Heart } from "lucide-react";
+import CTASection from "@/sections/CTASection";
 
 const Footer = () => {
   return (
-    <footer className="bg-cream-dark border-t border-border">
+    <>
+      <CTASection />
+      <footer className="bg-cream-dark border-t border-border">
       <div className="container mx-auto px-4 lg:px-8 py-16">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
           {/* Brand */}
@@ -77,6 +80,7 @@ const Footer = () => {
         </div>
       </div>
     </footer>
+    </>
   );
 };
 

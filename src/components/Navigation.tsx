@@ -4,7 +4,11 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import logoPlaceholder from "@/assets/logo-placeholder.svg";
 
-const Navigation = () => {
+interface NavigationProps {
+  transparent?: boolean;
+}
+
+const Navigation = ({ transparent = false }: NavigationProps) => {
   const [isOpen, setIsOpen] = useState(false);
 
   const navLinks = [
@@ -14,17 +18,25 @@ const Navigation = () => {
   ];
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border/50">
+    <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+      transparent 
+        ? 'bg-transparent backdrop-blur-none border-b border-transparent' 
+        : 'bg-background backdrop-blur-md border-b border-border/50'
+    }`}>
       <div className="container mx-auto px-4 lg:px-8">
-        <div className="flex items-center justify-between h-20">
+        <div className="flex items-center justify-between h-16 md:h-16">
           {/* Logo - Easily replaceable PNG/SVG */}
-          <Link to="/" className="flex items-center gap-3 group">
+          <Link to="/" className="flex items-center gap-2 md:gap-3 group">
             <img 
               src={logoPlaceholder} 
               alt="Inner Soul Bright Logo" 
-              className="w-12 h-12 group-hover:scale-105 transition-transform"
+              className={`w-10 h-10 md:w-10 md:h-10 group-hover:scale-105 transition-transform ${
+                transparent ? 'brightness-0 invert' : ''
+              }`}
             />
-            <span className="font-heading text-xl font-semibold text-foreground">
+            <span className={`font-heading text-lg md:text-xl font-semibold transition-colors ${
+              transparent ? 'text-white' : 'text-foreground'
+            }`}>
               Inner Soul Bright
             </span>
           </Link>
@@ -35,12 +47,16 @@ const Navigation = () => {
               <Link
                 key={link.name}
                 to={link.href}
-                className="text-muted-foreground hover:text-foreground transition-colors font-body text-sm tracking-wide"
+                className={`transition-colors font-body text-sm tracking-wide ${
+                  transparent 
+                    ? 'text-white/90 hover:text-white' 
+                    : 'text-muted-foreground hover:text-foreground'
+                }`}
               >
                 {link.name}
               </Link>
             ))}
-            <Button variant="hero" size="lg" asChild>
+            <Button variant="hero" size="sm" asChild className="text-sm">
               <Link to="/sobre-nosotros#contacto">Reservar Consulta</Link>
             </Button>
           </div>
@@ -52,28 +68,34 @@ const Navigation = () => {
             aria-label="Toggle menu"
           >
             {isOpen ? (
-              <X className="w-6 h-6 text-foreground" />
+              <X className={`w-6 h-6 ${transparent ? 'text-white' : 'text-foreground'}`} />
             ) : (
-              <Menu className="w-6 h-6 text-foreground" />
+              <Menu className={`w-6 h-6 ${transparent ? 'text-white' : 'text-foreground'}`} />
             )}
           </button>
         </div>
 
         {/* Mobile Navigation */}
         {isOpen && (
-          <div className="md:hidden py-4 border-t border-border/50 animate-fade-up">
+          <div className={`md:hidden py-4 animate-fade-up ${
+            transparent ? 'border-t border-white/20' : 'border-t border-border/50'
+          }`}>
             <div className="flex flex-col gap-4">
               {navLinks.map((link) => (
                 <Link
                   key={link.name}
                   to={link.href}
-                  className="text-muted-foreground hover:text-foreground transition-colors font-body py-2"
+                  className={`transition-colors font-body py-2 ${
+                    transparent 
+                      ? 'text-white/90 hover:text-white' 
+                      : 'text-muted-foreground hover:text-foreground'
+                  }`}
                   onClick={() => setIsOpen(false)}
                 >
                   {link.name}
                 </Link>
               ))}
-              <Button variant="hero" size="lg" asChild className="mt-2">
+              <Button variant="hero" size="sm" asChild className="mt-2 text-sm">
                 <Link to="/sobre-nosotros#contacto">Reservar Consulta</Link>
               </Button>
             </div>
