@@ -13,7 +13,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { motion } from "motion/react";
-import { fadeUp, slideInLeft, slideInRight, staggerContainer, viewportOptions } from "@/lib/animations";
+import { fadeUp, fadeIn, staggerContainer, viewportOptions } from "@/lib/animations";
 
 const ServicesPage = () => {
   const services = [
@@ -142,7 +142,6 @@ const ServicesPage = () => {
   ];
 
   const dontsList = [
-    "Adivinación o predicción del futuro",
     "Dependencia o consultas repetitivas",
     "Promesas de resultados garantizados",
     "Intervención en decisiones médicas o psicológicas",
@@ -154,7 +153,7 @@ const ServicesPage = () => {
 
       {/* Hero */}
       <motion.section
-        className="pt-24 sm:pt-28 md:pt-32 pb-12 sm:pb-16 md:pb-20 bg-mesh-gradient relative overflow-hidden"
+        className="pt-24 sm:pt-28 md:pt-32 pb-16 sm:pb-20 bg-mesh-gradient relative overflow-hidden"
         initial="initial"
         whileInView="animate"
         viewport={viewportOptions}
@@ -163,14 +162,14 @@ const ServicesPage = () => {
         <div className="absolute top-20 right-0 w-96 h-96 rounded-full bg-celestial/10 blur-3xl" />
         <div className="absolute bottom-0 left-0 w-64 h-64 rounded-full bg-gold/10 blur-3xl" />
         <div className="container relative z-10 mx-auto px-4 lg:px-8">
-          <div className="max-w-3xl mx-auto text-center space-y-6">
-            <span className="text-celestial font-body text-sm uppercase tracking-widest">
+          <div className="max-w-3xl mx-auto text-center space-y-4">
+            <span className="text-celestial font-body text-xs md:text-sm uppercase tracking-widest">
               Servicios
             </span>
-            <h1 className="font-heading text-4xl sm:text-5xl md:text-6xl font-light text-foreground">
+            <h1 className="font-heading text-3xl sm:text-4xl md:text-5xl font-light text-foreground">
               Mi <span className="text-primary font-medium">Acompañamiento</span>
             </h1>
-            <p className="text-base text-muted-foreground leading-relaxed">
+            <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
               Un proceso de comprensión, liberación y fortalecimiento espiritual adaptado a tus necesidades.
             </p>
           </div>
@@ -179,7 +178,7 @@ const ServicesPage = () => {
 
       {/* What is a Consultation */}
       <motion.section
-        className="py-16 sm:py-20 bg-background"
+        className="py-16 sm:py-20 md:py-24 bg-background"
         initial="initial"
         whileInView="animate"
         viewport={viewportOptions}
@@ -188,13 +187,13 @@ const ServicesPage = () => {
         <div className="container mx-auto px-4 lg:px-8">
           <div className="max-w-4xl mx-auto">
             <motion.div
-              className="text-center space-y-4 mb-12"
+              className="text-center space-y-4 mb-12 md:mb-16"
               variants={fadeUp}
             >
             <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl font-light text-foreground">
               ¿Qué es una <span className="italic">consulta espiritual</span>?
             </h2>
-              <p className="text-base text-muted-foreground leading-relaxed">
+              <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
                 Una consulta espiritual es un espacio de acompañamiento donde exploramos tu situación desde una perspectiva energética y espiritual. No es adivinación ni dependencia — es comprensión e integración para tu crecimiento personal.
               </p>
             </motion.div>
@@ -206,7 +205,8 @@ const ServicesPage = () => {
             >
               <motion.div
                 className="p-6 sm:p-8 rounded-2xl bg-celestial-light/30 border border-celestial/30"
-                variants={slideInLeft}
+                variants={fadeIn}
+                transition={{ delay: 0.1 }}
               >
                 <h3 className="font-heading text-xl font-medium text-foreground mb-6 flex items-center gap-2">
                   <Check className="w-6 h-6 text-celestial-dark" />
@@ -214,7 +214,7 @@ const ServicesPage = () => {
                 </h3>
                 <ul className="space-y-3">
                   {dosList.map((item) => (
-                    <li key={item} className="flex items-start gap-3 text-foreground text-base">
+                    <li key={item} className="flex items-start gap-3 text-sm sm:text-base text-foreground">
                       <Check className="w-5 h-5 text-celestial-dark flex-shrink-0 mt-0.5" />
                       <span>{item}</span>
                     </li>
@@ -224,7 +224,8 @@ const ServicesPage = () => {
 
               <motion.div
                 className="p-6 sm:p-8 rounded-2xl bg-card border border-border"
-                variants={slideInRight}
+                variants={fadeIn}
+                transition={{ delay: 0.2 }}
               >
                 <h3 className="font-heading text-xl font-medium text-foreground mb-6 flex items-center gap-2">
                   <X className="w-6 h-6 text-muted-foreground" />
@@ -232,7 +233,7 @@ const ServicesPage = () => {
                 </h3>
                 <ul className="space-y-3">
                   {dontsList.map((item) => (
-                    <li key={item} className="flex items-start gap-3 text-muted-foreground text-base">
+                    <li key={item} className="flex items-start gap-3 text-sm sm:text-base text-muted-foreground">
                       <X className="w-5 h-5 flex-shrink-0 mt-0.5" />
                       <span>{item}</span>
                     </li>
@@ -246,7 +247,7 @@ const ServicesPage = () => {
 
       {/* Infinite Scrolling Text Section */}
       <motion.section
-        className="py-6 sm:py-6 bg-gray-100 overflow-hidden relative"
+        className="py-12 sm:py-16 bg-gray-100 overflow-hidden relative"
         initial="initial"
         whileInView="animate"
         viewport={viewportOptions}
@@ -327,16 +328,16 @@ const ServicesPage = () => {
       </motion.section>
 
       {/* Detailed Services - Creative Layout */}
-      <section className="py-16 sm:py-20 bg-cream-dark overflow-hidden">
+      <section className="py-16 sm:py-20 md:py-24 bg-cream-dark overflow-hidden">
         <div className="container mx-auto px-4 lg:px-8">
           <motion.div
-            className="text-center space-y-4 mb-20"
+            className="text-center space-y-4 mb-12 md:mb-16"
             initial="initial"
             whileInView="animate"
             viewport={viewportOptions}
             variants={fadeUp}
           >
-            <span className="text-celestial font-body text-sm uppercase tracking-widest">
+            <span className="text-celestial font-body text-xs md:text-sm uppercase tracking-widest">
               En Detalle
             </span>
             <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl font-light text-foreground">
@@ -355,8 +356,9 @@ const ServicesPage = () => {
             <div className="relative rounded-3xl overflow-hidden bg-gradient-to-br from-celestial-light/30 via-celestial-light/10 to-background shadow-elegant">
               <div className="grid lg:grid-cols-2">
                 <motion.div
-                  className="relative h-56 sm:h-64 lg:h-[500px]"
-                  variants={slideInLeft}
+                  className="relative h-56 sm:h-64 lg:h-[500px] order-1"
+                  variants={fadeIn}
+                  transition={{ delay: 0.1 }}
                 >
                   <img
                     src={services[0].image}
@@ -365,11 +367,12 @@ const ServicesPage = () => {
                   />
                 </motion.div>
                 <motion.div
-                  className="p-6 sm:p-8 lg:p-12 flex flex-col justify-center relative lg:h-[500px]"
-                  variants={slideInRight}
+                  className="p-6 sm:p-8 lg:p-12 flex flex-col justify-center relative lg:h-[500px] order-2"
+                  variants={fadeIn}
+                  transition={{ delay: 0.2 }}
                 >
                   <div className="absolute top-6 right-6 w-16 h-16 rounded-full bg-celestial/10 blur-2xl" />
-                  <div className="flex items-center gap-2 mb-4">
+                  <div className="hidden lg:flex items-center gap-2 mb-4">
                     <div className="w-10 h-10 rounded-full bg-celestial/20 flex items-center justify-center">
                       {(() => {
                         const Icon = services[0].icon;
@@ -383,7 +386,7 @@ const ServicesPage = () => {
                   <h3 className="font-heading text-3xl font-medium text-foreground mb-5">
                     {services[0].title}
                   </h3>
-                  <p className="text-muted-foreground mb-6 leading-relaxed text-base">{services[0].forWho}</p>
+                  <p className="text-sm sm:text-base text-muted-foreground mb-6 leading-relaxed">{services[0].forWho}</p>
                   <div className="grid grid-cols-2 gap-3 mb-6">
                     {services[0].includes.map((item) => (
                       <div key={item} className="flex items-start gap-2">
@@ -411,11 +414,23 @@ const ServicesPage = () => {
             <div className="relative rounded-3xl overflow-hidden bg-gradient-to-br from-sage-light/30 via-sage-light/10 to-background shadow-elegant">
               <div className="grid lg:grid-cols-2">
                 <motion.div
-                  className="p-6 sm:p-8 lg:p-12 flex flex-col justify-center relative lg:order-1 lg:h-[500px]"
-                  variants={slideInRight}
+                  className="relative h-56 sm:h-64 lg:h-[500px] order-1 lg:order-2"
+                  variants={fadeIn}
+                  transition={{ delay: 0.1 }}
+                >
+                  <img
+                    src={services[1].image}
+                    alt={services[1].title}
+                    className="w-full h-full object-cover"
+                  />
+                </motion.div>
+                <motion.div
+                  className="p-6 sm:p-8 lg:p-12 flex flex-col justify-center relative lg:h-[500px] order-2 lg:order-1"
+                  variants={fadeIn}
+                  transition={{ delay: 0.2 }}
                 >
                   <div className="absolute top-6 left-6 w-16 h-16 rounded-full bg-sage/10 blur-2xl" />
-                  <div className="flex items-center gap-2 mb-4">
+                  <div className="hidden lg:flex items-center gap-2 mb-4">
                     <div className="w-10 h-10 rounded-full bg-sage/20 flex items-center justify-center">
                       {(() => {
                         const Icon = services[1].icon;
@@ -429,7 +444,7 @@ const ServicesPage = () => {
                   <h3 className="font-heading text-3xl font-medium text-foreground mb-5">
                     {services[1].title}
                   </h3>
-                  <p className="text-muted-foreground mb-6 leading-relaxed text-base">{services[1].forWho}</p>
+                  <p className="text-sm sm:text-base text-muted-foreground mb-6 leading-relaxed">{services[1].forWho}</p>
                   <div className="grid grid-cols-2 gap-3 mb-6">
                     {services[1].includes.map((item) => (
                       <div key={item} className="flex items-start gap-2">
@@ -441,16 +456,6 @@ const ServicesPage = () => {
                   <div className="p-4 rounded-xl bg-background/60 backdrop-blur border border-sage/20">
                     <p className="text-sm text-sage-dark italic leading-relaxed">{services[1].ethics}</p>
                   </div>
-                </motion.div>
-                <motion.div
-                  className="relative h-56 sm:h-64 lg:h-[500px] lg:order-2"
-                  variants={slideInLeft}
-                >
-                  <img
-                    src={services[1].image}
-                    alt={services[1].title}
-                    className="w-full h-full object-cover"
-                  />
                 </motion.div>
               </div>
             </div>
@@ -467,8 +472,9 @@ const ServicesPage = () => {
             <div className="relative rounded-3xl overflow-hidden bg-gradient-to-br from-gold-light/30 via-gold-light/10 to-background shadow-elegant">
               <div className="grid lg:grid-cols-2">
                 <motion.div
-                  className="relative h-56 sm:h-64 lg:h-[500px]"
-                  variants={slideInLeft}
+                  className="relative h-56 sm:h-64 lg:h-[500px] order-1"
+                  variants={fadeIn}
+                  transition={{ delay: 0.1 }}
                 >
                   <img
                     src={services[2].image}
@@ -477,11 +483,12 @@ const ServicesPage = () => {
                   />
                 </motion.div>
                 <motion.div
-                  className="p-6 sm:p-8 lg:p-12 flex flex-col justify-center relative lg:h-[500px]"
-                  variants={slideInRight}
+                  className="p-6 sm:p-8 lg:p-12 flex flex-col justify-center relative lg:h-[500px] order-2"
+                  variants={fadeIn}
+                  transition={{ delay: 0.2 }}
                 >
                   <div className="absolute top-6 right-6 w-16 h-16 rounded-full bg-gold/10 blur-2xl" />
-                  <div className="flex items-center gap-2 mb-4">
+                  <div className="hidden lg:flex items-center gap-2 mb-4">
                     <div className="w-10 h-10 rounded-full bg-gold/20 flex items-center justify-center">
                       {(() => {
                         const Icon = services[2].icon;
@@ -495,7 +502,7 @@ const ServicesPage = () => {
                   <h3 className="font-heading text-3xl font-medium text-foreground mb-5">
                     {services[2].title}
                   </h3>
-                  <p className="text-muted-foreground mb-6 leading-relaxed text-base">{services[2].forWho}</p>
+                  <p className="text-sm sm:text-base text-muted-foreground mb-6 leading-relaxed">{services[2].forWho}</p>
                   <div className="grid grid-cols-2 gap-3 mb-6">
                     {services[2].includes.map((item) => (
                       <div key={item} className="flex items-start gap-2">
@@ -523,11 +530,23 @@ const ServicesPage = () => {
             <div className="relative rounded-3xl overflow-hidden bg-gradient-to-br from-celestial-light/30 via-celestial-light/10 to-background shadow-elegant">
               <div className="grid lg:grid-cols-2">
                 <motion.div
-                  className="p-6 sm:p-8 lg:p-12 flex flex-col justify-center relative lg:order-1 lg:h-[500px]"
-                  variants={slideInRight}
+                  className="relative h-56 sm:h-64 lg:h-[500px] order-1 lg:order-2"
+                  variants={fadeIn}
+                  transition={{ delay: 0.1 }}
+                >
+                  <img
+                    src={services[3].image}
+                    alt={services[3].title}
+                    className="w-full h-full object-cover"
+                  />
+                </motion.div>
+                <motion.div
+                  className="p-6 sm:p-8 lg:p-12 flex flex-col justify-center relative lg:h-[500px] order-2 lg:order-1"
+                  variants={fadeIn}
+                  transition={{ delay: 0.2 }}
                 >
                   <div className="absolute top-6 left-6 w-16 h-16 rounded-full bg-celestial/10 blur-2xl" />
-                  <div className="flex items-center gap-2 mb-4">
+                  <div className="hidden lg:flex items-center gap-2 mb-4">
                     <div className="w-10 h-10 rounded-full bg-celestial/20 flex items-center justify-center">
                       {(() => {
                         const Icon = services[3].icon;
@@ -541,7 +560,7 @@ const ServicesPage = () => {
                   <h3 className="font-heading text-3xl font-medium text-foreground mb-5">
                     {services[3].title}
                   </h3>
-                  <p className="text-muted-foreground mb-6 leading-relaxed text-base">{services[3].forWho}</p>
+                  <p className="text-sm sm:text-base text-muted-foreground mb-6 leading-relaxed">{services[3].forWho}</p>
                   <div className="grid grid-cols-2 gap-3 mb-6">
                     {services[3].includes.map((item) => (
                       <div key={item} className="flex items-start gap-2">
@@ -554,16 +573,6 @@ const ServicesPage = () => {
                     <p className="text-sm text-celestial-dark italic leading-relaxed">{services[3].ethics}</p>
                   </div>
                 </motion.div>
-                <motion.div
-                  className="relative h-56 sm:h-64 lg:h-[500px] lg:order-2"
-                  variants={slideInLeft}
-                >
-                  <img
-                    src={services[3].image}
-                    alt={services[3].title}
-                    className="w-full h-full object-cover"
-                  />
-                </motion.div>
               </div>
             </div>
           </motion.div>
@@ -572,7 +581,7 @@ const ServicesPage = () => {
 
       {/* Process Steps */}
       <motion.section
-        className="py-16 sm:py-20 bg-background relative overflow-hidden"
+        className="py-16 sm:py-20 md:py-24 bg-background relative overflow-hidden"
         initial="initial"
         whileInView="animate"
         viewport={viewportOptions}
@@ -581,10 +590,10 @@ const ServicesPage = () => {
         <div className="absolute top-1/2 left-0 w-72 h-72 rounded-full bg-celestial/5 blur-3xl -translate-y-1/2" />
         <div className="container relative z-10 mx-auto px-4 lg:px-8">
           <motion.div
-            className="text-center space-y-4 mb-16"
+            className="text-center space-y-4 mb-12 md:mb-16"
             variants={fadeUp}
           >
-            <span className="text-primary font-body text-sm uppercase tracking-widest">
+            <span className="text-primary font-body text-xs md:text-sm uppercase tracking-widest">
               El Proceso
             </span>
             <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl font-light text-foreground">
@@ -593,7 +602,7 @@ const ServicesPage = () => {
           </motion.div>
 
           <motion.p
-            className="text-center text-muted-foreground mb-8 max-w-2xl mx-auto"
+            className="text-center text-sm sm:text-base text-muted-foreground mb-8 max-w-2xl mx-auto leading-relaxed"
             variants={fadeUp}
           >
             Cada proceso es único. Algunos pasos son opcionales según tus necesidades específicas.
@@ -630,7 +639,7 @@ const ServicesPage = () => {
 
       {/* 7-Day Plan */}
       <motion.section
-        className="py-16 sm:py-20 bg-celestial-light/20"
+        className="py-16 sm:py-20 md:py-24 bg-celestial-light/20"
         initial="initial"
         whileInView="animate"
         viewport={viewportOptions}
@@ -639,16 +648,16 @@ const ServicesPage = () => {
         <div className="container mx-auto px-4 lg:px-8">
           <div className="max-w-4xl mx-auto">
             <motion.div
-              className="text-center space-y-4 mb-12"
+              className="text-center space-y-4 mb-12 md:mb-16"
               variants={fadeUp}
             >
-              <span className="text-celestial-dark font-body text-sm uppercase tracking-widest">
+              <span className="text-celestial-dark font-body text-xs md:text-sm uppercase tracking-widest">
                 Plan de Higiene Energética
               </span>
               <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl font-light text-foreground">
                 7 Días de <span className="italic">Limpieza</span>
               </h2>
-              <p className="text-base text-muted-foreground">
+              <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
                 Un plan sencillo para mantener tu energía clara después de tu sesión.
               </p>
             </motion.div>
@@ -682,7 +691,7 @@ const ServicesPage = () => {
 
       {/* Disclaimer */}
       <motion.section
-        className="py-12 sm:py-16 bg-card border-t border-b border-border"
+        className="py-16 sm:py-20 md:py-24 bg-card border-t border-b border-border"
         initial="initial"
         whileInView="animate"
         viewport={viewportOptions}
@@ -721,7 +730,7 @@ const ServicesPage = () => {
             <h3 className="font-heading text-2xl text-foreground">
               Aviso Importante
             </h3>
-            <p className="text-muted-foreground leading-relaxed">
+            <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
               Mis servicios no sustituyen atención médica, psicológica o psiquiátrica profesional. Si experimentas crisis emocionales graves, síntomas físicos persistentes o pensamientos de autolesión, te recomiendo buscar ayuda profesional especializada de inmediato.
             </p>
           </div>

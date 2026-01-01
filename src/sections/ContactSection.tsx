@@ -1,18 +1,21 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Mail, Phone, MapPin, Clock, Globe, Sparkles } from "lucide-react";
+import { useTranslation } from "react-i18next";
 import { getContactLinks, EMAIL_ADDRESS, getWhatsAppUrl } from "@/lib/consts";
 
 const ContactSection = () => {
+  const { t } = useTranslation();
+  
   return (
-    <section id="contacto" className="py-16 sm:py-20 bg-background scroll-mt-24">
+    <section id="contacto" className="py-16 sm:py-20 md:py-24 bg-background scroll-mt-24">
       <div className="container mx-auto px-4 lg:px-8">
         <div className="max-w-4xl mx-auto">
-          <div className="text-center space-y-4 mb-12">
+          <div className="text-center space-y-4 mb-12 md:mb-16">
             <span className="text-primary font-body text-sm uppercase tracking-widest">
-              Contacto
+              {t('contact.badge')}
             </span>
             <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl font-light text-foreground">
-              Reserva tu <span className="text-primary font-medium">Consulta</span>
+              {t('contact.title')} <span className="text-primary font-medium">{t('contact.titleHighlight')}</span>
             </h2>
           </div>
 
@@ -20,30 +23,30 @@ const ContactSection = () => {
             <div className="space-y-6">
               <div className="p-4 sm:p-6 rounded-2xl bg-card border border-border">
                 <h3 className="font-heading text-xl font-medium text-foreground mb-4">
-                  Información de Consulta
+                  {t('contact.consultationInfo.title')}
                 </h3>
                 <div className="space-y-4">
-                  <div className="flex items-center gap-3 text-muted-foreground">
+                  <div className="flex items-center gap-3 text-sm sm:text-base text-muted-foreground">
                     <Clock className="w-5 h-5 text-celestial" />
-                    <span>Duración: 60-90 minutos aprox.</span>
+                    <span>{t('contact.consultationInfo.duration')}</span>
                   </div>
-                  <div className="flex items-center gap-3 text-muted-foreground">
+                  <div className="flex items-center gap-3 text-sm sm:text-base text-muted-foreground">
                     <Globe className="w-5 h-5 text-celestial" />
-                    <span>Modalidad: Online o Presencial</span>
+                    <span>{t('contact.consultationInfo.modality')}</span>
                   </div>
-                  <div className="flex items-center gap-3 text-muted-foreground">
+                  <div className="flex items-center gap-3 text-sm sm:text-base text-muted-foreground">
                     <MapPin className="w-5 h-5 text-celestial" />
-                    <span>Atención Internacional</span>
+                    <span>{t('contact.consultationInfo.international')}</span>
                   </div>
                 </div>
               </div>
 
               <div className="p-4 sm:p-6 rounded-2xl bg-celestial-light/30 border border-celestial/20">
                 <h3 className="font-heading text-xl font-medium text-foreground mb-4">
-                  Para Reservar
+                  {t('contact.booking.title')}
                 </h3>
-                <p className="text-muted-foreground mb-4">
-                  Envíanos un mensaje con tu nombre, zona horaria y una breve descripción de lo que te gustaría trabajar.
+                <p className="text-sm sm:text-base text-muted-foreground mb-4 leading-relaxed">
+                  {t('contact.booking.description')}
                 </p>
                 <div className="space-y-3">
                   {getContactLinks().map((link) => {
@@ -57,7 +60,7 @@ const ContactSection = () => {
                         className="flex items-center gap-3 p-4 rounded-xl bg-background border border-border hover:border-celestial/30 transition-colors"
                       >
                         <IconComponent className="w-5 h-5 text-celestial" />
-                        <span className="text-foreground">{link.label === 'Email' ? EMAIL_ADDRESS : link.label}</span>
+                        <span className="text-sm sm:text-base text-foreground">{link.label === 'Email' ? EMAIL_ADDRESS : link.label}</span>
                       </a>
                     );
                   })}
@@ -82,18 +85,18 @@ const ContactSection = () => {
                 {/* Title section - over image */}
                 <div className="flex-1 flex items-start justify-center pt-6 sm:pt-8 px-4 sm:px-8">
                   <h3 className="font-heading text-2xl text-gold font-medium">
-                    ¿Tienes dudas?
+                    {t('contact.doubt.title')}
                   </h3>
                 </div>
                 
                 {/* Text and button section */}
                 <div className="px-4 sm:px-8 pb-6 sm:pb-8 pt-4">
-                  <p className="text-gray-700 text-bold mb-6">
-                    Si no estás seguro/a de si este servicio es para ti, escríbenos y evaluaremos tu caso sin compromiso.
+                  <p className="text-sm sm:text-base text-gray-700 mb-6 leading-relaxed">
+                    {t('contact.doubt.description')}
                   </p>
                   <Button variant="hero" size="lg" asChild>
                     <a href={getWhatsAppUrl()}>
-                      Escríbenos
+                      {t('contact.doubt.button')}
                       <ArrowRight className="w-4 h-4" />
                     </a>
                   </Button>

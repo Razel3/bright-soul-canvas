@@ -10,16 +10,16 @@ const ValuesSection = () => {
   ];
 
   return (
-    <section className="py-16 sm:py-20 bg-cream-dark">
+    <section id="valores" className="py-16 sm:py-20 md:py-24 bg-cream-dark scroll-mt-24">
       <div className="container mx-auto px-4 lg:px-8">
-        <div className="text-center space-y-4 mb-16">
-          <span className="text-primary font-body text-sm uppercase tracking-widest">
+        <div className="text-center space-y-4 mb-12 md:mb-16">
+          <span className="text-primary font-body text-xs md:text-sm uppercase tracking-widest">
             Inspiración y Valores
           </span>
           <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl font-light text-foreground">
             Lo que me <span className="italic">guía</span>
           </h2>
-          <p className="text-base text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-sm sm:text-base text-muted-foreground max-w-2xl mx-auto leading-relaxed">
             Mi trabajo se inspira en principios universales de espiritualidad ética, responsable y centrada en el crecimiento del ser.
           </p>
         </div>

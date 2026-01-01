@@ -1,9 +1,12 @@
 import { Link } from "react-router-dom";
 import { Sparkles, Mail, Phone, MapPin, Heart } from "lucide-react";
+import { useTranslation } from "react-i18next";
 import CTASection from "@/sections/CTASection";
 import { getContactLinks, EMAIL_ADDRESS } from "@/lib/consts";
 
 const Footer = () => {
+  const { t } = useTranslation();
+  
   return (
     <>
       <CTASection />
@@ -17,31 +20,31 @@ const Footer = () => {
                 <Sparkles className="w-5 h-5 text-primary" />
               </div>
               <span className="font-heading text-xl font-semibold text-foreground">
-                Inner Soul Bright
+                {t('navigation.logo')}
               </span>
             </Link>
             <p className="text-muted-foreground text-sm leading-relaxed">
-              Acompañamiento espiritual, limpieza energética y guía del alma para volver a tu centro con claridad, paz y protección.
+              {t('footer.description')}
             </p>
           </div>
 
           {/* Quick Links */}
           <div className="space-y-4">
             <h4 className="font-heading text-lg font-semibold text-foreground">
-              Enlaces
+              {t('footer.links')}
             </h4>
             <nav className="flex flex-col gap-2">
               <Link to="/" className="text-muted-foreground hover:text-foreground transition-colors text-sm">
-                Inicio
+                {t('footer.home')}
               </Link>
               <Link to="/servicios" className="text-muted-foreground hover:text-foreground transition-colors text-sm">
-                Servicios
+                {t('footer.services')}
               </Link>
               <Link to="/sobre-mi" className="text-muted-foreground hover:text-foreground transition-colors text-sm">
-                Sobre Mí
+                {t('footer.about')}
               </Link>
               <Link to="/sobre-mi#faq" className="text-muted-foreground hover:text-foreground transition-colors text-sm">
-                Preguntas Frecuentes
+                {t('footer.faq')}
               </Link>
             </nav>
           </div>
@@ -49,7 +52,7 @@ const Footer = () => {
           {/* Contact */}
           <div className="space-y-4">
             <h4 className="font-heading text-lg font-semibold text-foreground">
-              Contacto
+              {t('footer.contactTitle')}
             </h4>
             <div className="space-y-3">
               {getContactLinks().map((link) => {
@@ -69,7 +72,7 @@ const Footer = () => {
               })}
               <div className="flex items-center gap-2 text-muted-foreground text-sm">
                 <MapPin className="w-4 h-4" />
-                Atención Internacional
+                {t('footer.international')}
               </div>
             </div>
           </div>
@@ -79,10 +82,10 @@ const Footer = () => {
         <div className="mt-12 pt-8 border-t border-border/50">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
             <p className="text-muted-foreground text-sm">
-              © {new Date().getFullYear()} Inner Soul Bright. Todos los derechos reservados.
+              © {new Date().getFullYear()} {t('navigation.logo')}. {t('footer.copyright')}
             </p>
             <p className="text-muted-foreground text-sm flex items-center gap-1">
-              Hecho con <Heart className="w-4 h-4 text-primary" /> y luz
+              {t('footer.madeWith')} <Heart className="w-4 h-4 text-primary" /> {t('footer.andLight')}
             </p>
           </div>
         </div>

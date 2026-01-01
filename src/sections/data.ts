@@ -1,4 +1,4 @@
-import { Eye, Leaf, Shield, Compass, Heart, Star, Sparkles, Gem, Sun, Moon } from "lucide-react";
+import { Eye, Leaf, Shield, Compass, HandHeart, UserCheck, Zap, ShieldCheck, Brain, Flower2 } from "lucide-react";
 import { LucideIcon } from "lucide-react";
 
 export interface Service {
@@ -37,15 +37,15 @@ export const services: Service[] = [
 ];
 
 export const benefitsLeft: Benefit[] = [
-  { icon: Heart, title: "Sanación Profunda", description: "Liberamos bloqueos energéticos que impiden tu bienestar" },
-  { icon: Star, title: "Guía Personalizada", description: "Cada sesión se adapta a tus necesidades únicas" },
-  { icon: Sparkles, title: "Energía Renovada", description: "Siente la transformación desde la primera sesión" },
+  { icon: HandHeart, title: "Sanación Profunda", description: "Liberamos bloqueos energéticos que impiden tu bienestar" },
+  { icon: UserCheck, title: "Guía Personalizada", description: "Cada sesión se adapta a tus necesidades únicas" },
+  { icon: Zap, title: "Energía Renovada", description: "Siente la transformación desde la primera sesión" },
 ];
 
 export const benefitsRight: Benefit[] = [
-  { icon: Gem, title: "Espacio Seguro", description: "Un ambiente de confianza y respeto absoluto" },
-  { icon: Sun, title: "Claridad Mental", description: "Encuentra respuestas a tus preguntas más profundas" },
-  { icon: Moon, title: "Paz Interior", description: "Reconecta con tu esencia y propósito de vida" },
+  { icon: ShieldCheck, title: "Espacio Seguro", description: "Un ambiente de confianza y respeto absoluto" },
+  { icon: Brain, title: "Claridad Mental", description: "Encuentra respuestas a tus preguntas más profundas" },
+  { icon: Flower2, title: "Paz Interior", description: "Reconecta con tu esencia y propósito de vida" },
 ];
 
 export const features = [
@@ -54,4 +54,5 @@ export const features = [
   "Sesiones Personalizadas",
   "Enfoque Holístico"
 ];
+
 

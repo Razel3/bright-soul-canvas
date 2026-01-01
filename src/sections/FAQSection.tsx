@@ -30,11 +30,11 @@ const FAQSection = () => {
   ];
 
   return (
-    <section id="faq" className="py-16 sm:py-20 bg-background scroll-mt-24">
+    <section id="faq" className="py-16 sm:py-20 md:py-24 bg-background scroll-mt-24">
       <div className="container mx-auto px-4 lg:px-8">
         <div className="max-w-3xl mx-auto">
-          <div className="text-center space-y-4 mb-12">
-            <span className="text-celestial font-body text-sm uppercase tracking-widest">
+          <div className="text-center space-y-4 mb-12 md:mb-16">
+            <span className="text-celestial font-body text-xs md:text-sm uppercase tracking-widest">
               Preguntas Frecuentes
             </span>
             <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl font-light text-foreground">

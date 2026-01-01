@@ -4,8 +4,8 @@ export const WHATSAPP_NUMBER = "1234567890"; // Replace with actual number (incl
 // Email Configuration
 export const EMAIL_ADDRESS = "hello@innersoulbright.com";
 
-// Reservation Message
-export const RESERVATION_MESSAGE = "Hola, me gustaría reservar una consulta espiritual.";
+// Reservation Message - Now handled by i18n
+// To get the translated message, use: t('whatsapp.defaultMessage') in components
 
 // Social Media and Contact Links
 // Structure is extendible: just add new entries to the object
@@ -42,7 +42,8 @@ export const SOCIAL_LINKS: Record<string, SocialLink> = {
 
 // Helper function to get WhatsApp URL with optional message
 export function getWhatsAppUrl(message?: string): string {
-  const defaultMessage = message || RESERVATION_MESSAGE;
+  // Default message - if using i18n, pass the translated string from the component
+  const defaultMessage = message || "Hello, I would like to book a spiritual consultation.";
   const encodedMessage = encodeURIComponent(defaultMessage);
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodedMessage}`;
 }
@@ -61,4 +62,5 @@ export function getContactLinks(): SocialLink[] {
 export function getSocialMediaLinks(): SocialLink[] {
   return Object.values(SOCIAL_LINKS).filter(link => link.type === 'social');
 }
+
 

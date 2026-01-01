@@ -1,10 +1,13 @@
 import { Button } from "@/components/ui/button";
 import { motion } from "motion/react";
+import { useTranslation } from "react-i18next";
 import { fadeUp, slideInLeft, slideInRight, staggerContainer, viewportOptions } from "@/lib/animations";
 import sectionCelestialCta from "/icta1.jpg";
 import { getWhatsAppUrl } from "@/lib/consts";
 
 const CTASection = () => {
+  const { t } = useTranslation();
+  
   return (
     <motion.section
       className="relative overflow-hidden bg-celestial-dark"
@@ -36,7 +39,7 @@ const CTASection = () => {
             />
           </div>
           {/* Gradient overlay from transparent (left) to blue (right) */}
-          <div className="absolute inset-0 bg-gradient-to-r via-transparent from-transparent to-celestial-dark z-10" />
+          <div className="absolute inset-0 bg-gradient-to-r via-transparent from-transparent to-celestial-dark z-10 hidden md:block" />
         </motion.div>
 
         {/* Right Side - Celestial Blue Section with Content */}
@@ -52,16 +55,16 @@ const CTASection = () => {
             variants={staggerContainer}
           >
             <motion.h2
-              className="font-heading text-4xl md:text-5xl font-light text-white leading-tight"
+              className="font-heading text-3xl sm:text-4xl md:text-5xl font-light text-white leading-tight"
               variants={fadeUp}
             >
-              ¿Sientes que es momento de comprender lo que estás viviendo?
+              {t('cta.title')}
             </motion.h2>
             <motion.p
-              className="text-base text-white/90 leading-relaxed"
+              className="text-sm text-white/90 leading-relaxed"
               variants={fadeUp}
             >
-              Si buscas fortalecer tu camino con claridad y protección, este es un espacio seguro para hacerlo.
+              {t('cta.description')}
             </motion.p>
             <motion.div variants={fadeUp}>
               <Button 
@@ -71,7 +74,7 @@ const CTASection = () => {
                 className="text-sm"
               >
                 <a href={getWhatsAppUrl()}>
-                  Reserva tu Consulta
+                  {t('cta.button')}
                 </a>
               </Button>
             </motion.div>

@@ -1,10 +1,13 @@
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import { motion } from "motion/react";
+import { useTranslation } from "react-i18next";
 import { fadeUp, staggerContainer, viewportOptions } from "@/lib/animations";
 import { services } from "./data";
 
 const ServicesSection = () => {
+  const { t } = useTranslation();
+  
   // Mapeo de imágenes a servicios para mejor alineación:
   // service2.jpg (energía en cabeza) → Lectura Energética
   // service1.jpg (smudging/limpieza) → Limpieza Energética
@@ -21,17 +24,17 @@ const ServicesSection = () => {
     <section className="py-16 sm:py-20 md:py-24 bg-gradient-to-br from-blue-50/60 via-blue-50/40 to-transparent relative overflow-hidden">
       <div className="container relative z-10 mx-auto px-4 lg:px-8">
         <motion.div
-          className="text-center space-y-4 mb-16"
+          className="text-center space-y-4 mb-12 md:mb-16"
           initial="initial"
           whileInView="animate"
           viewport={viewportOptions}
           variants={fadeUp}
         >
-          <span className="text-celestial font-body text-sm uppercase tracking-widest">
-            Servicios
+          <span className="text-celestial font-body text-xs md:text-sm uppercase tracking-widest">
+            {t('services.badge')}
           </span>
           <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl font-light text-foreground">
-            Cómo podemos <span className="text-primary font-medium">acompañarte</span>
+            {t('services.title')} <span className="text-primary font-medium">{t('services.titleHighlight')}</span>
           </h2>
         </motion.div>
 
@@ -42,9 +45,9 @@ const ServicesSection = () => {
           viewport={viewportOptions}
           variants={staggerContainer}
         >
-          {services.map((service, index) => (
+          {['energyReading', 'energyCleansing', 'spiritualProtection', 'alignment'].map((serviceKey, index) => (
             <motion.div
-              key={service.title}
+              key={serviceKey}
               className="group relative overflow-hidden rounded-2xl bg-background border border-border/50 hover:border-celestial/30 hover:shadow-xl"
               variants={fadeUp}
             >
@@ -52,7 +55,7 @@ const ServicesSection = () => {
               <div className="relative h-64 sm:h-80 overflow-hidden">
                 <img
                   src={serviceImages[index]}
-                  alt={service.title}
+                  alt={t(`services.items.${serviceKey}.title`)}
                   className="w-full h-full object-cover transition-all duration-700 group-hover:scale-110 group-hover:brightness-110"
                 />
                 {/* Gradient Overlay on Hover */}
@@ -64,16 +67,16 @@ const ServicesSection = () => {
               {/* Content */}
               <div className="p-4 sm:p-6">
                 <h3 className="font-heading text-xl font-medium text-foreground mb-3 group-hover:text-celestial transition-colors duration-300">
-                  {service.title}
+                  {t(`services.items.${serviceKey}.title`)}
                 </h3>
                 <p className="text-muted-foreground text-sm leading-relaxed mb-4">
-                  {service.description}
+                  {t(`services.items.${serviceKey}.description`)}
                 </p>
                 <Link
                   to="/servicios"
                   className="inline-flex items-center gap-1 text-celestial text-sm font-medium hover:gap-2 transition-all group/link"
                 >
-                  Ver más <ArrowRight className="w-4 h-4 group-hover/link:translate-x-1 transition-transform" />
+                  {t('services.viewMore')} <ArrowRight className="w-4 h-4 group-hover/link:translate-x-1 transition-transform" />
                 </Link>
               </div>
             </motion.div>

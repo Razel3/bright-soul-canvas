@@ -1,0 +1,405 @@
+{
+  "navigation": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About Me",
+    "bookConsultation": "Book Consultation",
+    "logo": "Inner Soul Bright"
+  },
+  "hero": {
+    "title": "Spiritual Healing, Meditation and Self-Care for a Balanced Life",
+    "titleMobile": "Spiritual Healing and Meditation for a Balanced Life",
+    "titleHighlight": "Balanced Life",
+    "description": "Spiritual and energetic accompaniment based on universal spirituality, with respect for all beliefs and paths.",
+    "bookButton": "Book Your Consultation",
+    "learnMore": "Learn More",
+    "features": {
+      "spiritualGuidance": "Spiritual Guidance",
+      "safeSpace": "Safe Space",
+      "personalizedSessions": "Personalized Sessions",
+      "holisticApproach": "Holistic Approach"
+    }
+  },
+  "about": {
+    "badge": "About Inner Soul Bright",
+    "title": "A space of",
+    "titleHighlight": "light and clarity",
+    "description": "Inner Soul Bright is a space for spiritual and energetic accompaniment based on universal spirituality, with respect for all beliefs and paths. Here you'll find a safe place to explore your inner world, release burdens that no longer serve you, and reconnect with your authentic purpose. We work from light, calm and responsibility, offering practical self-care and spiritual protection tools that allow you to strengthen your path with clarity and balance.",
+    "items": {
+      "mentalClarity": "Mental clarity",
+      "energyRelief": "Energy relief",
+      "spiritualProtection": "Spiritual protection",
+      "lifePurpose": "Life purpose"
+    },
+    "button": "Learn My Story",
+    "imageAlt": "Spiritual healer with golden and blue luminous energy"
+  },
+  "services": {
+    "badge": "Services",
+    "title": "How we can",
+    "titleHighlight": "support you",
+    "viewMore": "Learn more",
+    "items": {
+      "energyReading": {
+        "title": "Energy Reading",
+        "description": "Deep understanding of your current energetic state and the messages of your soul."
+      },
+      "energyCleansing": {
+        "title": "Energy Cleansing",
+        "description": "Release of burdens, blockages and energies that don't belong to you."
+      },
+      "spiritualProtection": {
+        "title": "Spiritual Protection",
+        "description": "Strengthening your energetic field and self-care tools."
+      },
+      "alignment": {
+        "title": "Alignment and Purpose",
+        "description": "Reconnection with your essence and life direction with clarity."
+      }
+    }
+  },
+  "whyChooseUs": {
+    "badge": "Your Wellbeing is My Priority",
+    "title": "Why",
+    "titleHighlight": "choose me",
+    "imageAlt": "Meditation and wellness",
+    "benefits": {
+      "deepHealing": {
+        "title": "Deep Healing",
+        "description": "We release energetic blockages that prevent your wellbeing"
+      },
+      "personalizedGuidance": {
+        "title": "Personalized Guidance",
+        "description": "Each session is adapted to your unique needs"
+      },
+      "renewedEnergy": {
+        "title": "Renewed Energy",
+        "description": "Feel the transformation from the first session"
+      },
+      "safeSpace": {
+        "title": "Safe Space",
+        "description": "An environment of absolute trust and respect"
+      },
+      "mentalClarity": {
+        "title": "Mental Clarity",
+        "description": "Find answers to your deepest questions"
+      },
+      "innerPeace": {
+        "title": "Inner Peace",
+        "description": "Reconnect with your essence and life purpose"
+      }
+    }
+  },
+  "philosophy": {
+    "badge": "My Philosophy",
+    "title": "Practical spirituality",
+    "description": "Spirituality is not about escaping reality, but understanding it with greater depth. I work with consciousness, energy and conscious decisions — without empty promises or drama.",
+    "quote": "I work from light, calm and responsibility."
+  },
+  "cta": {
+    "title": "Do you feel it's time to understand what you're experiencing?",
+    "description": "If you seek to strengthen your path with clarity and protection, this is a safe space to do so.",
+    "button": "Book Your Consultation"
+  },
+  "contact": {
+    "badge": "Contact",
+    "title": "Book your",
+    "titleHighlight": "Consultation",
+    "consultationInfo": {
+      "title": "Consultation Information",
+      "duration": "Duration: 60-90 minutes approx.",
+      "modality": "Modality: Online or In-person",
+      "international": "International Service"
+    },
+    "booking": {
+      "title": "To Book",
+      "description": "Send us a message with your name, time zone and a brief description of what you'd like to work on."
+    },
+    "doubt": {
+      "title": "Have doubts?",
+      "description": "If you're not sure whether this service is for you, write to us and we'll evaluate your case without commitment.",
+      "button": "Write to Us"
+    }
+  },
+  "footer": {
+    "description": "Spiritual accompaniment, energy cleansing and soul guidance to return to your center with clarity, peace and protection.",
+    "links": "Links",
+    "home": "Home",
+    "services": "Services",
+    "about": "About Me",
+    "faq": "FAQ",
+    "contactTitle": "Contact",
+    "international": "International Service",
+    "copyright": "All rights reserved.",
+    "madeWith": "Made with",
+    "andLight": "and light"
+  },
+  "aboutPage": {
+    "hero": {
+      "badge": "Spiritual Healing",
+      "title": "A safe space for",
+      "titleItalic": "your spiritual growth.",
+      "description": "We accompany your process of self-discovery and energetic strengthening, always respecting your free will and unique path.",
+      "button": "Discover more"
+    },
+    "aboutMe": {
+      "badge": "About Me",
+      "title": "My",
+      "titleHighlight": "Path and Purpose",
+      "paragraph1": "It is a space for deep spiritual healing, energetic release and reconnection with the soul's purpose. I help restore balance, release spiritual burdens, reorder personal energy and reconnect with light and the true path.",
+      "paragraph2": "Since I was 13, I've perceived energetic realities that marked my spiritual awakening. My path has been forged by intense trials that taught me to recognize and release the burdens that halt the soul's progress.",
+      "paragraph3": "As a Spiritual Guide, my mission is to identify blockages and accompany restoration processes. I work to cleanse, align and protect your energy, allowing you to reconnect with your authentic purpose and restore harmony.",
+      "quote": "When the spirit is cleansed, life flows again.",
+      "buttonMore": "Learn more",
+      "imageAlt": "Spiritual Guide"
+    },
+    "values": {
+      "badge": "Inspiration and Values",
+      "title": "What",
+      "titleItalic": "guides me",
+      "description": "My work is inspired by universal principles of ethical, responsible spirituality centered on the growth of being.",
+      "items": {
+        "charity": {
+          "title": "Charity",
+          "description": "Service from love and genuine compassion."
+        },
+        "moralElevation": {
+          "title": "Moral Elevation",
+          "description": "Commitment to spiritual and ethical growth."
+        },
+        "causeEffect": {
+          "title": "Cause and Effect",
+          "description": "Understanding the universal law of action and consequence."
+        },
+        "discernment": {
+          "title": "Discernment",
+          "description": "Clarity to distinguish what elevates you from what limits you."
+        },
+        "freeWill": {
+          "title": "Free Will",
+          "description": "Absolute respect for your ability to decide."
+        }
+      },
+      "quote": "Outside of charity there is no salvation. The practice of good is the sure path to the elevation of the spirit."
+    },
+    "faq": {
+      "badge": "Frequently Asked Questions",
+      "title": "Resolve your",
+      "titleHighlight": "doubts",
+      "questions": {
+        "belief": {
+          "question": "Do I need to believe in something specific?",
+          "answer": "No. I work from universal spirituality that respects all beliefs and paths. The only requirement is an open mind and willingness to explore your inner world."
+        },
+        "fortune": {
+          "question": "Is this fortune telling or future prediction?",
+          "answer": "No. We don't predict the future or practice divination. My work focuses on understanding the present, releasing burdens and strengthening your path. You create the future with your decisions."
+        },
+        "sessions": {
+          "question": "How many sessions do I need?",
+          "answer": "It depends on your situation and goals. Some people find clarity in one session, while others prefer ongoing accompaniment. I never foster dependency — my goal is to empower you."
+        },
+        "attacks": {
+          "question": "What if I feel energy attacks?",
+          "answer": "First, I evaluate your situation to understand what's really happening. I work on protection and strengthening your energetic field, plus give you practical tools to maintain your wellbeing. Always from calm, never from fear."
+        },
+        "anxiety": {
+          "question": "What if I have anxiety or strong symptoms?",
+          "answer": "If you experience intense emotional or physical symptoms, I recommend first consulting with a mental health or medical professional. My work can complement professional treatment, but never replace it."
+        }
+      }
+    }
+  },
+  "servicesPage": {
+    "hero": {
+      "badge": "Services",
+      "title": "My",
+      "titleHighlight": "Accompaniment",
+      "description": "A process of understanding, liberation and spiritual strengthening adapted to your needs."
+    },
+    "consultation": {
+      "title": "What is a",
+      "titleItalic": "spiritual consultation",
+      "description": "A spiritual consultation is an accompaniment space where we explore your situation from an energetic and spiritual perspective. It's not divination or dependency — it's understanding and integration for your personal growth.",
+      "dos": {
+        "title": "What we DO",
+        "items": [
+          "Spiritual and energetic accompaniment",
+          "Understanding your situation from the spiritual",
+          "Practical self-care tools",
+          "Respect for your free will",
+          "Total confidentiality",
+          "Responsible referral when necessary"
+        ]
+      },
+      "donts": {
+        "title": "What we DON'T do",
+        "items": [
+          "Divination or future prediction",
+          "Dependency or repetitive consultations",
+          "Promises of guaranteed results",
+          "Intervention in medical or psychological decisions"
+        ]
+      }
+    },
+    "forWho": {
+      "title": "Who is this for?",
+      "items": [
+        "You feel you need clarity or direction",
+        "You're in a process of personal or professional change",
+        "You seek emotional and energetic balance",
+        "You want to reconnect with your intuition and purpose",
+        "You desire conscious and respectful accompaniment",
+        "No previous experience needed, just openness",
+        "Space for healing and energetic liberation",
+        "Personalized spiritual accompaniment"
+      ]
+    },
+    "detailed": {
+      "badge": "In Detail",
+      "title": "Services",
+      "titleHighlight": "Detailed",
+      "energyReading": {
+        "subtitle": "Deep Understanding",
+        "title": "Energy Reading",
+        "forWho": "For those seeking to understand their current situation from an energetic and spiritual perspective.",
+        "includes": [
+          "Personal energetic field analysis",
+          "Identification of blockages and burdens",
+          "Soul messages and spiritual guidance",
+          "Personalized recommendations"
+        ],
+        "ethics": "Reading is a tool for understanding, not divination. We don't predict the future or make decisions for you."
+      },
+      "energyCleansing": {
+        "subtitle": "Liberation and Renewal",
+        "title": "Energy Cleansing",
+        "forWho": "For those who feel unexplained tiredness, persistent emotional burdens or energies that don't belong to them. I also provide spiritual support alongside medical therapies (spiritual support).",
+        "includes": [
+          "Release of dense energies",
+          "Cutting unhealthy energetic ties",
+          "Restoration of energetic balance",
+          "Self-care techniques to maintain cleansing"
+        ],
+        "ethics": "We recommend continuous energetic hygiene habits. One session is not enough without consciousness changes."
+      },
+      "spiritualProtection": {
+        "subtitle": "Inner Strength",
+        "title": "Spiritual Protection",
+        "forWho": "For those who feel energetically vulnerable, work with people or experience energy attacks.",
+        "includes": [
+          "Strengthening the auric field",
+          "Personalized protection techniques",
+          "Tools to maintain energetic boundaries",
+          "Follow-up and adjustments as needed"
+        ],
+        "ethics": "Spiritual protection is an ongoing process that requires your active participation and consciousness."
+      },
+      "alignment": {
+        "subtitle": "Your Life Path",
+        "title": "Alignment and Purpose",
+        "forWho": "For those seeking to reconnect with their essence, find direction or make important decisions.",
+        "includes": [
+          "Exploration of your life mission",
+          "Identification of talents and gifts",
+          "Clarification of blockages toward purpose",
+          "Action plan aligned with your soul"
+        ],
+        "ethics": "Purpose is discovered and lived, not imposed. We facilitate your self-knowledge process."
+      }
+    },
+    "process": {
+      "badge": "The Process",
+      "title": "Step by",
+      "titleHighlight": "Step",
+      "description": "Each process is unique. Some steps are optional according to your specific needs.",
+      "optional": "Optional",
+      "steps": {
+        "intention": {
+          "title": "Intention and Context",
+          "description": "Initial conversation to understand your situation and establish the work intention."
+        },
+        "reading": {
+          "title": "Energy Reading",
+          "description": "We explore your energetic field to identify relevant information and blockages."
+        },
+        "cleansing": {
+          "title": "Cleansing",
+          "description": "Release of dense energies, burdens and ties that don't serve you."
+        },
+        "protection": {
+          "title": "Protection",
+          "description": "Strengthening your energetic field and self-care tools."
+        },
+        "integration": {
+          "title": "Integration",
+          "description": "Practical recommendations and plan to maintain your wellbeing."
+        },
+        "followup": {
+          "title": "Follow-up",
+          "description": "Follow-up sessions to accompany your process continuously."
+        }
+      }
+    },
+    "sevenDays": {
+      "badge": "Energetic Hygiene Plan",
+      "title": "7 Days of",
+      "titleItalic": "Cleansing",
+      "description": "A simple plan to keep your energy clear after your session.",
+      "days": {
+        "day1": {
+          "day": "Day 1",
+          "title": "Intention",
+          "activity": "Set your cleansing intention. Write it down and keep it present."
+        },
+        "day2": {
+          "day": "Day 2",
+          "title": "Water",
+          "activity": "Conscious bath or shower with sea salt. Visualize the cleansing."
+        },
+        "day3": {
+          "day": "Day 3",
+          "title": "Space",
+          "activity": "Clean and organize your physical space. Open windows, let light in."
+        },
+        "day4": {
+          "day": "Day 4",
+          "title": "Nutrition",
+          "activity": "Consume light and natural foods. Abundant hydration."
+        },
+        "day5": {
+          "day": "Day 5",
+          "title": "Mind",
+          "activity": "10-15 minute meditation. Mental silence and inner connection."
+        },
+        "day6": {
+          "day": "Day 6",
+          "title": "Emotions",
+          "activity": "Liberating writing. Express what you need to release."
+        },
+        "day7": {
+          "day": "Day 7",
+          "title": "Gratitude",
+          "activity": "Close the cycle with gratitude. Celebrate your cleansing process."
+        }
+      }
+    },
+    "disclaimer": {
+      "title": "Important Notice",
+      "description": "My services do not substitute medical, psychological or psychiatric professional care. If you experience serious emotional crises, persistent physical symptoms or thoughts of self-harm, I recommend seeking specialized professional help immediately."
+    }
+  },
+  "whatsapp": {
+    "defaultMessage": "Hello, I would like to book a spiritual consultation."
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "close": "Close",
+    "open": "Open",
+    "more": "More",
+    "less": "Less"
+  }
+}
+

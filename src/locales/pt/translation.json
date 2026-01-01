@@ -1,0 +1,405 @@
+{
+  "navigation": {
+    "home": "Início",
+    "services": "Serviços",
+    "about": "Sobre Mim",
+    "bookConsultation": "Reservar Consulta",
+    "logo": "Inner Soul Bright"
+  },
+  "hero": {
+    "title": "Cura Espiritual, Meditação e Autocuidado para uma Vida Equilibrada",
+    "titleMobile": "Cura Espiritual e Meditação para uma Vida Equilibrada",
+    "titleHighlight": "Vida Equilibrada",
+    "description": "Acompanhamento espiritual e energético baseado na espiritualidade universal, com respeito por todas as crenças e caminhos.",
+    "bookButton": "Reserve sua Consulta",
+    "learnMore": "Saiba Mais",
+    "features": {
+      "spiritualGuidance": "Orientação Espiritual",
+      "safeSpace": "Espaço Seguro",
+      "personalizedSessions": "Sessões Personalizadas",
+      "holisticApproach": "Abordagem Holística"
+    }
+  },
+  "about": {
+    "badge": "Sobre Inner Soul Bright",
+    "title": "Um espaço de",
+    "titleHighlight": "luz e clareza",
+    "description": "Inner Soul Bright é um espaço de acompanhamento espiritual e energético baseado na espiritualidade universal, com respeito por todas as crenças e caminhos. Aqui você encontrará um lugar seguro para explorar seu mundo interior, liberar cargas que já não te servem e reconectar com seu propósito autêntico. Trabalhamos a partir da luz, calma e responsabilidade, oferecendo ferramentas práticas de autocuidado e proteção espiritual que te permitem fortalecer seu caminho com clareza e equilíbrio.",
+    "items": {
+      "mentalClarity": "Clareza mental",
+      "energyRelief": "Alívio energético",
+      "spiritualProtection": "Proteção espiritual",
+      "lifePurpose": "Propósito de vida"
+    },
+    "button": "Conheça Minha História",
+    "imageAlt": "Curandeira espiritual com energia luminosa dourada e azul"
+  },
+  "services": {
+    "badge": "Serviços",
+    "title": "Como podemos",
+    "titleHighlight": "acompanhá-lo",
+    "viewMore": "Saiba mais",
+    "items": {
+      "energyReading": {
+        "title": "Leitura Energética",
+        "description": "Compreensão profunda do seu estado energético atual e as mensagens da sua alma."
+      },
+      "energyCleansing": {
+        "title": "Limpeza Energética",
+        "description": "Liberação de cargas, bloqueios e energias que não pertencem a você."
+      },
+      "spiritualProtection": {
+        "title": "Proteção Espiritual",
+        "description": "Fortalecimento do seu campo energético e ferramentas de autocuidado."
+      },
+      "alignment": {
+        "title": "Alinhamento e Propósito",
+        "description": "Reconexão com sua essência e direção de vida com clareza."
+      }
+    }
+  },
+  "whyChooseUs": {
+    "badge": "Seu Bem-Estar é Minha Prioridade",
+    "title": "Por que",
+    "titleHighlight": "me escolher",
+    "imageAlt": "Meditação e bem-estar",
+    "benefits": {
+      "deepHealing": {
+        "title": "Cura Profunda",
+        "description": "Liberamos bloqueios energéticos que impedem seu bem-estar"
+      },
+      "personalizedGuidance": {
+        "title": "Orientação Personalizada",
+        "description": "Cada sessão é adaptada às suas necessidades únicas"
+      },
+      "renewedEnergy": {
+        "title": "Energia Renovada",
+        "description": "Sinta a transformação desde a primeira sessão"
+      },
+      "safeSpace": {
+        "title": "Espaço Seguro",
+        "description": "Um ambiente de confiança e respeito absoluto"
+      },
+      "mentalClarity": {
+        "title": "Clareza Mental",
+        "description": "Encontre respostas para suas perguntas mais profundas"
+      },
+      "innerPeace": {
+        "title": "Paz Interior",
+        "description": "Reconecte-se com sua essência e propósito de vida"
+      }
+    }
+  },
+  "philosophy": {
+    "badge": "Minha Filosofia",
+    "title": "Espiritualidade prática",
+    "description": "A espiritualidade não é escapar da realidade, mas compreendê-la com maior profundidade. Trabalho com consciência, energia e decisões conscientes — sem promessas vazias nem dramatismo.",
+    "quote": "Trabalho a partir da luz, calma e responsabilidade."
+  },
+  "cta": {
+    "title": "Sente que é hora de compreender o que está vivendo?",
+    "description": "Se busca fortalecer seu caminho com clareza e proteção, este é um espaço seguro para fazê-lo.",
+    "button": "Reserve sua Consulta"
+  },
+  "contact": {
+    "badge": "Contato",
+    "title": "Reserve sua",
+    "titleHighlight": "Consulta",
+    "consultationInfo": {
+      "title": "Informações da Consulta",
+      "duration": "Duração: 60-90 minutos aprox.",
+      "modality": "Modalidade: Online ou Presencial",
+      "international": "Atendimento Internacional"
+    },
+    "booking": {
+      "title": "Para Reservar",
+      "description": "Envie-nos uma mensagem com seu nome, fuso horário e uma breve descrição do que gostaria de trabalhar."
+    },
+    "doubt": {
+      "title": "Tem dúvidas?",
+      "description": "Se não tem certeza se este serviço é para você, escreva-nos e avaliaremos seu caso sem compromisso.",
+      "button": "Escreva-nos"
+    }
+  },
+  "footer": {
+    "description": "Acompanhamento espiritual, limpeza energética e guia da alma para voltar ao seu centro com clareza, paz e proteção.",
+    "links": "Links",
+    "home": "Início",
+    "services": "Serviços",
+    "about": "Sobre Mim",
+    "faq": "Perguntas Frequentes",
+    "contactTitle": "Contato",
+    "international": "Atendimento Internacional",
+    "copyright": "Todos os direitos reservados.",
+    "madeWith": "Feito com",
+    "andLight": "e luz"
+  },
+  "aboutPage": {
+    "hero": {
+      "badge": "Cura Espiritual",
+      "title": "Um espaço seguro para",
+      "titleItalic": "seu crescimento espiritual.",
+      "description": "Acompanhamos seu processo de autodescoberta e fortalecimento energético, respeitando sempre seu livre arbítrio e caminho único.",
+      "button": "Descubra mais"
+    },
+    "aboutMe": {
+      "badge": "Sobre Mim",
+      "title": "Meu",
+      "titleHighlight": "Caminho e Propósito",
+      "paragraph1": "É um espaço de cura espiritual profunda, liberação energética e reconexão com o propósito da alma. Ajudo a restaurar o equilíbrio, liberar cargas espirituais, reordenar a energia da pessoa e reconectar com a luz e o caminho verdadeiro.",
+      "paragraph2": "Desde os 13 anos percebo realidades energéticas que marcaram meu despertar espiritual. Meu caminho foi forjado por provas intensas que me ensinaram a reconhecer e liberar as cargas que detêm o avanço da alma.",
+      "paragraph3": "Como Guia Espiritual, minha missão é identificar bloqueios e acompanhar processos de restauração. Trabalho para limpar, alinhar e proteger sua energia, permitindo que você se reconecte com seu propósito autêntico e recupere a harmonia.",
+      "quote": "Quando o espírito se limpa, a vida volta a fluir.",
+      "buttonMore": "Saber mais",
+      "imageAlt": "Guia Espiritual"
+    },
+    "values": {
+      "badge": "Inspiração e Valores",
+      "title": "O que me",
+      "titleItalic": "guia",
+      "description": "Meu trabalho se inspira em princípios universais de espiritualidade ética, responsável e centrada no crescimento do ser.",
+      "items": {
+        "charity": {
+          "title": "Caridade",
+          "description": "Serviço a partir do amor e compaixão genuína."
+        },
+        "moralElevation": {
+          "title": "Elevação Moral",
+          "description": "Compromisso com o crescimento espiritual e ético."
+        },
+        "causeEffect": {
+          "title": "Causa e Efeito",
+          "description": "Compreensão da lei universal de ação e consequência."
+        },
+        "discernment": {
+          "title": "Discernimento",
+          "description": "Clareza para distinguir o que te eleva do que te limita."
+        },
+        "freeWill": {
+          "title": "Livre Arbítrio",
+          "description": "Respeito absoluto pela sua capacidade de decidir."
+        }
+      },
+      "quote": "Fora da caridade não há salvação. A prática do bem é o caminho seguro para a elevação do espírito."
+    },
+    "faq": {
+      "badge": "Perguntas Frequentes",
+      "title": "Resolva suas",
+      "titleHighlight": "dúvidas",
+      "questions": {
+        "belief": {
+          "question": "Preciso acreditar em algo específico?",
+          "answer": "Não. Trabalho a partir de uma espiritualidade universal que respeita todas as crenças e caminhos. O único necessário é uma mente aberta e disposição para explorar seu mundo interior."
+        },
+        "fortune": {
+          "question": "Isso é adivinhação ou previsão do futuro?",
+          "answer": "Não. Não prevemos o futuro nem praticamos adivinhação. Meu trabalho se concentra na compreensão do presente, liberação de cargas e fortalecimento do seu caminho. O futuro você cria com suas decisões."
+        },
+        "sessions": {
+          "question": "Quantas sessões preciso?",
+          "answer": "Depende da sua situação e objetivos. Algumas pessoas encontram clareza em uma sessão, enquanto outras preferem acompanhamento contínuo. Nunca fomento dependência — meu objetivo é empoderá-lo."
+        },
+        "attacks": {
+          "question": "O que fazer se sinto ataques energéticos?",
+          "answer": "Primeiro avalio sua situação para entender o que está acontecendo realmente. Trabalho em proteção e fortalecimento do seu campo energético, além de dar ferramentas práticas para manter seu bem-estar. Sempre a partir da calma, nunca do medo."
+        },
+        "anxiety": {
+          "question": "E se tenho ansiedade ou sintomas fortes?",
+          "answer": "Se experimenta sintomas emocionais ou físicos intensos, recomendo consultar primeiro com um profissional de saúde mental ou médico. Meu trabalho pode complementar um tratamento profissional, mas nunca substituí-lo."
+        }
+      }
+    }
+  },
+  "servicesPage": {
+    "hero": {
+      "badge": "Serviços",
+      "title": "Meu",
+      "titleHighlight": "Acompanhamento",
+      "description": "Um processo de compreensão, liberação e fortalecimento espiritual adaptado às suas necessidades."
+    },
+    "consultation": {
+      "title": "O que é uma",
+      "titleItalic": "consulta espiritual",
+      "description": "Uma consulta espiritual é um espaço de acompanhamento onde exploramos sua situação a partir de uma perspectiva energética e espiritual. Não é adivinhação nem dependência — é compreensão e integração para seu crescimento pessoal.",
+      "dos": {
+        "title": "O que FAZEMOS",
+        "items": [
+          "Acompanhamento espiritual e energético",
+          "Compreensão da sua situação a partir do espiritual",
+          "Ferramentas práticas de autocuidado",
+          "Respeito pelo seu livre arbítrio",
+          "Confidencialidade total",
+          "Encaminhamento responsável quando necessário"
+        ]
+      },
+      "donts": {
+        "title": "O que NÃO fazemos",
+        "items": [
+          "Adivinhação ou previsão do futuro",
+          "Dependência ou consultas repetitivas",
+          "Promessas de resultados garantidos",
+          "Intervenção em decisões médicas ou psicológicas"
+        ]
+      }
+    },
+    "forWho": {
+      "title": "Para quem é?",
+      "items": [
+        "Sente que precisa de clareza ou direção",
+        "Está em um processo de mudança pessoal ou profissional",
+        "Busca equilíbrio emocional e energético",
+        "Quer reconectar com sua intuição e propósito",
+        "Deseja acompanhamento consciente e respeitoso",
+        "Não precisa de experiência prévia, apenas abertura",
+        "Espaço de cura e liberação energética",
+        "Acompanhamento espiritual personalizado"
+      ]
+    },
+    "detailed": {
+      "badge": "Em Detalhe",
+      "title": "Serviços",
+      "titleHighlight": "Detalhados",
+      "energyReading": {
+        "subtitle": "Compreensão Profunda",
+        "title": "Leitura Energética",
+        "forWho": "Para quem busca compreender sua situação atual a partir de uma perspectiva energética e espiritual.",
+        "includes": [
+          "Análise do campo energético pessoal",
+          "Identificação de bloqueios e cargas",
+          "Mensagens da alma e orientação espiritual",
+          "Recomendações personalizadas"
+        ],
+        "ethics": "A leitura é uma ferramenta de compreensão, não de adivinhação. Não prevemos o futuro nem tomamos decisões por você."
+      },
+      "energyCleansing": {
+        "subtitle": "Liberação e Renovação",
+        "title": "Limpeza Energética",
+        "forWho": "Para quem sente cansaço inexplicável, cargas emocionais persistentes ou energias que não lhe pertencem. Também acompanho espiritualmente as terapias médicas (apoio espiritual).",
+        "includes": [
+          "Liberação de energias densas",
+          "Corte de vínculos energéticos não saudáveis",
+          "Restauração do equilíbrio energético",
+          "Técnicas de autocuidado para manter a limpeza"
+        ],
+        "ethics": "Recomendamos hábitos de higiene energética contínua. Uma sessão não é suficiente sem mudanças de consciência."
+      },
+      "spiritualProtection": {
+        "subtitle": "Força Interior",
+        "title": "Proteção Espiritual",
+        "forWho": "Para quem se sente vulnerável energeticamente, trabalha com pessoas ou experimenta ataques energéticos.",
+        "includes": [
+          "Fortalecimento do campo áurico",
+          "Técnicas de proteção personalizadas",
+          "Ferramentas para manter limites energéticos",
+          "Acompanhamento e ajustes conforme necessidade"
+        ],
+        "ethics": "A proteção espiritual é um processo contínuo que requer sua participação ativa e consciência."
+      },
+      "alignment": {
+        "subtitle": "Seu Caminho de Vida",
+        "title": "Alinhamento e Propósito",
+        "forWho": "Para quem busca reconectar com sua essência, encontrar direção ou tomar decisões importantes.",
+        "includes": [
+          "Exploração da sua missão de vida",
+          "Identificação de talentos e dons",
+          "Clarificação de bloqueios rumo ao propósito",
+          "Plano de ação alinhado com sua alma"
+        ],
+        "ethics": "O propósito se descobre e se vive, não se impõe. Facilitamos seu processo de autoconhecimento."
+      }
+    },
+    "process": {
+      "badge": "O Processo",
+      "title": "Passo a",
+      "titleHighlight": "Passo",
+      "description": "Cada processo é único. Alguns passos são opcionais segundo suas necessidades específicas.",
+      "optional": "Opcional",
+      "steps": {
+        "intention": {
+          "title": "Intenção e Contexto",
+          "description": "Conversa inicial para entender sua situação e estabelecer a intenção de trabalho."
+        },
+        "reading": {
+          "title": "Leitura Energética",
+          "description": "Exploramos seu campo energético para identificar informação relevante e bloqueios."
+        },
+        "cleansing": {
+          "title": "Limpeza",
+          "description": "Liberação de energias densas, cargas e vínculos que não te servem."
+        },
+        "protection": {
+          "title": "Proteção",
+          "description": "Fortalecimento do seu campo energético e ferramentas de autocuidado."
+        },
+        "integration": {
+          "title": "Integração",
+          "description": "Recomendações práticas e plano para manter seu bem-estar."
+        },
+        "followup": {
+          "title": "Acompanhamento",
+          "description": "Sessões de acompanhamento para seguir seu processo de maneira contínua."
+        }
+      }
+    },
+    "sevenDays": {
+      "badge": "Plano de Higiene Energética",
+      "title": "7 Dias de",
+      "titleItalic": "Limpeza",
+      "description": "Um plano simples para manter sua energia clara depois da sua sessão.",
+      "days": {
+        "day1": {
+          "day": "Dia 1",
+          "title": "Intenção",
+          "activity": "Estabeleça sua intenção de limpeza. Escreva-a e mantenha-a presente."
+        },
+        "day2": {
+          "day": "Dia 2",
+          "title": "Água",
+          "activity": "Banho ou ducha consciente com sal marinho. Visualize a limpeza."
+        },
+        "day3": {
+          "day": "Dia 3",
+          "title": "Espaço",
+          "activity": "Limpe e organize seu espaço físico. Abra janelas, deixe entrar luz."
+        },
+        "day4": {
+          "day": "Dia 4",
+          "title": "Alimentação",
+          "activity": "Consuma alimentos leves e naturais. Hidratação abundante."
+        },
+        "day5": {
+          "day": "Dia 5",
+          "title": "Mente",
+          "activity": "Meditação de 10-15 minutos. Silêncio mental e conexão interior."
+        },
+        "day6": {
+          "day": "Dia 6",
+          "title": "Emoções",
+          "activity": "Escrita libertadora. Expresse o que precisa soltar."
+        },
+        "day7": {
+          "day": "Dia 7",
+          "title": "Gratidão",
+          "activity": "Feche o ciclo com gratidão. Celebre seu processo de limpeza."
+        }
+      }
+    },
+    "disclaimer": {
+      "title": "Aviso Importante",
+      "description": "Meus serviços não substituem atendimento médico, psicológico ou psiquiátrico profissional. Se experimenta crises emocionais graves, sintomas físicos persistentes ou pensamentos de autolesão, recomendo buscar ajuda profissional especializada imediatamente."
+    }
+  },
+  "whatsapp": {
+    "defaultMessage": "Olá, gostaria de reservar uma consulta espiritual."
+  },
+  "common": {
+    "loading": "Carregando...",
+    "error": "Erro",
+    "success": "Sucesso",
+    "close": "Fechar",
+    "open": "Abrir",
+    "more": "Mais",
+    "less": "Menos"
+  }
+}
+
