@@ -1,5 +1,6 @@
 import { motion } from "motion/react";
 import { useState } from "react";
+import { useTranslation } from "react-i18next";
 import { fadeUp, slideInLeft, slideInRight, staggerContainer, viewportOptions } from "@/lib/animations";
 import { ArrowRight } from "lucide-react";
 import whoImage from "/about/me.png";
@@ -14,6 +15,7 @@ import {
 import { Button } from "@/components/ui/button";
 
 const AboutMeSection = () => {
+  const { t } = useTranslation();
   const [isDialogOpen, setIsDialogOpen] = useState(false);
   return (
     <motion.section
@@ -34,7 +36,7 @@ const AboutMeSection = () => {
           <div className="absolute inset-0">
             <img
               src={whoImage}
-              alt="Guía Espiritual"
+              alt={t('aboutPage.aboutMe.imageAlt')}
               className="w-full h-full object-cover object-center"
             />
           </div>
@@ -59,31 +61,25 @@ const AboutMeSection = () => {
                 className="text-primary font-body text-xs md:text-sm uppercase tracking-widest block"
                 variants={fadeUp}
               >
-                Sobre Mí
+                {t('aboutPage.aboutMe.badge')}
               </motion.span>
               <motion.h2
                 className="font-heading text-3xl sm:text-4xl md:text-5xl font-light text-foreground leading-tight"
                 variants={fadeUp}
               >
-                Mi <span className="text-celestial font-medium">Camino y Propósito</span>
+                {t('aboutPage.aboutMe.title')} <span className="text-celestial font-medium">{t('aboutPage.aboutMe.titleHighlight')}</span>
               </motion.h2>
             </div>
             
             <div className="space-y-4 text-sm sm:text-base text-muted-foreground leading-relaxed font-light">
               <motion.p variants={fadeUp}>
-                Es un espacio de sanación espiritual profunda, liberación energética y reconexión
-                con el propósito del alma. Ayudo a restaurar el equilibrio, liberar cargas espirituales,
-                reordenar la energía de la persona y reconectar con la luz y el camino verdadero.
+                {t('aboutPage.aboutMe.paragraph1')}
               </motion.p>
               <motion.p variants={fadeUp}>
-                Desde los 13 años percibo realidades energéticas que marcaron mi despertar espiritual. 
-                Mi camino ha estado forjado por pruebas intensas que me enseñaron a reconocer y liberar 
-                las cargas que detienen el avance del alma.
+                {t('aboutPage.aboutMe.paragraph2')}
               </motion.p>
               <motion.p variants={fadeUp}>
-                Como Guía Espiritual, mi misión es identificar bloqueos y acompañar procesos de restauración. 
-                Trabajo para limpiar, alinear y proteger tu energía, permitiéndote reconectar con tu 
-                propósito auténtico y recuperar la armonía.
+                {t('aboutPage.aboutMe.paragraph3')}
               </motion.p>
             </div>
 
@@ -92,7 +88,7 @@ const AboutMeSection = () => {
               variants={fadeUp}
             >
               <p className="font-heading text-xl text-foreground italic font-light leading-relaxed">
-                "Cuando el espíritu se limpia, la vida vuelve a fluir."
+                "{t('aboutPage.aboutMe.quote')}"
               </p>
             </motion.div>
 
@@ -108,7 +104,7 @@ const AboutMeSection = () => {
                   }
                 }}
               >
-                Conoce mis Valores
+                {t('aboutPage.values.button')}
                 <ArrowRight className="w-4 h-4 ml-2" />
               </Button>
               
@@ -116,16 +112,16 @@ const AboutMeSection = () => {
               <Dialog open={isDialogOpen} onOpenChange={setIsDialogOpen}>
                 <DialogTrigger asChild>
                   <Button variant="outline" className="hidden lg:inline-flex mt-4">
-                    Saber más
+                    {t('aboutPage.aboutMe.buttonMore')}
                   </Button>
                 </DialogTrigger>
                 <DialogContent className="max-w-3xl max-h-[90vh] overflow-y-auto p-4 sm:p-6">
                   <DialogHeader className="px-2 sm:px-0">
                     <DialogTitle className="font-heading text-xl sm:text-2xl text-foreground">
-                      Mi Camino y Propósito
+                      {t('aboutPage.aboutMe.title')} {t('aboutPage.aboutMe.titleHighlight')}
                     </DialogTitle>
                     <DialogDescription className="text-sm sm:text-base">
-                      Un espacio de sanación espiritual profunda
+                      {t('aboutPage.aboutMe.paragraph1').split('.')[0]}.
                     </DialogDescription>
                   </DialogHeader>
                   

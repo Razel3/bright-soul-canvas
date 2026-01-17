@@ -22,3 +22,4 @@ export const languageFlags: Record<Language, string> = {
 // Type for translation keys (can be extended for type-safe translations)
 export type TranslationKey = string;
 
+

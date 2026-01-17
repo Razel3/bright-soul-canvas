@@ -1,11 +1,12 @@
 import { Eye, Leaf, Shield, Compass, Check, X, Sparkles, Star } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
+import SEOHead from "@/components/SEOHead";
+import { useTranslation } from "react-i18next";
 import serviceReading from "/services/service1.jpg";
 import serviceCleansing from "/services/service2.jpg";
 import serviceProtection from "/services/service3.jpg";
 import serviceAlignment from "/services/service4.jpg";
-import logoPlaceholder from "@/assets/logo-placeholder.svg";
 import {
   Accordion,
   AccordionContent,
@@ -16,139 +17,126 @@ import { motion } from "motion/react";
 import { fadeUp, fadeIn, staggerContainer, viewportOptions } from "@/lib/animations";
 
 const ServicesPage = () => {
+  const { t } = useTranslation();
+  const baseUrl = "https://innersoulbright.com";
   const services = [
     {
       icon: Eye,
-      title: "Lectura Energética",
-      subtitle: "Comprensión Profunda",
+      title: t('servicesPage.detailed.energyReading.title'),
+      subtitle: t('servicesPage.detailed.energyReading.subtitle'),
       image: serviceReading,
       color: "celestial",
-      forWho: "Para quienes buscan comprender su situación actual desde una perspectiva energética y espiritual.",
-      includes: [
-        "Análisis del campo energético personal",
-        "Identificación de bloqueos y cargas",
-        "Mensajes del alma y guía espiritual",
-        "Recomendaciones personalizadas",
-      ],
-      result: "Mayor claridad sobre tu situación, comprensión de patrones y dirección para tus próximos pasos.",
-      ethics: "La lectura es una herramienta de comprensión, no de adivinación. No predecimos el futuro ni tomamos decisiones por ti.",
+      forWho: t('servicesPage.detailed.energyReading.forWho'),
+      includes: (t('servicesPage.detailed.energyReading.includes', { returnObjects: true }) as string[]),
+      ethics: t('servicesPage.detailed.energyReading.ethics'),
     },
     {
       icon: Leaf,
-      title: "Limpieza Energética",
-      subtitle: "Liberación y Renovación",
+      title: t('servicesPage.detailed.energyCleansing.title'),
+      subtitle: t('servicesPage.detailed.energyCleansing.subtitle'),
       image: serviceCleansing,
       color: "sage",
-      forWho: "Para quienes sienten cansancio inexplicable, cargas emocionales persistentes o energías que no les pertenecen. También acompaño desde la parte espiritual las terapias médicas (apoyo espiritual).",
-      includes: [
-        "Liberación de energías densas",
-        "Corte de vínculos energéticos no saludables",
-        "Restauración del equilibrio energético",
-        "Técnicas de autocuidado para mantener la limpieza",
-      ],
-      result: "Sensación de ligereza, claridad mental, mayor energía vital y bienestar emocional.",
-      ethics: "Recomendamos hábitos de higiene energética continua. Una sesión no es suficiente sin cambios de consciencia.",
+      forWho: t('servicesPage.detailed.energyCleansing.forWho'),
+      includes: (t('servicesPage.detailed.energyCleansing.includes', { returnObjects: true }) as string[]),
+      ethics: t('servicesPage.detailed.energyCleansing.ethics'),
     },
     {
       icon: Shield,
-      title: "Protección Espiritual",
-      subtitle: "Fortaleza Interior",
+      title: t('servicesPage.detailed.spiritualProtection.title'),
+      subtitle: t('servicesPage.detailed.spiritualProtection.subtitle'),
       image: serviceProtection,
       color: "gold",
-      forWho: "Para quienes se sienten vulnerables energéticamente, trabajan con personas o experimentan ataques energéticos.",
-      includes: [
-        "Fortalecimiento del campo áurico",
-        "Técnicas de protección personalizadas",
-        "Herramientas para mantener límites energéticos",
-        "Seguimiento y ajustes según necesidad",
-      ],
-      result: "Mayor sensación de seguridad, límites energéticos claros y herramientas prácticas de autocuidado.",
-      ethics: "La protección espiritual es un proceso continuo que requiere tu participación activa y consciencia.",
+      forWho: t('servicesPage.detailed.spiritualProtection.forWho'),
+      includes: (t('servicesPage.detailed.spiritualProtection.includes', { returnObjects: true }) as string[]),
+      ethics: t('servicesPage.detailed.spiritualProtection.ethics'),
     },
     {
       icon: Compass,
-      title: "Alineación y Propósito",
-      subtitle: "Tu Camino de Vida",
+      title: t('servicesPage.detailed.alignment.title'),
+      subtitle: t('servicesPage.detailed.alignment.subtitle'),
       image: serviceAlignment,
       color: "celestial",
-      forWho: "Para quienes buscan reconectar con su esencia, encontrar dirección o tomar decisiones importantes.",
-      includes: [
-        "Exploración de tu misión de vida",
-        "Identificación de talentos y dones",
-        "Clarificación de bloqueos hacia el propósito",
-        "Plan de acción alineado con tu alma",
-      ],
-      result: "Reconexión con tu esencia, claridad sobre tu camino y motivación renovada para avanzar.",
-      ethics: "El propósito se descubre y se vive, no se impone. Facilitamos tu proceso de autoconocimiento.",
+      forWho: t('servicesPage.detailed.alignment.forWho'),
+      includes: (t('servicesPage.detailed.alignment.includes', { returnObjects: true }) as string[]),
+      ethics: t('servicesPage.detailed.alignment.ethics'),
     },
   ];
 
   const processSteps = [
     {
       number: "01",
-      title: "Intención y Contexto",
-      description: "Conversación inicial para entender tu situación y establecer la intención de trabajo.",
+      title: t('servicesPage.process.steps.intention.title'),
+      description: t('servicesPage.process.steps.intention.description'),
       optional: false,
     },
     {
       number: "02",
-      title: "Lectura Energética",
-      description: "Exploramos tu campo energético para identificar información relevante y bloqueos.",
+      title: t('servicesPage.process.steps.reading.title'),
+      description: t('servicesPage.process.steps.reading.description'),
       optional: true,
     },
     {
       number: "03",
-      title: "Limpieza",
-      description: "Liberación de energías densas, cargas y vínculos que no te sirven.",
+      title: t('servicesPage.process.steps.cleansing.title'),
+      description: t('servicesPage.process.steps.cleansing.description'),
       optional: true,
     },
     {
       number: "04",
-      title: "Protección",
-      description: "Fortalecimiento de tu campo energético y herramientas de autocuidado.",
+      title: t('servicesPage.process.steps.protection.title'),
+      description: t('servicesPage.process.steps.protection.description'),
       optional: true,
     },
     {
       number: "05",
-      title: "Integración",
-      description: "Recomendaciones prácticas y plan para mantener tu bienestar.",
+      title: t('servicesPage.process.steps.integration.title'),
+      description: t('servicesPage.process.steps.integration.description'),
       optional: false,
     },
     {
       number: "06",
-      title: "Seguimiento",
-      description: "Sesiones de seguimiento para acompañar tu proceso de manera continua.",
+      title: t('servicesPage.process.steps.followup.title'),
+      description: t('servicesPage.process.steps.followup.description'),
       optional: true,
     },
   ];
 
   const sevenDayPlan = [
-    { day: "Día 1", title: "Intención", activity: "Establece tu intención de limpieza. Escríbela y mantenla presente." },
-    { day: "Día 2", title: "Agua", activity: "Baño o ducha consciente con sal marina. Visualiza la limpieza." },
-    { day: "Día 3", title: "Espacio", activity: "Limpia y ordena tu espacio físico. Abre ventanas, deja entrar luz." },
-    { day: "Día 4", title: "Alimentación", activity: "Consume alimentos ligeros y naturales. Hidratación abundante." },
-    { day: "Día 5", title: "Mente", activity: "Meditación de 10-15 minutos. Silencio mental y conexión interior." },
-    { day: "Día 6", title: "Emociones", activity: "Escritura liberadora. Expresa lo que necesites soltar." },
-    { day: "Día 7", title: "Gratitud", activity: "Cierra el ciclo con gratitud. Celebra tu proceso de limpieza." },
+    { day: t('servicesPage.sevenDays.days.day1.day'), title: t('servicesPage.sevenDays.days.day1.title'), activity: t('servicesPage.sevenDays.days.day1.activity') },
+    { day: t('servicesPage.sevenDays.days.day2.day'), title: t('servicesPage.sevenDays.days.day2.title'), activity: t('servicesPage.sevenDays.days.day2.activity') },
+    { day: t('servicesPage.sevenDays.days.day3.day'), title: t('servicesPage.sevenDays.days.day3.title'), activity: t('servicesPage.sevenDays.days.day3.activity') },
+    { day: t('servicesPage.sevenDays.days.day4.day'), title: t('servicesPage.sevenDays.days.day4.title'), activity: t('servicesPage.sevenDays.days.day4.activity') },
+    { day: t('servicesPage.sevenDays.days.day5.day'), title: t('servicesPage.sevenDays.days.day5.title'), activity: t('servicesPage.sevenDays.days.day5.activity') },
+    { day: t('servicesPage.sevenDays.days.day6.day'), title: t('servicesPage.sevenDays.days.day6.title'), activity: t('servicesPage.sevenDays.days.day6.activity') },
+    { day: t('servicesPage.sevenDays.days.day7.day'), title: t('servicesPage.sevenDays.days.day7.title'), activity: t('servicesPage.sevenDays.days.day7.activity') },
   ];
 
-  const dosList = [
-    "Acompañamiento espiritual y energético",
-    "Comprensión de tu situación desde lo espiritual",
-    "Herramientas prácticas de autocuidado",
-    "Respeto por tu libre albedrío",
-    "Confidencialidad total",
-    "Derivación responsable cuando sea necesario",
-  ];
+  const dosList = (t('servicesPage.consultation.dos.items', { returnObjects: true }) as string[]);
+  const dontsList = (t('servicesPage.consultation.donts.items', { returnObjects: true }) as string[]);
+  const forWhoItems = (t('servicesPage.forWho.items', { returnObjects: true }) as string[]);
 
-  const dontsList = [
-    "Dependencia o consultas repetitivas",
-    "Promesas de resultados garantizados",
-    "Intervención en decisiones médicas o psicológicas",
-  ];
+  const servicesJsonLd = services.map((service) => ({
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": service.title,
+    "description": `${service.title}: ${service.subtitle}. ${service.forWho}`,
+    "provider": {
+      "@type": "Organization",
+      "name": "Inner Soul Bright"
+    },
+    "serviceType": service.title,
+    "areaServed": "Worldwide"
+  }));
 
   return (
     <div className="min-h-screen bg-background">
+      <SEOHead
+        title="Servicios | Inner Soul Bright - Lectura, Limpieza y Protección Energética"
+        description="Servicios de acompañamiento espiritual: Lectura Energética, Limpieza Energética, Protección Espiritual y Alineación y Propósito. Herramientas para tu bienestar espiritual y energético."
+        keywords="lectura energética, limpieza energética, protección espiritual, alineación y propósito, servicios espirituales, limpieza de energía, protección energética"
+        canonicalUrl={`${baseUrl}/servicios`}
+        jsonLd={servicesJsonLd}
+      />
       <Navigation />
 
       {/* Hero */}
@@ -164,13 +152,13 @@ const ServicesPage = () => {
         <div className="container relative z-10 mx-auto px-4 lg:px-8">
           <div className="max-w-3xl mx-auto text-center space-y-4">
             <span className="text-celestial font-body text-xs md:text-sm uppercase tracking-widest">
-              Servicios
+              {t('servicesPage.hero.badge')}
             </span>
             <h1 className="font-heading text-3xl sm:text-4xl md:text-5xl font-light text-foreground">
-              Mi <span className="text-primary font-medium">Acompañamiento</span>
+              {t('servicesPage.hero.title')} <span className="text-primary font-medium">{t('servicesPage.hero.titleHighlight')}</span>
             </h1>
             <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
-              Un proceso de comprensión, liberación y fortalecimiento espiritual adaptado a tus necesidades.
+              {t('servicesPage.hero.description')}
             </p>
           </div>
         </div>
@@ -191,10 +179,10 @@ const ServicesPage = () => {
               variants={fadeUp}
             >
             <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl font-light text-foreground">
-              ¿Qué es una <span className="italic">consulta espiritual</span>?
+              {t('servicesPage.consultation.title')} <span className="italic">{t('servicesPage.consultation.titleItalic')}</span>
             </h2>
               <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
-                Una consulta espiritual es un espacio de acompañamiento donde exploramos tu situación desde una perspectiva energética y espiritual. No es adivinación ni dependencia — es comprensión e integración para tu crecimiento personal.
+                {t('servicesPage.consultation.description')}
               </p>
             </motion.div>
 
@@ -210,7 +198,7 @@ const ServicesPage = () => {
               >
                 <h3 className="font-heading text-xl font-medium text-foreground mb-6 flex items-center gap-2">
                   <Check className="w-6 h-6 text-celestial-dark" />
-                  Lo que SÍ hacemos
+                  {t('servicesPage.consultation.dos.title')}
                 </h3>
                 <ul className="space-y-3">
                   {dosList.map((item) => (
@@ -229,7 +217,7 @@ const ServicesPage = () => {
               >
                 <h3 className="font-heading text-xl font-medium text-foreground mb-6 flex items-center gap-2">
                   <X className="w-6 h-6 text-muted-foreground" />
-                  Lo que NO hacemos
+                  {t('servicesPage.consultation.donts.title')}
                 </h3>
                 <ul className="space-y-3">
                   {dontsList.map((item) => (
@@ -261,61 +249,23 @@ const ServicesPage = () => {
               {[...Array(2)].map((_, setIndex) => (
                 <div key={setIndex} className="flex items-center gap-6 sm:gap-8 px-6 sm:px-8">
                   <span className="text-xl sm:text-2xl md:text-3xl font-heading text-foreground/60 font-medium">
-                    ¿Para quién es?
+                    {t('servicesPage.forWho.title')}
                   </span>
                   <span className="text-lg sm:text-xl font-body text-muted-foreground">
                     •
                   </span>
-                  <span className="text-base sm:text-lg md:text-xl font-body text-foreground/70">
-                    Sientes que necesitas claridad o dirección
-                  </span>
-                  <span className="text-lg sm:text-xl font-body text-muted-foreground">
-                    •
-                  </span>
-                  <span className="text-base sm:text-lg md:text-xl font-body text-foreground/70">
-                    Estás en un proceso de cambio personal o profesional
-                  </span>
-                  <span className="text-lg sm:text-xl font-body text-muted-foreground">
-                    •
-                  </span>
-                  <span className="text-base sm:text-lg md:text-xl font-body text-foreground/70">
-                    Buscas equilibrio emocional y energético
-                  </span>
-                  <span className="text-lg sm:text-xl font-body text-muted-foreground">
-                    •
-                  </span>
+                  {forWhoItems.map((item, idx) => (
+                    <span key={idx} className="contents">
+                      <span className="text-base sm:text-lg md:text-xl font-body text-foreground/70">
+                        {item}
+                      </span>
+                      <span className="text-lg sm:text-xl font-body text-muted-foreground">
+                        •
+                      </span>
+                    </span>
+                  ))}
                   <span className="text-xl sm:text-2xl md:text-3xl font-heading text-foreground/60 font-medium">
-                    ¿Para quién es?
-                  </span>
-                  <span className="text-lg sm:text-xl font-body text-muted-foreground">
-                    •
-                  </span>
-                  <span className="text-base sm:text-lg md:text-xl font-body text-foreground/70">
-                    Quieres reconectar con tu intuición y propósito
-                  </span>
-                  <span className="text-lg sm:text-xl font-body text-muted-foreground">
-                    •
-                  </span>
-                  <span className="text-base sm:text-lg md:text-xl font-body text-foreground/70">
-                    Deseas un acompañamiento consciente y respetuoso
-                  </span>
-                  <span className="text-lg sm:text-xl font-body text-muted-foreground">
-                    •
-                  </span>
-                  <span className="text-base sm:text-lg md:text-xl font-body text-foreground/70">
-                    No necesitas experiencia previa, solo apertura
-                  </span>
-                  <span className="text-lg sm:text-xl font-body text-muted-foreground">
-                    •
-                  </span>
-                  <span className="text-base sm:text-lg md:text-xl font-body text-foreground/70">
-                    Espacio de sanación y liberación energética
-                  </span>
-                  <span className="text-lg sm:text-xl font-body text-muted-foreground">
-                    •
-                  </span>
-                  <span className="text-base sm:text-lg md:text-xl font-body text-foreground/70">
-                    Acompañamiento espiritual personalizado
+                    {t('servicesPage.forWho.title')}
                   </span>
                   <span className="text-lg sm:text-xl font-body text-muted-foreground">
                     •
@@ -338,10 +288,10 @@ const ServicesPage = () => {
             variants={fadeUp}
           >
             <span className="text-celestial font-body text-xs md:text-sm uppercase tracking-widest">
-              En Detalle
+              {t('servicesPage.detailed.badge')}
             </span>
             <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl font-light text-foreground">
-              Servicios <span className="text-primary font-medium">Detallados</span>
+              {t('servicesPage.detailed.title')} <span className="text-primary font-medium">{t('servicesPage.detailed.titleHighlight')}</span>
             </h2>
           </motion.div>
 
@@ -362,7 +312,7 @@ const ServicesPage = () => {
                 >
                   <img
                     src={services[0].image}
-                    alt={services[0].title}
+                    alt={`${services[0].title} - ${services[0].subtitle}. Análisis del campo energético personal y guía espiritual.`}
                     className="w-full h-full object-cover"
                   />
                 </motion.div>
@@ -420,7 +370,7 @@ const ServicesPage = () => {
                 >
                   <img
                     src={services[1].image}
-                    alt={services[1].title}
+                    alt={`${services[1].title} - ${services[1].subtitle}. Liberación de energías densas y restauración del equilibrio energético.`}
                     className="w-full h-full object-cover"
                   />
                 </motion.div>
@@ -478,7 +428,7 @@ const ServicesPage = () => {
                 >
                   <img
                     src={services[2].image}
-                    alt={services[2].title}
+                    alt={`${services[2].title} - ${services[2].subtitle}. Fortalecimiento del campo áurico y técnicas de protección personalizadas.`}
                     className="w-full h-full object-cover"
                   />
                 </motion.div>
@@ -536,7 +486,7 @@ const ServicesPage = () => {
                 >
                   <img
                     src={services[3].image}
-                    alt={services[3].title}
+                    alt={`${services[3].title} - ${services[3].subtitle}. Exploración de tu misión de vida y clarificación de bloqueos hacia el propósito.`}
                     className="w-full h-full object-cover"
                   />
                 </motion.div>
@@ -594,10 +544,10 @@ const ServicesPage = () => {
             variants={fadeUp}
           >
             <span className="text-primary font-body text-xs md:text-sm uppercase tracking-widest">
-              El Proceso
+              {t('servicesPage.process.badge')}
             </span>
             <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl font-light text-foreground">
-              Paso a <span className="text-gradient-gold font-medium">Paso</span>
+              {t('servicesPage.process.title')} <span className="text-gradient-gold font-medium">{t('servicesPage.process.titleHighlight')}</span>
             </h2>
           </motion.div>
 
@@ -605,7 +555,7 @@ const ServicesPage = () => {
             className="text-center text-sm sm:text-base text-muted-foreground mb-8 max-w-2xl mx-auto leading-relaxed"
             variants={fadeUp}
           >
-            Cada proceso es único. Algunos pasos son opcionales según tus necesidades específicas.
+            {t('servicesPage.process.description')}
           </motion.p>
           <motion.div
             className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 max-w-5xl mx-auto"
@@ -619,7 +569,7 @@ const ServicesPage = () => {
               >
                 {step.optional && (
                   <span className="absolute top-3 right-3 text-xs px-2 py-1 rounded-full bg-celestial/10 text-celestial-dark">
-                    Opcional
+                    {t('servicesPage.process.optional')}
                   </span>
                 )}
                 <span className="text-5xl font-heading font-light text-gradient-dual">
@@ -652,13 +602,13 @@ const ServicesPage = () => {
               variants={fadeUp}
             >
               <span className="text-celestial-dark font-body text-xs md:text-sm uppercase tracking-widest">
-                Plan de Higiene Energética
+                {t('servicesPage.sevenDays.badge')}
               </span>
               <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl font-light text-foreground">
-                7 Días de <span className="italic">Limpieza</span>
+                {t('servicesPage.sevenDays.title')} <span className="italic">{t('servicesPage.sevenDays.titleItalic')}</span>
               </h2>
               <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
-                Un plan sencillo para mantener tu energía clara después de tu sesión.
+                {t('servicesPage.sevenDays.description')}
               </p>
             </motion.div>
 
@@ -719,7 +669,7 @@ const ServicesPage = () => {
                 <div className="absolute inset-0 flex items-center justify-center z-20">
                   <div className="w-12 h-12 sm:w-14 sm:h-14 md:w-14 md:h-14 lg:w-16 lg:h-16 rounded-full bg-celestial/10 flex items-center justify-center">
                     <img 
-                      src={logoPlaceholder} 
+                      src="/logo1.png" 
                       alt="Logo Inner Soul Bright" 
                       className="w-7 h-7 sm:w-8 sm:h-8 md:w-8 md:h-8 lg:w-10 lg:h-10"
                     />
@@ -728,10 +678,10 @@ const ServicesPage = () => {
               </div>
             </div>
             <h3 className="font-heading text-2xl text-foreground">
-              Aviso Importante
+              {t('servicesPage.disclaimer.title')}
             </h3>
             <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
-              Mis servicios no sustituyen atención médica, psicológica o psiquiátrica profesional. Si experimentas crisis emocionales graves, síntomas físicos persistentes o pensamientos de autolesión, te recomiendo buscar ayuda profesional especializada de inmediato.
+              {t('servicesPage.disclaimer.description')}
             </p>
           </div>
         </div>

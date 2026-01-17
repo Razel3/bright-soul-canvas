@@ -1,12 +1,14 @@
+import { useTranslation } from "react-i18next";
 import { Quote } from "lucide-react";
 
 const ValuesSection = () => {
+  const { t } = useTranslation();
   const values = [
-    { image: "/about/loto.png", title: "Caridad", description: "Servicio desde el amor y la compasión genuina." },
-    { image: "/about/chakras.png", title: "Elevación Moral", description: "Compromiso con el crecimiento espiritual y ético." },
-    { image: "/about/chakra.png", title: "Causa y Efecto", description: "Comprensión de la ley universal de acción y consecuencia." },
-    { image: "/about/lampara.png", title: "Discernimiento", description: "Claridad para distinguir lo que te eleva de lo que te limita." },
-    { image: "/about/loto.png", title: "Libre Albedrío", description: "Respeto absoluto por tu capacidad de decidir." },
+    { image: "/about/loto.png", title: t('aboutPage.values.items.charity.title'), description: t('aboutPage.values.items.charity.description') },
+    { image: "/about/chakras.png", title: t('aboutPage.values.items.moralElevation.title'), description: t('aboutPage.values.items.moralElevation.description') },
+    { image: "/about/chakra.png", title: t('aboutPage.values.items.causeEffect.title'), description: t('aboutPage.values.items.causeEffect.description') },
+    { image: "/about/lampara.png", title: t('aboutPage.values.items.discernment.title'), description: t('aboutPage.values.items.discernment.description') },
+    { image: "/about/loto.png", title: t('aboutPage.values.items.freeWill.title'), description: t('aboutPage.values.items.freeWill.description') },
   ];
 
   return (
@@ -14,13 +16,13 @@ const ValuesSection = () => {
       <div className="container mx-auto px-4 lg:px-8">
         <div className="text-center space-y-4 mb-12 md:mb-16">
           <span className="text-primary font-body text-xs md:text-sm uppercase tracking-widest">
-            Inspiración y Valores
+            {t('aboutPage.values.badge')}
           </span>
           <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl font-light text-foreground">
-            Lo que me <span className="italic">guía</span>
+            {t('aboutPage.values.title')} <span className="italic">{t('aboutPage.values.titleItalic')}</span>
           </h2>
           <p className="text-sm sm:text-base text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-            Mi trabajo se inspira en principios universales de espiritualidad ética, responsable y centrada en el crecimiento del ser.
+            {t('aboutPage.values.description')}
           </p>
         </div>
 
@@ -53,7 +55,7 @@ const ValuesSection = () => {
           <Quote className="absolute -top-3 left-4 w-8 h-8 text-celestial opacity-60" />
           <Quote className="absolute -bottom-3 right-4 w-8 h-8 text-celestial rotate-180 opacity-60" />
           <p className="font-heading text-2xl  md:text-3xl text-celestial italic relative z-10">
-            Fuera de la caridad no hay salvación. La práctica del bien es el camino seguro hacia la elevación del espíritu.
+            {t('aboutPage.values.quote')}
           </p>
         </blockquote>
       </div>

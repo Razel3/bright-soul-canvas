@@ -140,7 +140,8 @@
       "title": "Un espacio seguro para",
       "titleItalic": "tu crecimiento espiritual.",
       "description": "Acompañamos tu proceso de autodescubrimiento y fortalecimiento energético, respetando siempre tu libre albedrío y tu camino único.",
-      "button": "Descubre más"
+      "button": "Descubre más",
+      "imageAlt": "Meditación y paz interior"
     },
     "aboutMe": {
       "badge": "Sobre Mí",
@@ -181,6 +182,19 @@
         }
       },
       "quote": "Fuera de la caridad no hay salvación. La práctica del bien es el camino seguro hacia la elevación del espíritu."
+    },
+    "ethics": {
+      "badge": "Código Ético",
+      "title": "Tu",
+      "titleItalic": "seguridad",
+      "titleSuffix": "es prioridad",
+      "principles": [
+        "Confidencialidad total de toda información compartida",
+        "Consentimiento informado antes de cualquier trabajo energético",
+        "Respeto de límites personales y energéticos",
+        "Transparencia en métodos y expectativas",
+        "Derivación responsable a profesionales cuando sea necesario"
+      ]
     },
     "faq": {
       "badge": "Preguntas Frecuentes",

@@ -1,3 +1,4 @@
+import { useTranslation } from "react-i18next";
 import {
   Accordion,
   AccordionContent,
@@ -6,26 +7,27 @@ import {
 } from "@/components/ui/accordion";
 
 const FAQSection = () => {
+  const { t } = useTranslation();
   const faqs = [
     {
-      question: "¿Necesito creer en algo específico?",
-      answer: "No. Trabajo desde una espiritualidad universal que respeta todas las creencias y caminos. Lo único necesario es una mente abierta y la disposición a explorar tu mundo interior.",
+      question: t('aboutPage.faq.questions.belief.question'),
+      answer: t('aboutPage.faq.questions.belief.answer'),
     },
     {
-      question: "¿Esto es adivinación o predicción del futuro?",
-      answer: "No. No predecimos el futuro ni practicamos adivinación. Mi trabajo se centra en la comprensión del presente, la liberación de cargas y el fortalecimiento de tu camino. El futuro lo creas tú con tus decisiones.",
+      question: t('aboutPage.faq.questions.fortune.question'),
+      answer: t('aboutPage.faq.questions.fortune.answer'),
     },
     {
-      question: "¿Cuántas sesiones necesito?",
-      answer: "Depende de tu situación y objetivos. Algunas personas encuentran claridad en una sesión, mientras que otras prefieren un acompañamiento continuo. Nunca fomento la dependencia — mi objetivo es empoderarte.",
+      question: t('aboutPage.faq.questions.sessions.question'),
+      answer: t('aboutPage.faq.questions.sessions.answer'),
     },
     {
-      question: "¿Qué pasa si siento ataques energéticos?",
-      answer: "Primero evalúo tu situación para entender qué está sucediendo realmente. Trabajo en protección y fortalecimiento de tu campo energético, además de darte herramientas prácticas para mantener tu bienestar. Siempre desde la calma, nunca desde el miedo.",
+      question: t('aboutPage.faq.questions.attacks.question'),
+      answer: t('aboutPage.faq.questions.attacks.answer'),
     },
     {
-      question: "¿Y si tengo ansiedad o síntomas fuertes?",
-      answer: "Si experimentas síntomas emocionales o físicos intensos, te recomiendo consultar primero con un profesional de salud mental o médico. Mi trabajo puede complementar un tratamiento profesional, pero nunca sustituirlo.",
+      question: t('aboutPage.faq.questions.anxiety.question'),
+      answer: t('aboutPage.faq.questions.anxiety.answer'),
     },
   ];
 
@@ -35,10 +37,10 @@ const FAQSection = () => {
         <div className="max-w-3xl mx-auto">
           <div className="text-center space-y-4 mb-12 md:mb-16">
             <span className="text-celestial font-body text-xs md:text-sm uppercase tracking-widest">
-              Preguntas Frecuentes
+              {t('aboutPage.faq.badge')}
             </span>
             <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl font-light text-foreground">
-              Resuelve tus <span className="text-gradient-dual font-medium">dudas</span>
+              {t('aboutPage.faq.title')} <span className="text-gradient-dual font-medium">{t('aboutPage.faq.titleHighlight')}</span>
             </h2>
           </div>
 

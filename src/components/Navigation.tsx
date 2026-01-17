@@ -4,7 +4,6 @@ import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Button } from "@/components/ui/button";
 import LanguageSelector from "@/components/LanguageSelector";
-import logoPlaceholder from "@/assets/logo-placeholder.svg";
 import { getWhatsAppUrl } from "@/lib/consts";
 
 interface NavigationProps {
@@ -51,21 +50,16 @@ const Navigation = ({ transparent = false }: NavigationProps) => {
           {/* Logo - Easily replaceable PNG/SVG */}
           <Link 
             to="/" 
-            className="flex items-center gap-2 md:gap-3 group"
+            className="flex items-center group"
             onClick={() => handleLinkClick("/")}
           >
             <img 
-              src={logoPlaceholder} 
+              src="/logo2.png" 
               alt="Inner Soul Bright Logo" 
-              className={`w-10 h-10 md:w-10 md:h-10 group-hover:scale-105 transition-transform ${
+              className={`h-10 md:h-12 group-hover:scale-105 transition-transform ${
                 transparent ? 'brightness-0 invert' : ''
               }`}
             />
-            <span className={`font-heading text-lg md:text-xl font-semibold transition-colors ${
-              transparent ? 'text-white' : 'text-foreground'
-            }`}>
-              {t('navigation.logo')}
-            </span>
           </Link>
 
           {/* Desktop Navigation */}

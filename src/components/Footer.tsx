@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Sparkles, Mail, Phone, MapPin, Heart } from "lucide-react";
+import { Mail, Phone, MapPin, Heart } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import CTASection from "@/sections/CTASection";
 import { getContactLinks, EMAIL_ADDRESS } from "@/lib/consts";
@@ -15,13 +15,12 @@ const Footer = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 sm:gap-12">
           {/* Brand */}
           <div className="space-y-4">
-            <Link to="/" className="flex items-center gap-2">
-              <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
-                <Sparkles className="w-5 h-5 text-primary" />
-              </div>
-              <span className="font-heading text-xl font-semibold text-foreground">
-                {t('navigation.logo')}
-              </span>
+            <Link to="/" className="inline-block">
+              <img 
+                src="/logo3.png" 
+                alt="Inner Soul Bright Logo" 
+                className="h-16 md:h-20"
+              />
             </Link>
             <p className="text-muted-foreground text-sm leading-relaxed">
               {t('footer.description')}

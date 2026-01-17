@@ -1,13 +1,9 @@
+import { useTranslation } from "react-i18next";
 import { Sparkles } from "lucide-react";
 
 const EthicsSection = () => {
-  const ethicsPrinciples = [
-    "Confidencialidad total de toda información compartida",
-    "Consentimiento informado antes de cualquier trabajo energético",
-    "Respeto de límites personales y energéticos",
-    "Transparencia en métodos y expectativas",
-    "Derivación responsable a profesionales cuando sea necesario",
-  ];
+  const { t } = useTranslation();
+  const ethicsPrinciples = (t('aboutPage.ethics.principles', { returnObjects: true }) as string[]);
 
   return (
     <section className="py-16 sm:py-20 md:py-24 bg-celestial-light/20">
@@ -15,10 +11,10 @@ const EthicsSection = () => {
         <div className="max-w-4xl mx-auto">
           <div className="text-center space-y-4 mb-12 md:mb-16">
             <span className="text-celestial-dark font-body text-xs md:text-sm uppercase tracking-widest">
-              Código Ético
+              {t('aboutPage.ethics.badge')}
             </span>
             <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl font-light text-foreground">
-              Tu <span className="italic">seguridad</span> es prioridad
+              {t('aboutPage.ethics.title')} <span className="italic">{t('aboutPage.ethics.titleItalic')}</span> {t('aboutPage.ethics.titleSuffix')}
             </h2>
           </div>
 

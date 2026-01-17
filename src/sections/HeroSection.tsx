@@ -7,7 +7,6 @@ import { features } from "./data";
 import forestNature from "/home2.png";
 import heroMeditation from "/home4.png";
 import heroHealing from "/home3.png";
-import logoPlaceholder from "@/assets/logo-placeholder.svg";
 import { getWhatsAppUrl } from "@/lib/consts";
 
 const HeroSection = () => {
@@ -181,7 +180,7 @@ const HeroSection = () => {
                 <div className="absolute inset-0 flex items-center justify-center z-20">
                   <div className="w-12 h-12 sm:w-14 sm:h-14 md:w-14 md:h-14 lg:w-16 lg:h-16 rounded-full bg-celestial/10 flex items-center justify-center">
                     <img 
-                      src={logoPlaceholder} 
+                      src="/logo1.png" 
                       alt="Logo Inner Soul Bright" 
                       className="w-7 h-7 sm:w-8 sm:h-8 md:w-8 md:h-8 lg:w-10 lg:h-10"
                     />

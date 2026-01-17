@@ -1,5 +1,7 @@
 // WhatsApp Configuration
-export const WHATSAPP_NUMBER = "1234567890"; // Replace with actual number (include country code, no + sign)
+// Get WhatsApp number from environment variable with fallback
+// Format: number without + sign and spaces (e.g., 41791386037 for +41 79 138 60 37)
+export const WHATSAPP_NUMBER = import.meta.env.VITE_WHATSAPP_NUMBER || "41791386037";
 
 // Email Configuration
 export const EMAIL_ADDRESS = "hello@innersoulbright.com";
